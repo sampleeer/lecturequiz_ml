@@ -1,0 +1,14 @@
+{
+  "n1-26": "[\"XNOR\", \"NAND\", \"OR\"]",
+  "n1-37": "[\"Sigmoid\", \"Tanh\", \"Softmax\"]",
+  "n1-68": "[\"Gradient descent\", \"Stochastic optimization\", \"Adam optimization\"]",
+  "n1-90": "[\"Adagrad\", \"RMSprop\", \"Nesterov\"]",
+  "n1-95": "[\"RMSProp\", \"Adam\", \"AdaDelta\"]",
+  "n1-101": "[\"Adagrad\", \"RMSprop\", \"Ftrl\"]",
+  "e1-73": "[\"ResNeXt\", \"SENet\", \"SKNet\"]",
+  "e1-79": "[\"ResNet\", \"VGG\", \"Inception\"]",
+  "e1-137": "[\"RoI Pool\", \"FPN\", \"RPN\"]",
+  "n3-20": "[\"GRU\", \"RNN\", \"Elman\"]",
+  "n3-94": "[\"Cross-attention\", \"Multi-head attention\", \"Temporal attention\"]",
+  "n3-134": "[\"Grouped-Query Attention\", \"Self-Attention Cache\", \"Positional KV Buffer\"]"
+}

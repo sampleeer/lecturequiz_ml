@@ -1,0 +1,92 @@
+{
+  "E0": {
+    "P": 21,
+    "W": 11,
+    "K": 3,
+    "U": 1,
+    "risk": 3,
+    "full": 3,
+    "plausible_win_tie_loss": [
+      0,
+      12,
+      0
+    ],
+    "full_win_tie_loss": [
+      0,
+      12,
+      0
+    ]
+  },
+  "E1": {
+    "P": 18,
+    "W": 7,
+    "K": 4,
+    "U": 7,
+    "risk": 4,
+    "full": 4,
+    "plausible_win_tie_loss": [
+      1,
+      8,
+      3
+    ],
+    "full_win_tie_loss": [
+      1,
+      11,
+      0
+    ]
+  },
+  "E2": {
+    "P": 28,
+    "W": 8,
+    "K": 0,
+    "U": 0,
+    "risk": 0,
+    "full": 8,
+    "plausible_win_tie_loss": [
+      6,
+      4,
+      2
+    ],
+    "full_win_tie_loss": [
+      6,
+      5,
+      1
+    ]
+  },
+  "E3": {
+    "P": 18,
+    "W": 8,
+    "K": 5,
+    "U": 5,
+    "risk": 5,
+    "full": 3,
+    "plausible_win_tie_loss": [
+      3,
+      5,
+      4
+    ],
+    "full_win_tie_loss": [
+      2,
+      8,
+      2
+    ]
+  },
+  "E4": {
+    "P": 32,
+    "W": 3,
+    "K": 1,
+    "U": 0,
+    "risk": 1,
+    "full": 8,
+    "plausible_win_tie_loss": [
+      7,
+      4,
+      1
+    ],
+    "full_win_tie_loss": [
+      6,
+      5,
+      1
+    ]
+  }
+}

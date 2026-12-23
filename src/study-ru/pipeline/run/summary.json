@@ -1,0 +1,88 @@
+{
+  "direct": {
+    "n": 30,
+    "format": 26,
+    "stable_key": 25,
+    "four_ok": 0,
+    "judge_ok": 0,
+    "passed": 0,
+    "text_only": {
+      "n": 20,
+      "format": 20,
+      "stable_key": 19,
+      "four_ok": 0,
+      "judge_ok": 0,
+      "passed": 0
+    }
+  },
+  "routing": {
+    "n": 30,
+    "format": 30,
+    "stable_key": 20,
+    "four_ok": 0,
+    "judge_ok": 0,
+    "passed": 10,
+    "text_only": {
+      "n": 20,
+      "format": 20,
+      "stable_key": 19,
+      "four_ok": 0,
+      "judge_ok": 0,
+      "passed": 0
+    }
+  },
+  "split": {
+    "n": 30,
+    "format": 29,
+    "stable_key": 17,
+    "four_ok": 1,
+    "judge_ok": 1,
+    "passed": 11,
+    "text_only": {
+      "n": 20,
+      "format": 19,
+      "stable_key": 16,
+      "four_ok": 1,
+      "judge_ok": 1,
+      "passed": 1
+    }
+  },
+  "last": {
+    "n": 30,
+    "format": 29,
+    "stable_key": 13,
+    "four_ok": 2,
+    "judge_ok": 2,
+    "passed": 12,
+    "text_only": {
+      "n": 20,
+      "format": 19,
+      "stable_key": 12,
+      "four_ok": 2,
+      "judge_ok": 2,
+      "passed": 2
+    }
+  },
+  "routes": {
+    "rule": 10,
+    "text": 20,
+    "no_text": 0
+  },
+  "retry": {
+    "n": 19,
+    "format": 18,
+    "stable_key": 11,
+    "four_ok": 1,
+    "judge_ok": 1,
+    "passed": 1
+  },
+  "paired_format": {
+    "n": 30,
+    "a": 26,
+    "b": 29,
+    "wins": 4,
+    "losses": 1,
+    "delta_pp": 10.0,
+    "p_exact": 0.375
+  }
+}

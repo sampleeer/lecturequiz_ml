@@ -1,0 +1,15 @@
+{
+  "directory": "pipeline/distractors",
+  "entry_points": [
+    "experiment.py",
+    "rank.py",
+    "score.py"
+  ],
+  "outputs": [
+    "run/summary.json",
+    "run/ablations.json"
+  ],
+  "commands": [
+    "replay.py"
+  ]
+}

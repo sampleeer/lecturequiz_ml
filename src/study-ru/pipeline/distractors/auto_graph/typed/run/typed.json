@@ -1,0 +1,7362 @@
+{
+  "n1-26": {
+    "xnor": {
+      "key": "XOR",
+      "text": "XNOR",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "xorwithnoise": {
+      "key": "XOR",
+      "text": "XOR with noise",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "nandwithdelay": {
+      "key": "XOR",
+      "text": "NAND with delay",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "and": {
+      "key": "XOR",
+      "text": "AND",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-62",
+        "n1-63",
+        "n1-64",
+        "n1-65",
+        "n1-66",
+        "n1-67",
+        "n1-68",
+        "n1-69",
+        "n1-70",
+        "n1-71",
+        "n1-72"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "or": {
+      "key": "XOR",
+      "text": "OR",
+      "forward": "G",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "nand": {
+      "key": "XOR",
+      "text": "NAND",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "nor": {
+      "key": "XOR",
+      "text": "NOR",
+      "forward": "G",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "not": {
+      "key": "XOR",
+      "text": "NOT",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    }
+  },
+  "n1-37": {
+    "sigmoid": {
+      "key": "ReLU",
+      "text": "Sigmoid",
+      "forward": "S",
+      "reverse": "S",
+      "rule": null,
+      "relation": "S",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "tanh": {
+      "key": "ReLU",
+      "text": "Tanh",
+      "forward": "S",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40",
+            "n1-41"
+          ],
+          "target": [
+            "n1-35"
+          ]
+        },
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-35"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-35"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "linear": {
+      "key": "ReLU",
+      "text": "Linear",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-37"
+      ],
+      "in_pool": true,
+      "named": "?",
+      "name_code": "?"
+    },
+    "acon": {
+      "key": "ReLU",
+      "text": "ACON",
+      "forward": "H",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40",
+            "n1-41"
+          ],
+          "target": [
+            "n1-44",
+            "n1-45",
+            "n1-46"
+          ]
+        },
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-44",
+            "n1-45"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-44",
+        "n1-45",
+        "n1-46"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "elu": {
+      "key": "ReLU",
+      "text": "ELU",
+      "forward": "A",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40",
+            "n1-41"
+          ],
+          "target": [
+            "n1-41"
+          ]
+        },
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-41"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-41"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "lrelu": {
+      "key": "ReLU",
+      "text": "LReLU",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n1:модель:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40",
+            "n1-41"
+          ],
+          "target": [
+            "n1-40"
+          ]
+        },
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-40"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-40"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "softplus": {
+      "key": "ReLU",
+      "text": "Softplus",
+      "forward": "A",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "leakyrelu": {
+      "key": "ReLU",
+      "text": "Leaky ReLU",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [
+        "n1-40"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "gelu": {
+      "key": "ReLU",
+      "text": "GELU",
+      "forward": "G",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "swish": {
+      "key": "ReLU",
+      "text": "Swish",
+      "forward": "S",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40",
+            "n1-41"
+          ],
+          "target": [
+            "n1-42"
+          ]
+        },
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-42"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-42"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "step": {
+      "key": "ReLU",
+      "text": "step",
+      "forward": "H",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40",
+            "n1-41"
+          ],
+          "target": [
+            "n1-36"
+          ]
+        },
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-36"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-36"
+      ],
+      "in_pool": false
+    },
+    "aconc": {
+      "key": "ReLU",
+      "text": "ACON-C",
+      "forward": "C",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-46"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-46"
+      ],
+      "in_pool": false
+    },
+    "activateornot": {
+      "key": "ReLU",
+      "text": "ActivateOrNot",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-44",
+            "n1-45"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-44",
+        "n1-45"
+      ],
+      "in_pool": false
+    },
+    "lu": {
+      "key": "ReLU",
+      "text": "LU",
+      "forward": "U",
+      "reverse": "U",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:раздел:функцииактивации",
+          "source": [
+            "n1-37",
+            "n1-38",
+            "n1-39",
+            "n1-40"
+          ],
+          "target": [
+            "n1-41"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-41"
+      ],
+      "in_pool": false
+    }
+  },
+  "n1-68": {
+    "reversepass": {
+      "key": "Backpropagation",
+      "text": "reverse pass",
+      "forward": "C",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "C",
+      "name_code": "C"
+    },
+    "layerwiseupdate": {
+      "key": "Backpropagation",
+      "text": "layer-wise update",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "databackward": {
+      "key": "Backpropagation",
+      "text": "data backward",
+      "forward": "C",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "backprop": {
+      "key": "Backpropagation",
+      "text": "backprop",
+      "forward": "S",
+      "reverse": "S",
+      "rule": "S",
+      "relation": "S",
+      "via": [
+        {
+          "group": "n1:раздел:графвычисленийfropandbprop",
+          "source": [
+            "n1-72"
+          ],
+          "target": [
+            "n1-68"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-67",
+        "n1-68",
+        "n1-69",
+        "n1-71"
+      ],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "gradientdescent": {
+      "key": "Backpropagation",
+      "text": "Gradient descent",
+      "forward": "G",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "G",
+      "name_code": "G"
+    },
+    "stochasticoptimization": {
+      "key": "Backpropagation",
+      "text": "Stochastic optimization",
+      "forward": "H",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "adamoptimization": {
+      "key": "Backpropagation",
+      "text": "Adam optimization",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "G",
+      "name_code": "G"
+    },
+    "momentummethod": {
+      "key": "Backpropagation",
+      "text": "Momentum method",
+      "forward": "V",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "G",
+      "name_code": "G"
+    },
+    "learningratescheduling": {
+      "key": "Backpropagation",
+      "text": "Learning rate scheduling",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "weightinitialization": {
+      "key": "Backpropagation",
+      "text": "Weight initialization",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    }
+  },
+  "n1-90": {
+    "adagrad": {
+      "key": "Momentum",
+      "text": "Adagrad",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-95",
+        "n1-100"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "nesterov": {
+      "key": "Momentum",
+      "text": "Nesterov",
+      "forward": "V",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-92"
+      ],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "rmsprop": {
+      "key": "Momentum",
+      "text": "RMSprop",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-99"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "adam": {
+      "key": "Momentum",
+      "text": "Adam",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [
+        "n1-100",
+        "n1-101",
+        "n1-103",
+        "n1-104",
+        "n1-105",
+        "n1-106",
+        "n1-107",
+        "n1-108",
+        "n1-109",
+        "n1-110",
+        "n1-111",
+        "n1-112"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "sgd": {
+      "key": "Momentum",
+      "text": "SGD",
+      "forward": "S",
+      "reverse": "S",
+      "rule": null,
+      "relation": "S",
+      "via": [],
+      "pages": [
+        "n1-81",
+        "n1-82",
+        "n1-87",
+        "n1-88"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "adadelta": {
+      "key": "Momentum",
+      "text": "AdaDelta",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-99"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    }
+  },
+  "n1-95": {
+    "rmsprop": {
+      "key": "AdaGrad",
+      "text": "RMSProp",
+      "forward": "V",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95",
+            "n1-100"
+          ],
+          "target": [
+            "n1-99"
+          ]
+        },
+        {
+          "group": "n1:раздел:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95"
+          ],
+          "target": [
+            "n1-99"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-99"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "adam": {
+      "key": "AdaGrad",
+      "text": "Adam",
+      "forward": "A",
+      "reverse": "A",
+      "rule": null,
+      "relation": "A",
+      "via": [
+        {
+          "group": "n1:модель:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95",
+            "n1-100"
+          ],
+          "target": [
+            "n1-100",
+            "n1-101",
+            "n1-103",
+            "n1-104",
+            "n1-105",
+            "n1-106",
+            "n1-107",
+            "n1-108",
+            "n1-109",
+            "n1-110",
+            "n1-111",
+            "n1-112"
+          ]
+        },
+        {
+          "group": "n1:раздел:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95"
+          ],
+          "target": [
+            "n1-100"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-100",
+        "n1-101",
+        "n1-103",
+        "n1-104",
+        "n1-105",
+        "n1-106",
+        "n1-107",
+        "n1-108",
+        "n1-109",
+        "n1-110",
+        "n1-111",
+        "n1-112"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "adadelta": {
+      "key": "AdaGrad",
+      "text": "AdaDelta",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n1:модель:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95",
+            "n1-100"
+          ],
+          "target": [
+            "n1-99"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-99"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "nesterov": {
+      "key": "AdaGrad",
+      "text": "Nesterov",
+      "forward": "H",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-92"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "ftrl": {
+      "key": "AdaGrad",
+      "text": "Ftrl",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "momentum": {
+      "key": "AdaGrad",
+      "text": "Momentum",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-90",
+        "n1-92"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "adamw": {
+      "key": "AdaGrad",
+      "text": "ADAMW",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n1:модель:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95",
+            "n1-100"
+          ],
+          "target": [
+            "n1-103",
+            "n1-104",
+            "n1-105",
+            "n1-106",
+            "n1-107",
+            "n1-108",
+            "n1-109",
+            "n1-110",
+            "n1-111",
+            "n1-112"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-103",
+        "n1-104",
+        "n1-105",
+        "n1-106",
+        "n1-107",
+        "n1-108",
+        "n1-109",
+        "n1-110",
+        "n1-111",
+        "n1-112"
+      ],
+      "in_pool": false
+    },
+    "amsgrad": {
+      "key": "AdaGrad",
+      "text": "AMSGRAD",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n1:модель:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95",
+            "n1-100"
+          ],
+          "target": [
+            "n1-113",
+            "n1-114"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-113",
+        "n1-114"
+      ],
+      "in_pool": false
+    },
+    "superconvergence": {
+      "key": "AdaGrad",
+      "text": "SUPER-CONVERGENCE",
+      "forward": "U",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:модель:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95",
+            "n1-100"
+          ],
+          "target": [
+            "n1-113",
+            "n1-114"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-113",
+        "n1-114"
+      ],
+      "in_pool": false
+    },
+    "nadam": {
+      "key": "AdaGrad",
+      "text": "Nadam",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n1:раздел:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-95"
+          ],
+          "target": [
+            "n1-101"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-101"
+      ],
+      "in_pool": false
+    }
+  },
+  "n1-101": {
+    "adamsimpson": {
+      "key": "Nadam",
+      "text": "AdamSimpson",
+      "forward": "U",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "adamsaruya": {
+      "key": "Nadam",
+      "text": "AdamSaruya",
+      "forward": "V",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "adamrobinson": {
+      "key": "Nadam",
+      "text": "AdamRobinson",
+      "forward": "V",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "adagrad": {
+      "key": "Nadam",
+      "text": "Adagrad",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:раздел:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-101"
+          ],
+          "target": [
+            "n1-95"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-95",
+        "n1-100"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "adam": {
+      "key": "Nadam",
+      "text": "Adam",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n1:раздел:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-101"
+          ],
+          "target": [
+            "n1-100"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-100",
+        "n1-101",
+        "n1-103",
+        "n1-104",
+        "n1-105",
+        "n1-106",
+        "n1-107",
+        "n1-108",
+        "n1-109",
+        "n1-110",
+        "n1-111",
+        "n1-112"
+      ],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "rmsprop": {
+      "key": "Nadam",
+      "text": "RMSprop",
+      "forward": "G",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n1:раздел:адаптивныеметодыградиентногоспуска",
+          "source": [
+            "n1-101"
+          ],
+          "target": [
+            "n1-99"
+          ]
+        }
+      ],
+      "pages": [
+        "n1-99"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "adamax": {
+      "key": "Nadam",
+      "text": "Adamax",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "sgd": {
+      "key": "Nadam",
+      "text": "SGD",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [],
+      "pages": [
+        "n1-81",
+        "n1-82",
+        "n1-87",
+        "n1-88"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "ftrl": {
+      "key": "Nadam",
+      "text": "Ftrl",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "momentum": {
+      "key": "Nadam",
+      "text": "Momentum",
+      "forward": "H",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n1-90",
+        "n1-92"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    }
+  },
+  "e1-73": {
+    "resnext": {
+      "key": "ResNet",
+      "text": "ResNeXt",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "senet": {
+      "key": "ResNet",
+      "text": "SENet",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "resnest": {
+      "key": "ResNet",
+      "text": "ResNeSt",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "mobilenet": {
+      "key": "ResNet",
+      "text": "MobileNet",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-79",
+            "e1-80"
+          ]
+        },
+        {
+          "group": "e1:модель:backbone",
+          "source": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ]
+        },
+        {
+          "group": "e1:шаблон:семействосетей",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-79",
+            "e1-80"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-79",
+        "e1-80",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "vgg": {
+      "key": "ResNet",
+      "text": "VGG",
+      "forward": "V",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:backbone",
+          "source": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ]
+        },
+        {
+          "group": "e1:раздел:краткаяисториякомпьютерногозрения",
+          "source": [
+            "e1-11"
+          ],
+          "target": [
+            "e1-11"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-11",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "vgg16": {
+      "key": "ResNet",
+      "text": "VGG16",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "e1:модель:alexnet",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-70"
+          ]
+        },
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-70"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-70"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "sknet": {
+      "key": "ResNet",
+      "text": "SKNet",
+      "forward": "?",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "densenet": {
+      "key": "ResNet",
+      "text": "DenseNet",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "vgg19": {
+      "key": "ResNet",
+      "text": "VGG19",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:alexnet",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-70"
+          ]
+        },
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-70"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-70"
+      ],
+      "in_pool": false
+    },
+    "googlenet": {
+      "key": "ResNet",
+      "text": "GoogLeNet",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:backbone",
+          "source": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-120"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-120"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-120"
+      ],
+      "in_pool": false
+    },
+    "inception": {
+      "key": "ResNet",
+      "text": "Inception",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-77",
+            "e1-78"
+          ]
+        },
+        {
+          "group": "e1:шаблон:семействосетей",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-78"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-77",
+        "e1-78"
+      ],
+      "in_pool": false
+    },
+    "vit": {
+      "key": "ResNet",
+      "text": "ViT",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-82"
+          ]
+        },
+        {
+          "group": "e1:раздел:краткаяисториякомпьютерногозрения",
+          "source": [
+            "e1-11"
+          ],
+          "target": [
+            "e1-12"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-12",
+        "e1-82"
+      ],
+      "in_pool": false
+    },
+    "cnn": {
+      "key": "ResNet",
+      "text": "CNN",
+      "forward": "A",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:раздел:краткаяисториякомпьютерногозрения",
+          "source": [
+            "e1-11"
+          ],
+          "target": [
+            "e1-11",
+            "e1-12"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-11",
+        "e1-12",
+        "e1-82",
+        "e1-84",
+        "e1-85",
+        "e1-86",
+        "e1-105",
+        "e1-136",
+        "e1-137"
+      ],
+      "in_pool": false
+    },
+    "mit": {
+      "key": "ResNet",
+      "text": "MIT",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "e1:раздел:краткаяисториякомпьютерногозрения",
+          "source": [
+            "e1-11"
+          ],
+          "target": [
+            "e1-9"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-9"
+      ],
+      "in_pool": false
+    },
+    "sam": {
+      "key": "ResNet",
+      "text": "SAM",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "e1:раздел:краткаяисториякомпьютерногозрения",
+          "source": [
+            "e1-11"
+          ],
+          "target": [
+            "e1-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-14"
+      ],
+      "in_pool": false
+    },
+    "efficientnet": {
+      "key": "ResNet",
+      "text": "EfficientNet",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-81"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-81"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-81"
+      ],
+      "in_pool": false
+    },
+    "imagenet": {
+      "key": "ResNet",
+      "text": "Imagenet",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-84",
+            "e1-85",
+            "e1-86"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-32",
+            "e1-84",
+            "e1-85",
+            "e1-86"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-32",
+        "e1-53",
+        "e1-69",
+        "e1-84",
+        "e1-85",
+        "e1-86"
+      ],
+      "in_pool": false
+    },
+    "retinanet": {
+      "key": "ResNet",
+      "text": "RetinaNet",
+      "forward": "?",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-95"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-95",
+            "e1-105",
+            "e1-125",
+            "e1-126"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-125",
+        "e1-126"
+      ],
+      "in_pool": false
+    },
+    "backbone": {
+      "key": "ResNet",
+      "text": "Backbone",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-87"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-87",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-120"
+      ],
+      "in_pool": false
+    },
+    "convolution": {
+      "key": "ResNet",
+      "text": "convolution",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-74",
+            "e1-79",
+            "e1-80"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-44",
+        "e1-45",
+        "e1-46",
+        "e1-74",
+        "e1-79",
+        "e1-80"
+      ],
+      "in_pool": false
+    },
+    "depthwiseseparableconvolution": {
+      "key": "ResNet",
+      "text": "Depthwise Separable Convolution",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-79",
+            "e1-80"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-79",
+        "e1-80"
+      ],
+      "in_pool": false
+    },
+    "inceptionv14": {
+      "key": "ResNet",
+      "text": "Inception v1-4",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-78"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-78"
+      ],
+      "in_pool": false
+    },
+    "maxpool": {
+      "key": "ResNet",
+      "text": "max pool",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-78"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-78"
+      ],
+      "in_pool": false
+    },
+    "network": {
+      "key": "ResNet",
+      "text": "Network",
+      "forward": "G",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-77"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-77",
+        "e1-133"
+      ],
+      "in_pool": false
+    },
+    "pointwiseconvolution": {
+      "key": "ResNet",
+      "text": "Pointwise convolution",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-74"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-74"
+      ],
+      "in_pool": false
+    },
+    "residualblock": {
+      "key": "ResNet",
+      "text": "Residual block",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-73"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-73"
+      ],
+      "in_pool": false
+    },
+    "skipconnection": {
+      "key": "ResNet",
+      "text": "skip connection",
+      "forward": "?",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-73"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-73"
+      ],
+      "in_pool": false
+    },
+    "ssd": {
+      "key": "ResNet",
+      "text": "SSD",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-95"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-122",
+        "e1-123",
+        "e1-124",
+        "e1-125",
+        "e1-126"
+      ],
+      "in_pool": false
+    },
+    "swintransformer": {
+      "key": "ResNet",
+      "text": "Swin Transformer",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-83"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-83"
+      ],
+      "in_pool": false
+    },
+    "transferlearning": {
+      "key": "ResNet",
+      "text": "Transfer Learning",
+      "forward": "H",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-88",
+            "e1-89"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-88",
+        "e1-89"
+      ],
+      "in_pool": false
+    },
+    "transformer": {
+      "key": "ResNet",
+      "text": "Transformer",
+      "forward": "G",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-82",
+            "e1-83"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-12",
+        "e1-82",
+        "e1-83"
+      ],
+      "in_pool": false
+    },
+    "visiontransformer": {
+      "key": "ResNet",
+      "text": "Vision Transformer",
+      "forward": "V",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-82"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-12",
+        "e1-82"
+      ],
+      "in_pool": false
+    },
+    "yolo": {
+      "key": "ResNet",
+      "text": "YOLO",
+      "forward": "A",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-73"
+          ],
+          "target": [
+            "e1-95"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-120",
+        "e1-121",
+        "e1-133",
+        "e1-136"
+      ],
+      "in_pool": false
+    },
+    "alexnet": {
+      "key": "ResNet",
+      "text": "AlexNet",
+      "forward": "A",
+      "reverse": "A",
+      "rule": null,
+      "relation": "A",
+      "via": [
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-69"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-69"
+      ],
+      "in_pool": false
+    },
+    "centernet": {
+      "key": "ResNet",
+      "text": "CenterNet",
+      "forward": "?",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-138"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-138"
+      ],
+      "in_pool": false
+    },
+    "efficentnet": {
+      "key": "ResNet",
+      "text": "EfficentNet",
+      "forward": "X",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-139"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-139"
+      ],
+      "in_pool": false
+    }
+  },
+  "e1-79": {
+    "resnet": {
+      "key": "MobileNet",
+      "text": "ResNet",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-73"
+          ]
+        },
+        {
+          "group": "e1:модель:backbone",
+          "source": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ]
+        },
+        {
+          "group": "e1:шаблон:семействосетей",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-73"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-11",
+            "e1-73",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-11",
+        "e1-73",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "efficientnet": {
+      "key": "MobileNet",
+      "text": "EfficientNet",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-81"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-81"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-81"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "visiontransformer": {
+      "key": "MobileNet",
+      "text": "VisionTransformer",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-82"
+          ]
+        }
+      ],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "googlenet": {
+      "key": "MobileNet",
+      "text": "GoogLeNet",
+      "forward": "G",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:backbone",
+          "source": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-120"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-120"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-120"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "vgg": {
+      "key": "MobileNet",
+      "text": "VGG",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:backbone",
+          "source": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-11",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "inception": {
+      "key": "MobileNet",
+      "text": "Inception",
+      "forward": "A",
+      "reverse": "A",
+      "rule": null,
+      "relation": "A",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-77",
+            "e1-78"
+          ]
+        },
+        {
+          "group": "e1:шаблон:семействосетей",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-78"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-77",
+        "e1-78"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "densenet": {
+      "key": "MobileNet",
+      "text": "DenseNet",
+      "forward": "A",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "squeezenet": {
+      "key": "MobileNet",
+      "text": "SqueezeNet",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "imagenet": {
+      "key": "MobileNet",
+      "text": "Imagenet",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-84",
+            "e1-85",
+            "e1-86"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-32",
+            "e1-84",
+            "e1-85",
+            "e1-86"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-32",
+        "e1-53",
+        "e1-69",
+        "e1-84",
+        "e1-85",
+        "e1-86"
+      ],
+      "in_pool": false
+    },
+    "retinanet": {
+      "key": "MobileNet",
+      "text": "RetinaNet",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-95"
+          ]
+        },
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-95",
+            "e1-105",
+            "e1-125",
+            "e1-126"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-125",
+        "e1-126"
+      ],
+      "in_pool": false
+    },
+    "backbone": {
+      "key": "MobileNet",
+      "text": "Backbone",
+      "forward": "C",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-87"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-87",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-120"
+      ],
+      "in_pool": false
+    },
+    "convolution": {
+      "key": "MobileNet",
+      "text": "convolution",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-74",
+            "e1-79",
+            "e1-80"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-44",
+        "e1-45",
+        "e1-46",
+        "e1-74",
+        "e1-79",
+        "e1-80"
+      ],
+      "in_pool": false
+    },
+    "depthwiseseparableconvolution": {
+      "key": "MobileNet",
+      "text": "Depthwise Separable Convolution",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-79",
+            "e1-80"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-79",
+        "e1-80"
+      ],
+      "in_pool": false
+    },
+    "inceptionv14": {
+      "key": "MobileNet",
+      "text": "Inception v1-4",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-78"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-78"
+      ],
+      "in_pool": false
+    },
+    "maxpool": {
+      "key": "MobileNet",
+      "text": "max pool",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-78"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-78"
+      ],
+      "in_pool": false
+    },
+    "network": {
+      "key": "MobileNet",
+      "text": "Network",
+      "forward": "H",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-77"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-77",
+        "e1-133"
+      ],
+      "in_pool": false
+    },
+    "pointwiseconvolution": {
+      "key": "MobileNet",
+      "text": "Pointwise convolution",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-74"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-74"
+      ],
+      "in_pool": false
+    },
+    "residualblock": {
+      "key": "MobileNet",
+      "text": "Residual block",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-73"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-73"
+      ],
+      "in_pool": false
+    },
+    "skipconnection": {
+      "key": "MobileNet",
+      "text": "skip connection",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-73"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-73"
+      ],
+      "in_pool": false
+    },
+    "ssd": {
+      "key": "MobileNet",
+      "text": "SSD",
+      "forward": "H",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-95"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-122",
+        "e1-123",
+        "e1-124",
+        "e1-125",
+        "e1-126"
+      ],
+      "in_pool": false
+    },
+    "swintransformer": {
+      "key": "MobileNet",
+      "text": "Swin Transformer",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-83"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-83"
+      ],
+      "in_pool": false
+    },
+    "transferlearning": {
+      "key": "MobileNet",
+      "text": "Transfer Learning",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-88",
+            "e1-89"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-88",
+        "e1-89"
+      ],
+      "in_pool": false
+    },
+    "transformer": {
+      "key": "MobileNet",
+      "text": "Transformer",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-82",
+            "e1-83"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-12",
+        "e1-82",
+        "e1-83"
+      ],
+      "in_pool": false
+    },
+    "vgg16": {
+      "key": "MobileNet",
+      "text": "VGG16",
+      "forward": "A",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-70"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-70"
+      ],
+      "in_pool": false
+    },
+    "vgg19": {
+      "key": "MobileNet",
+      "text": "VGG19",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-70"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-70"
+      ],
+      "in_pool": false
+    },
+    "vit": {
+      "key": "MobileNet",
+      "text": "ViT",
+      "forward": "V",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-82"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-12",
+        "e1-82"
+      ],
+      "in_pool": false
+    },
+    "yolo": {
+      "key": "MobileNet",
+      "text": "YOLO",
+      "forward": "H",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:модель:cnn",
+          "source": [
+            "e1-79",
+            "e1-80"
+          ],
+          "target": [
+            "e1-95"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-120",
+        "e1-121",
+        "e1-133",
+        "e1-136"
+      ],
+      "in_pool": false
+    },
+    "alexnet": {
+      "key": "MobileNet",
+      "text": "AlexNet",
+      "forward": "A",
+      "reverse": "A",
+      "rule": null,
+      "relation": "A",
+      "via": [
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-69"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-69"
+      ],
+      "in_pool": false
+    },
+    "centernet": {
+      "key": "MobileNet",
+      "text": "CenterNet",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-138"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-138"
+      ],
+      "in_pool": false
+    },
+    "efficentnet": {
+      "key": "MobileNet",
+      "text": "EfficentNet",
+      "forward": "U",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e1:суффикс:net",
+          "source": [
+            "e1-79",
+            "e1-80",
+            "e1-106",
+            "e1-107",
+            "e1-108",
+            "e1-109",
+            "e1-110",
+            "e1-111",
+            "e1-113",
+            "e1-114",
+            "e1-115"
+          ],
+          "target": [
+            "e1-139"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-139"
+      ],
+      "in_pool": false
+    }
+  },
+  "e1-137": {
+    "roipool": {
+      "key": "RoI Align",
+      "text": "RoI Pool",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "rpn": {
+      "key": "RoI Align",
+      "text": "RPN",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "e1:модель:architecture",
+          "source": [
+            "e1-137"
+          ],
+          "target": [
+            "e1-133",
+            "e1-134",
+            "e1-136"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-133",
+        "e1-134",
+        "e1-136"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "roicrop": {
+      "key": "RoI Align",
+      "text": "RoI Crop",
+      "forward": "A",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "roipooling": {
+      "key": "RoI Align",
+      "text": "RoI Pooling",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "e1:модель:architecture",
+          "source": [
+            "e1-137"
+          ],
+          "target": [
+            "e1-134",
+            "e1-135"
+          ]
+        }
+      ],
+      "pages": [
+        "e1-134",
+        "e1-135"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "featuremap": {
+      "key": "RoI Align",
+      "text": "Feature Map",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "anchorbox": {
+      "key": "RoI Align",
+      "text": "Anchor Box",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "nms": {
+      "key": "RoI Align",
+      "text": "NMS",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "softmax": {
+      "key": "RoI Align",
+      "text": "Softmax",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "lossfunction": {
+      "key": "RoI Align",
+      "text": "Loss Function",
+      "forward": "G",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    }
+  },
+  "n3-20": {
+    "gru": {
+      "key": "LSTM",
+      "text": "GRU",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-2",
+            "n3-17",
+            "n3-26",
+            "n3-27",
+            "n3-28"
+          ]
+        },
+        {
+          "group": "n3:модель:recurrentvisualattention",
+          "source": [
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-26",
+            "n3-27",
+            "n3-28"
+          ]
+        },
+        {
+          "group": "n3:раздел:сегодня",
+          "source": [
+            "n3-2"
+          ],
+          "target": [
+            "n3-2"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-2",
+        "n3-17",
+        "n3-26",
+        "n3-27",
+        "n3-28"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "rnn": {
+      "key": "LSTM",
+      "text": "RNN",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [
+        "n3-1",
+        "n3-9",
+        "n3-10",
+        "n3-11",
+        "n3-12",
+        "n3-16",
+        "n3-19",
+        "n3-53"
+      ],
+      "in_pool": true,
+      "named": "?",
+      "name_code": "?"
+    },
+    "elman": {
+      "key": "LSTM",
+      "text": "Elman",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "attention": {
+      "key": "LSTM",
+      "text": "ATTENTION",
+      "forward": "S",
+      "reverse": "S",
+      "rule": null,
+      "relation": "S",
+      "via": [
+        {
+          "group": "n3:модель:recurrentvisualattention",
+          "source": [
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-36",
+            "n3-37",
+            "n3-38",
+            "n3-39",
+            "n3-40",
+            "n3-41",
+            "n3-42",
+            "n3-43",
+            "n3-44",
+            "n3-45",
+            "n3-46",
+            "n3-47",
+            "n3-48",
+            "n3-49"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-36",
+        "n3-37",
+        "n3-38",
+        "n3-39",
+        "n3-40",
+        "n3-41",
+        "n3-42",
+        "n3-43",
+        "n3-44",
+        "n3-45",
+        "n3-46",
+        "n3-47",
+        "n3-48",
+        "n3-49",
+        "n3-59",
+        "n3-77",
+        "n3-78",
+        "n3-80",
+        "n3-81",
+        "n3-82",
+        "n3-83",
+        "n3-84",
+        "n3-85",
+        "n3-90",
+        "n3-92",
+        "n3-93",
+        "n3-94",
+        "n3-95",
+        "n3-96",
+        "n3-97",
+        "n3-98",
+        "n3-99",
+        "n3-100",
+        "n3-103",
+        "n3-104",
+        "n3-117",
+        "n3-134",
+        "n3-135",
+        "n3-136",
+        "n3-137",
+        "n3-138"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "attentivereader": {
+      "key": "LSTM",
+      "text": "Attentive Reader",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "n3:модель:sequencetosequence",
+          "source": [
+            "n3-69"
+          ],
+          "target": [
+            "n3-70"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-70"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "cnn": {
+      "key": "LSTM",
+      "text": "CNN",
+      "forward": "X",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "n3-30"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "birnn": {
+      "key": "LSTM",
+      "text": "BiRNN",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "stackedrnn": {
+      "key": "LSTM",
+      "text": "Stacked RNN",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "encoderdecoder": {
+      "key": "LSTM",
+      "text": "ENCODER-DECODER",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "n3:модель:sequencetosequence",
+          "source": [
+            "n3-69"
+          ],
+          "target": [
+            "n3-50",
+            "n3-56",
+            "n3-57"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-50",
+        "n3-56",
+        "n3-57",
+        "n3-89",
+        "n3-103",
+        "n3-104"
+      ],
+      "in_pool": false
+    },
+    "fovealglimpses": {
+      "key": "LSTM",
+      "text": "FOVEAL GLIMPSES",
+      "forward": "H",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:recurrentvisualattention",
+          "source": [
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-34"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-34"
+      ],
+      "in_pool": false
+    },
+    "impatientreader": {
+      "key": "LSTM",
+      "text": "Impatient Reader",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:sequencetosequence",
+          "source": [
+            "n3-69"
+          ],
+          "target": [
+            "n3-71"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-71"
+      ],
+      "in_pool": false
+    },
+    "recurrentvisualattention": {
+      "key": "LSTM",
+      "text": "RECURRENT VISUAL ATTENTION",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "n3:модель:sequencetosequence",
+          "source": [
+            "n3-69"
+          ],
+          "target": [
+            "n3-47",
+            "n3-48",
+            "n3-49"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-36",
+        "n3-37",
+        "n3-38",
+        "n3-39",
+        "n3-40",
+        "n3-41",
+        "n3-42",
+        "n3-43",
+        "n3-44",
+        "n3-45",
+        "n3-46",
+        "n3-47",
+        "n3-48",
+        "n3-49"
+      ],
+      "in_pool": false
+    },
+    "softattention": {
+      "key": "LSTM",
+      "text": "soft attention",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:sequencetosequence",
+          "source": [
+            "n3-69"
+          ],
+          "target": [
+            "n3-59"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-59",
+        "n3-77",
+        "n3-81",
+        "n3-83",
+        "n3-85"
+      ],
+      "in_pool": false
+    },
+    "backpropagation": {
+      "key": "LSTM",
+      "text": "backpropagation",
+      "forward": "X",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-7"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-7"
+      ],
+      "in_pool": false
+    },
+    "candidatecellstate": {
+      "key": "LSTM",
+      "text": "candidate cell state",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-21"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-21"
+      ],
+      "in_pool": false
+    },
+    "explodinggradients": {
+      "key": "LSTM",
+      "text": "exploding gradients",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-13"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-13"
+      ],
+      "in_pool": false
+    },
+    "forgetgate": {
+      "key": "LSTM",
+      "text": "forget gate",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-20"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-20"
+      ],
+      "in_pool": false
+    },
+    "gatedrecurrentunits": {
+      "key": "LSTM",
+      "text": "Gated Recurrent Units",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-26"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-26"
+      ],
+      "in_pool": false
+    },
+    "inputgate": {
+      "key": "LSTM",
+      "text": "Input gate",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-20",
+            "n3-21"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-20",
+        "n3-21"
+      ],
+      "in_pool": false
+    },
+    "peepholes": {
+      "key": "LSTM",
+      "text": "peepholes",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-23"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-23"
+      ],
+      "in_pool": false
+    },
+    "resnet": {
+      "key": "LSTM",
+      "text": "ResNet",
+      "forward": "X",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-19"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-19"
+      ],
+      "in_pool": false
+    },
+    "vanishinggradients": {
+      "key": "LSTM",
+      "text": "vanishing gradients",
+      "forward": "C",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-13"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-13"
+      ],
+      "in_pool": false
+    },
+    "внимание": {
+      "key": "LSTM",
+      "text": "ВНИМАНИЕ",
+      "forward": "S",
+      "reverse": "S",
+      "rule": null,
+      "relation": "S",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-1",
+            "n3-2"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-1",
+        "n3-2",
+        "n3-29",
+        "n3-30",
+        "n3-31",
+        "n3-32",
+        "n3-33",
+        "n3-44",
+        "n3-50",
+        "n3-58",
+        "n3-59",
+        "n3-60",
+        "n3-61",
+        "n3-62",
+        "n3-63",
+        "n3-100",
+        "n3-101",
+        "n3-144",
+        "n3-145",
+        "n3-150"
+      ],
+      "in_pool": false
+    },
+    "трансформер": {
+      "key": "LSTM",
+      "text": "ТРАНСФОРМЕР",
+      "forward": "G",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:rnn",
+          "source": [
+            "n3-2",
+            "n3-17",
+            "n3-18",
+            "n3-19",
+            "n3-20",
+            "n3-21",
+            "n3-22",
+            "n3-23",
+            "n3-24",
+            "n3-25"
+          ],
+          "target": [
+            "n3-1",
+            "n3-2"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-1",
+        "n3-2",
+        "n3-116",
+        "n3-128",
+        "n3-146"
+      ],
+      "in_pool": false
+    }
+  },
+  "n3-94": {
+    "crossattention": {
+      "key": "Self-attention",
+      "text": "Cross-attention",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "multiheadattention": {
+      "key": "Self-attention",
+      "text": "Multi-head attention",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "temporalattention": {
+      "key": "Self-attention",
+      "text": "Temporal attention",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "encoderdecoder": {
+      "key": "Self-attention",
+      "text": "ENCODER-DECODER",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "n3:модель:showattendandtell",
+          "source": [
+            "n3-90",
+            "n3-92",
+            "n3-93",
+            "n3-94",
+            "n3-95",
+            "n3-96",
+            "n3-97"
+          ],
+          "target": [
+            "n3-89"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-50",
+        "n3-56",
+        "n3-57",
+        "n3-89",
+        "n3-103",
+        "n3-104"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "feedforwardlayer": {
+      "key": "Self-attention",
+      "text": "feedforward layer",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "n3:модель:showattendandtell",
+          "source": [
+            "n3-90",
+            "n3-92",
+            "n3-93",
+            "n3-94",
+            "n3-95",
+            "n3-96",
+            "n3-97"
+          ],
+          "target": [
+            "n3-90"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-90"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "localattention": {
+      "key": "Self-attention",
+      "text": "Local attention",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "globalattention": {
+      "key": "Self-attention",
+      "text": "Global attention",
+      "forward": "G",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "feedforwardattention": {
+      "key": "Self-attention",
+      "text": "Feed-forward attention",
+      "forward": "V",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    }
+  },
+  "n3-134": {
+    "groupedqueryattention": {
+      "key": "KV-кэш",
+      "text": "Grouped-Query Attention",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "n3:модель:архитектуры",
+          "source": [
+            "n3-134",
+            "n3-135",
+            "n3-136",
+            "n3-137",
+            "n3-138"
+          ],
+          "target": [
+            "n3-134",
+            "n3-135",
+            "n3-136",
+            "n3-137",
+            "n3-138"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-134",
+        "n3-135",
+        "n3-136",
+        "n3-137",
+        "n3-138"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "weightedkvcache": {
+      "key": "KV-кэш",
+      "text": "Weighted-KV-Cache",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "sequentialkvcache": {
+      "key": "KV-кэш",
+      "text": "Sequential-KV-Cache",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "flashattention": {
+      "key": "KV-кэш",
+      "text": "FLASHATTENTION",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:архитектуры",
+          "source": [
+            "n3-134",
+            "n3-135",
+            "n3-136",
+            "n3-137",
+            "n3-138"
+          ],
+          "target": [
+            "n3-139",
+            "n3-140",
+            "n3-141",
+            "n3-142",
+            "n3-143"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-139",
+        "n3-140",
+        "n3-141",
+        "n3-142",
+        "n3-143"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "rotarypositionembeddings": {
+      "key": "KV-кэш",
+      "text": "ROTARY POSITION EMBEDDINGS",
+      "forward": "U",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "n3:модель:архитектуры",
+          "source": [
+            "n3-134",
+            "n3-135",
+            "n3-136",
+            "n3-137",
+            "n3-138"
+          ],
+          "target": [
+            "n3-121",
+            "n3-122",
+            "n3-123",
+            "n3-124",
+            "n3-125"
+          ]
+        }
+      ],
+      "pages": [
+        "n3-121",
+        "n3-122",
+        "n3-123",
+        "n3-124",
+        "n3-125"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "selfattentioncache": {
+      "key": "KV-кэш",
+      "text": "Self-Attention Cache",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "valuekeybuffer": {
+      "key": "KV-кэш",
+      "text": "Value-Key Buffer",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "tokenvaluestorage": {
+      "key": "KV-кэш",
+      "text": "Token-Value Storage",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "attentionmemory": {
+      "key": "KV-кэш",
+      "text": "Attention Memory",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "queryvaluecache": {
+      "key": "KV-кэш",
+      "text": "Query-Value Cache",
+      "forward": "G",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    }
+  },
+  "e2-13": {
+    "densenet": {
+      "key": "U-Net",
+      "text": "DenseNet",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "resnet": {
+      "key": "U-Net",
+      "text": "ResNet",
+      "forward": "G",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "e2-19"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "vnet": {
+      "key": "U-Net",
+      "text": "V-Net",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "3dunet": {
+      "key": "U-Net",
+      "text": "3D U-Net",
+      "forward": "V",
+      "reverse": "?",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-23"
+      ],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "backbone": {
+      "key": "U-Net",
+      "text": "backbone",
+      "forward": "H",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-8"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-8"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "conv": {
+      "key": "U-Net",
+      "text": "Conv",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-14"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "vgg": {
+      "key": "U-Net",
+      "text": "VGG",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [],
+      "pages": [
+        "e2-50"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "inception": {
+      "key": "U-Net",
+      "text": "Inception",
+      "forward": "X",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "swintransformer": {
+      "key": "U-Net",
+      "text": "Swin Transformer",
+      "forward": "G",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "efficientnet": {
+      "key": "U-Net",
+      "text": "EfficientNet",
+      "forward": "G",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "deeplab": {
+      "key": "U-Net",
+      "text": "DeepLab",
+      "forward": "V",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-2",
+            "e2-28"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-2",
+        "e2-28",
+        "e2-29"
+      ],
+      "in_pool": false
+    },
+    "dilatedconvolutions": {
+      "key": "U-Net",
+      "text": "Dilated Convolutions",
+      "forward": "V",
+      "reverse": "?",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-25",
+            "e2-26",
+            "e2-27",
+            "e2-28"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-25",
+        "e2-26",
+        "e2-27",
+        "e2-28"
+      ],
+      "in_pool": false
+    },
+    "fcn": {
+      "key": "U-Net",
+      "text": "FCN",
+      "forward": "V",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-2"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-2"
+      ],
+      "in_pool": false
+    },
+    "loss": {
+      "key": "U-Net",
+      "text": "Loss",
+      "forward": "C",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-20"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-20"
+      ],
+      "in_pool": false
+    },
+    "maxpooling": {
+      "key": "U-Net",
+      "text": "Max pooling",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-9",
+            "e2-10",
+            "e2-11",
+            "e2-12",
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-9",
+        "e2-10",
+        "e2-11",
+        "e2-12",
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "pooling": {
+      "key": "U-Net",
+      "text": "pooling",
+      "forward": "G",
+      "reverse": "?",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-9",
+            "e2-10",
+            "e2-11",
+            "e2-12",
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-9",
+        "e2-10",
+        "e2-11",
+        "e2-12",
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "pspnet": {
+      "key": "U-Net",
+      "text": "PSPNet",
+      "forward": "V",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-2",
+            "e2-24"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-2",
+        "e2-24"
+      ],
+      "in_pool": false
+    },
+    "relu": {
+      "key": "U-Net",
+      "text": "ReLU",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "skipconnections": {
+      "key": "U-Net",
+      "text": "Skip-connections",
+      "forward": "C",
+      "reverse": "?",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-16",
+            "e2-17",
+            "e2-18"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-16",
+        "e2-17",
+        "e2-18"
+      ],
+      "in_pool": false
+    },
+    "unet+": {
+      "key": "U-Net",
+      "text": "U-Net+",
+      "forward": "V",
+      "reverse": "V",
+      "rule": "V",
+      "relation": "V",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ],
+          "target": [
+            "e2-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-23"
+      ],
+      "in_pool": false
+    }
+  },
+  "e2-24": {
+    "pspn": {
+      "key": "PSPNet",
+      "text": "PSPN",
+      "forward": "S",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "deeplabv3+": {
+      "key": "PSPNet",
+      "text": "DeepLabv3+",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "fpn": {
+      "key": "PSPNet",
+      "text": "FPN",
+      "forward": "A",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "deeplab": {
+      "key": "PSPNet",
+      "text": "DeepLab",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-2",
+            "e2-28"
+          ]
+        },
+        {
+          "group": "e2:модель:dilatedconvolutions",
+          "source": [
+            "e2-24"
+          ],
+          "target": [
+            "e2-28",
+            "e2-29"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-2",
+        "e2-28",
+        "e2-29"
+      ],
+      "in_pool": true,
+      "named": "V",
+      "name_code": "V"
+    },
+    "3dunet": {
+      "key": "PSPNet",
+      "text": "3D U-Net",
+      "forward": "A",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-23"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "backbone": {
+      "key": "PSPNet",
+      "text": "backbone",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-8"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-8"
+      ],
+      "in_pool": true,
+      "named": "C",
+      "name_code": "C"
+    },
+    "segnet": {
+      "key": "PSPNet",
+      "text": "SegNet",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "unet": {
+      "key": "PSPNet",
+      "text": "U-Net",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-2",
+            "e2-13",
+            "e2-16",
+            "e2-17",
+            "e2-18",
+            "e2-19",
+            "e2-20",
+            "e2-22",
+            "e2-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-2",
+        "e2-13",
+        "e2-16",
+        "e2-17",
+        "e2-18",
+        "e2-19",
+        "e2-20",
+        "e2-22",
+        "e2-23",
+        "e2-29"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "hrnet": {
+      "key": "PSPNet",
+      "text": "HRNet",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "maskrcnn": {
+      "key": "PSPNet",
+      "text": "Mask R-CNN",
+      "forward": "H",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "e2-70"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "conv": {
+      "key": "PSPNet",
+      "text": "Conv",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "dilatedconvolutions": {
+      "key": "PSPNet",
+      "text": "Dilated Convolutions",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-25",
+            "e2-26",
+            "e2-27",
+            "e2-28"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-25",
+        "e2-26",
+        "e2-27",
+        "e2-28"
+      ],
+      "in_pool": false
+    },
+    "fcn": {
+      "key": "PSPNet",
+      "text": "FCN",
+      "forward": "C",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-2"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-2"
+      ],
+      "in_pool": false
+    },
+    "loss": {
+      "key": "PSPNet",
+      "text": "Loss",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-20"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-20"
+      ],
+      "in_pool": false
+    },
+    "maxpooling": {
+      "key": "PSPNet",
+      "text": "Max pooling",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-9",
+            "e2-10",
+            "e2-11",
+            "e2-12",
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-9",
+        "e2-10",
+        "e2-11",
+        "e2-12",
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "pooling": {
+      "key": "PSPNet",
+      "text": "pooling",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-9",
+            "e2-10",
+            "e2-11",
+            "e2-12",
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-9",
+        "e2-10",
+        "e2-11",
+        "e2-12",
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "relu": {
+      "key": "PSPNet",
+      "text": "ReLU",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-14"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-14"
+      ],
+      "in_pool": false
+    },
+    "skipconnections": {
+      "key": "PSPNet",
+      "text": "Skip-connections",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-16",
+            "e2-17",
+            "e2-18"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-16",
+        "e2-17",
+        "e2-18"
+      ],
+      "in_pool": false
+    },
+    "unet+": {
+      "key": "PSPNet",
+      "text": "U-Net+",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:семантическаясегментация",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-23"
+      ],
+      "in_pool": false
+    },
+    "flownet": {
+      "key": "PSPNet",
+      "text": "FlowNet",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e2:суффикс:net",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-50"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-50"
+      ],
+      "in_pool": false
+    },
+    "resnet": {
+      "key": "PSPNet",
+      "text": "ResNet",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:суффикс:net",
+          "source": [
+            "e2-2",
+            "e2-24"
+          ],
+          "target": [
+            "e2-19"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-19"
+      ],
+      "in_pool": false
+    }
+  },
+  "e2-54": {
+    "tracksort": {
+      "key": "DeepSORT",
+      "text": "TrackSORT",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "visionsort": {
+      "key": "DeepSORT",
+      "text": "VisionSORT",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "clustersort": {
+      "key": "DeepSORT",
+      "text": "ClusterSORT",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "sort": {
+      "key": "DeepSORT",
+      "text": "SORT",
+      "forward": "S",
+      "reverse": "S",
+      "rule": null,
+      "relation": "S",
+      "via": [
+        {
+          "group": "e2:модель:трекингобъектов",
+          "source": [
+            "e2-54"
+          ],
+          "target": [
+            "e2-52",
+            "e2-53",
+            "e2-55"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-52",
+        "e2-53",
+        "e2-55"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "botsort": {
+      "key": "DeepSORT",
+      "text": "BoT-SORT",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [
+        {
+          "group": "e2:суффикс:sort",
+          "source": [
+            "e2-54"
+          ],
+          "target": [
+            "e2-55"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-55"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "bytetrack": {
+      "key": "DeepSORT",
+      "text": "ByteTrack",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "e2-55"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "fairmot": {
+      "key": "DeepSORT",
+      "text": "FairMOT",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "sdp": {
+      "key": "DeepSORT",
+      "text": "SDP",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "kcf": {
+      "key": "DeepSORT",
+      "text": "KCF",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "mot17": {
+      "key": "DeepSORT",
+      "text": "MOT17",
+      "forward": "H",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    }
+  },
+  "e2-58": {
+    "mota": {
+      "key": "HOTA",
+      "text": "MOTA",
+      "forward": "G",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:оценкакачестватрекинга",
+          "source": [
+            "e2-58"
+          ],
+          "target": [
+            "e2-56"
+          ]
+        },
+        {
+          "group": "e2:раздел:оценкакачестватрекинга",
+          "source": [
+            "e2-58"
+          ],
+          "target": [
+            "e2-56"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-56"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "map": {
+      "key": "HOTA",
+      "text": "mAP",
+      "forward": "S",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "tpa": {
+      "key": "HOTA",
+      "text": "TPA",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "idf1": {
+      "key": "HOTA",
+      "text": "IDF1",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e2:модель:оценкакачестватрекинга",
+          "source": [
+            "e2-58"
+          ],
+          "target": [
+            "e2-57"
+          ]
+        },
+        {
+          "group": "e2:раздел:оценкакачестватрекинга",
+          "source": [
+            "e2-58"
+          ],
+          "target": [
+            "e2-57"
+          ]
+        }
+      ],
+      "pages": [
+        "e2-57"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "motp": {
+      "key": "HOTA",
+      "text": "MOTP",
+      "forward": "G",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "det": {
+      "key": "HOTA",
+      "text": "DET",
+      "forward": "A",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "ass": {
+      "key": "HOTA",
+      "text": "ASS",
+      "forward": "A",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "f1": {
+      "key": "HOTA",
+      "text": "F1",
+      "forward": "C",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "e2-57"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    }
+  },
+  "e6-22": {
+    "ssin": {
+      "key": "SSIM",
+      "text": "SSIN",
+      "forward": "S",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [
+        "e6-22"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "siim": {
+      "key": "SSIM",
+      "text": "SIIM",
+      "forward": "S",
+      "reverse": "U",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "sisim": {
+      "key": "SSIM",
+      "text": "SISIM",
+      "forward": "X",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "clipscore": {
+      "key": "SSIM",
+      "text": "CLIPscore",
+      "forward": "A",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-28"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-28"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-28",
+        "e6-29",
+        "e6-30",
+        "e6-31"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "erqa": {
+      "key": "SSIM",
+      "text": "ERQA",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-23"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-23"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "fid": {
+      "key": "SSIM",
+      "text": "FID",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-2",
+            "e6-4",
+            "e6-5"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-2",
+            "e6-4",
+            "e6-5"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-2",
+        "e6-4",
+        "e6-5",
+        "e6-42"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "msim": {
+      "key": "SSIM",
+      "text": "MSIM",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "ssimd": {
+      "key": "SSIM",
+      "text": "SSIMD",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "ssimf": {
+      "key": "SSIM",
+      "text": "SSIMF",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "is": {
+      "key": "SSIM",
+      "text": "IS",
+      "forward": "S",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-2",
+            "e6-6",
+            "e6-7"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-2",
+            "e6-6",
+            "e6-7"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-2",
+        "e6-6",
+        "e6-7"
+      ],
+      "in_pool": false
+    },
+    "mos": {
+      "key": "SSIM",
+      "text": "MOS",
+      "forward": "X",
+      "reverse": "G",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-26"
+      ],
+      "in_pool": false
+    },
+    "plcc": {
+      "key": "SSIM",
+      "text": "PLCC",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-26",
+        "e6-38"
+      ],
+      "in_pool": false
+    },
+    "psnr": {
+      "key": "SSIM",
+      "text": "PSNR",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-21"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-22"
+          ],
+          "target": [
+            "e6-21"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-21"
+      ],
+      "in_pool": false
+    }
+  },
+  "e6-28": {
+    "fidscore": {
+      "key": "CLIPScore",
+      "text": "FIDScore",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "bleu": {
+      "key": "CLIPScore",
+      "text": "BLEU",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "cider": {
+      "key": "CLIPScore",
+      "text": "CIDEr",
+      "forward": "A",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "erqa": {
+      "key": "CLIPScore",
+      "text": "ERQA",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-23"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-23"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-23"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "fid": {
+      "key": "CLIPScore",
+      "text": "FID",
+      "forward": "G",
+      "reverse": "G",
+      "rule": null,
+      "relation": "G",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-2",
+            "e6-4",
+            "e6-5"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-2",
+            "e6-4",
+            "e6-5"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-2",
+        "e6-4",
+        "e6-5",
+        "e6-42"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "is": {
+      "key": "CLIPScore",
+      "text": "IS",
+      "forward": "H",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-2",
+            "e6-6",
+            "e6-7"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-2",
+            "e6-6",
+            "e6-7"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-2",
+        "e6-6",
+        "e6-7"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "iscore": {
+      "key": "CLIPScore",
+      "text": "IScore",
+      "forward": "S",
+      "reverse": "S",
+      "rule": null,
+      "relation": "S",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "inceptionscore": {
+      "key": "CLIPScore",
+      "text": "InceptionScore",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "lsum": {
+      "key": "CLIPScore",
+      "text": "LSUM",
+      "forward": "V",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "biscore": {
+      "key": "CLIPScore",
+      "text": "BIScore",
+      "forward": "A",
+      "reverse": "S",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "vqscore": {
+      "key": "CLIPScore",
+      "text": "VQScore",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "mos": {
+      "key": "CLIPScore",
+      "text": "MOS",
+      "forward": "A",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-26"
+      ],
+      "in_pool": false
+    },
+    "plcc": {
+      "key": "CLIPScore",
+      "text": "PLCC",
+      "forward": "S",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-26"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-26",
+        "e6-38"
+      ],
+      "in_pool": false
+    },
+    "psnr": {
+      "key": "CLIPScore",
+      "text": "PSNR",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-21"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-21"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-21"
+      ],
+      "in_pool": false
+    },
+    "ssim": {
+      "key": "CLIPScore",
+      "text": "SSIM",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:оценкакачествагенерацииизображений",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-22"
+          ]
+        },
+        {
+          "group": "e6:модель:метрикигенерации",
+          "source": [
+            "e6-28"
+          ],
+          "target": [
+            "e6-22"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-22"
+      ],
+      "in_pool": false
+    },
+    "pickscore": {
+      "key": "CLIPScore",
+      "text": "PickScore",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:метрикасоответствия",
+          "source": [
+            "e6-28",
+            "e6-29",
+            "e6-30",
+            "e6-31"
+          ],
+          "target": [
+            "e6-31",
+            "e6-32"
+          ]
+        },
+        {
+          "group": "e6:суффикс:score",
+          "source": [
+            "e6-29",
+            "e6-31"
+          ],
+          "target": [
+            "e6-31",
+            "e6-32"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-31",
+        "e6-32"
+      ],
+      "in_pool": false
+    },
+    "imagereward": {
+      "key": "CLIPScore",
+      "text": "ImageReward",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:метрикасоответствия",
+          "source": [
+            "e6-28",
+            "e6-29",
+            "e6-30",
+            "e6-31"
+          ],
+          "target": [
+            "e6-33",
+            "e6-34"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-33",
+        "e6-34"
+      ],
+      "in_pool": false
+    },
+    "stairreward": {
+      "key": "CLIPScore",
+      "text": "StairReward",
+      "forward": "X",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:метрикасоответствия",
+          "source": [
+            "e6-28",
+            "e6-29",
+            "e6-30",
+            "e6-31"
+          ],
+          "target": [
+            "e6-36"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-36"
+      ],
+      "in_pool": false
+    },
+    "artscore": {
+      "key": "CLIPScore",
+      "text": "ArtScore",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:суффикс:score",
+          "source": [
+            "e6-29",
+            "e6-31"
+          ],
+          "target": [
+            "e6-43"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-43"
+      ],
+      "in_pool": false
+    }
+  },
+  "e6-33": {
+    "stairreward": {
+      "key": "ImageReward",
+      "text": "StairReward",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:метрикасоответствия",
+          "source": [
+            "e6-33",
+            "e6-34"
+          ],
+          "target": [
+            "e6-36"
+          ]
+        },
+        {
+          "group": "e6:суффикс:reward",
+          "source": [
+            "e6-33",
+            "e6-34"
+          ],
+          "target": [
+            "e6-36"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-36"
+      ],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "clipscore": {
+      "key": "ImageReward",
+      "text": "CLIPscore",
+      "forward": "S",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:метрикасоответствия",
+          "source": [
+            "e6-33",
+            "e6-34"
+          ],
+          "target": [
+            "e6-28",
+            "e6-29",
+            "e6-30",
+            "e6-31"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-28",
+        "e6-29",
+        "e6-30",
+        "e6-31"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "pickscore": {
+      "key": "ImageReward",
+      "text": "PickScore",
+      "forward": "X",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:метрикасоответствия",
+          "source": [
+            "e6-33",
+            "e6-34"
+          ],
+          "target": [
+            "e6-31",
+            "e6-32"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-31",
+        "e6-32"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "blipscore": {
+      "key": "ImageReward",
+      "text": "BLIPScore",
+      "forward": "S",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "text2imagescore": {
+      "key": "ImageReward",
+      "text": "Text2ImageScore",
+      "forward": "V",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "diffusionscore": {
+      "key": "ImageReward",
+      "text": "DiffusionScore",
+      "forward": "G",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "vitscore": {
+      "key": "ImageReward",
+      "text": "ViTScore",
+      "forward": "H",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "promptreward": {
+      "key": "ImageReward",
+      "text": "PromptReward",
+      "forward": "A",
+      "reverse": "X",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    }
+  },
+  "e6-69": {
+    "deeplab": {
+      "key": "MODNet",
+      "text": "DeepLab",
+      "forward": "C",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "mattingnet": {
+      "key": "MODNet",
+      "text": "MattingNet",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "?",
+      "name_code": "?"
+    },
+    "trimapnet": {
+      "key": "MODNet",
+      "text": "TrimapNet",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "planenet": {
+      "key": "MODNet",
+      "text": "PlaneNet",
+      "forward": "H",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-65"
+          ]
+        },
+        {
+          "group": "e6:суффикс:net",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-65"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-65"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "absoluterelativeerror": {
+      "key": "MODNet",
+      "text": "Absolute Relative Error",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-64"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-64"
+      ],
+      "in_pool": true,
+      "named": "A",
+      "name_code": "A"
+    },
+    "depthanything": {
+      "key": "MODNet",
+      "text": "DepthAnything",
+      "forward": "X",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-61",
+            "e6-62",
+            "e6-63"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-61",
+        "e6-62",
+        "e6-63"
+      ],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "deepmat": {
+      "key": "MODNet",
+      "text": "DeepMat",
+      "forward": "V",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "?",
+      "name_code": "?"
+    },
+    "portramat": {
+      "key": "MODNet",
+      "text": "PortraMat",
+      "forward": "A",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "S",
+      "name_code": "S"
+    },
+    "facemat": {
+      "key": "MODNet",
+      "text": "FaceMat",
+      "forward": "V",
+      "reverse": "A",
+      "rule": null,
+      "relation": "U",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "?",
+      "name_code": "?"
+    },
+    "trimatnet": {
+      "key": "MODNet",
+      "text": "TrimatNet",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "humanmat": {
+      "key": "MODNet",
+      "text": "HumanMat",
+      "forward": "V",
+      "reverse": "V",
+      "rule": null,
+      "relation": "V",
+      "via": [],
+      "pages": [],
+      "in_pool": true,
+      "named": "U",
+      "name_code": "U"
+    },
+    "depthfromstereo": {
+      "key": "MODNet",
+      "text": "Depth from Stereo",
+      "forward": "G",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-56"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-56"
+      ],
+      "in_pool": false
+    },
+    "kitti": {
+      "key": "MODNet",
+      "text": "KITTI",
+      "forward": "U",
+      "reverse": "H",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-64"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-64"
+      ],
+      "in_pool": false
+    },
+    "lidar": {
+      "key": "MODNet",
+      "text": "Lidar",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-52"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-52"
+      ],
+      "in_pool": false
+    },
+    "midas": {
+      "key": "MODNet",
+      "text": "MiDaS",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-58",
+            "e6-59"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-58",
+        "e6-59"
+      ],
+      "in_pool": false
+    },
+    "monoculardepthestimation": {
+      "key": "MODNet",
+      "text": "Monocular depth estimation",
+      "forward": "X",
+      "reverse": "V",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-57"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-57"
+      ],
+      "in_pool": false
+    },
+    "newcrfs": {
+      "key": "MODNet",
+      "text": "NeW CRFs",
+      "forward": "X",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-60"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-60"
+      ],
+      "in_pool": false
+    },
+    "nyudepth": {
+      "key": "MODNet",
+      "text": "NYU-Depth",
+      "forward": "G",
+      "reverse": "C",
+      "rule": null,
+      "relation": "U",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-64"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-64"
+      ],
+      "in_pool": false
+    },
+    "structuredlightcamera": {
+      "key": "MODNet",
+      "text": "Structured light camera",
+      "forward": "H",
+      "reverse": "H",
+      "rule": null,
+      "relation": "H",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-55"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-55"
+      ],
+      "in_pool": false
+    },
+    "tof": {
+      "key": "MODNet",
+      "text": "ToF",
+      "forward": "X",
+      "reverse": "X",
+      "rule": null,
+      "relation": "X",
+      "via": [
+        {
+          "group": "e6:модель:картаглубины",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-53"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-53"
+      ],
+      "in_pool": false
+    },
+    "resnet": {
+      "key": "MODNet",
+      "text": "ResNet",
+      "forward": "C",
+      "reverse": "C",
+      "rule": null,
+      "relation": "C",
+      "via": [
+        {
+          "group": "e6:суффикс:net",
+          "source": [
+            "e6-69"
+          ],
+          "target": [
+            "e6-58",
+            "e6-59"
+          ]
+        }
+      ],
+      "pages": [
+        "e6-58",
+        "e6-59"
+      ],
+      "in_pool": false
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "question": {
+    "doc-37": {
+      "answer": "ReLU",
+      "q": "Какая активация возвращает максимум из нуля и входа?",
+      "quote": "ФУНКЦИИ АКТИВАЦИИ • Rectified linear unit (ReLU): ReLU(𝑥) = { 0, if 𝑥 < 0, 𝑥, if 𝑥 ≥ 0. 17"
+    }
+  },
+  "edges": {
+    "doc-37": {
+      "elu": {
+        "key": "ReLU",
+        "text": "ELU",
+        "forward": "A",
+        "reverse": "V",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-41"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-41"
+        ],
+        "in_pool": true,
+        "named": "A",
+        "name_code": "A"
+      },
+      "sigmoid": {
+        "key": "ReLU",
+        "text": "Sigmoid",
+        "forward": "S",
+        "reverse": "S",
+        "rule": null,
+        "relation": "S",
+        "via": [],
+        "pages": [],
+        "in_pool": true,
+        "named": "A",
+        "name_code": "A"
+      },
+      "tanh": {
+        "key": "ReLU",
+        "text": "Tanh",
+        "forward": "S",
+        "reverse": "X",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-35"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-35"
+        ],
+        "in_pool": true,
+        "named": "A",
+        "name_code": "A"
+      },
+      "acon": {
+        "key": "ReLU",
+        "text": "ACON",
+        "forward": "S",
+        "reverse": "A",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-44",
+              "doc-45"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-44",
+          "doc-45",
+          "doc-46"
+        ],
+        "in_pool": true,
+        "named": "A",
+        "name_code": "A"
+      },
+      "aconc": {
+        "key": "ReLU",
+        "text": "ACON-C",
+        "forward": "H",
+        "reverse": "V",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-46"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-46"
+        ],
+        "in_pool": true,
+        "named": "A",
+        "name_code": "A"
+      },
+      "activateornot": {
+        "key": "ReLU",
+        "text": "ActivateOrNot",
+        "forward": "H",
+        "reverse": "X",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-44",
+              "doc-45"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-44",
+          "doc-45"
+        ],
+        "in_pool": true,
+        "named": "U",
+        "name_code": "U"
+      },
+      "lrelu": {
+        "key": "ReLU",
+        "text": "LReLU",
+        "forward": "V",
+        "reverse": "V",
+        "rule": null,
+        "relation": "V",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-40"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-40"
+        ],
+        "in_pool": false,
+        "named": "?",
+        "name_code": "?"
+      },
+      "lu": {
+        "key": "ReLU",
+        "text": "LU",
+        "forward": "U",
+        "reverse": "A",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-41"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-41"
+        ],
+        "in_pool": false,
+        "named": "A",
+        "name_code": "A"
+      },
+      "step": {
+        "key": "ReLU",
+        "text": "step",
+        "forward": "A",
+        "reverse": "H",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-36"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-36"
+        ],
+        "in_pool": false,
+        "named": "S",
+        "name_code": "S"
+      },
+      "swish": {
+        "key": "ReLU",
+        "text": "Swish",
+        "forward": "S",
+        "reverse": "A",
+        "rule": null,
+        "relation": "U",
+        "via": [
+          {
+            "group": "doc:раздел:функцииактивации",
+            "source": [
+              "doc-37",
+              "doc-38",
+              "doc-39",
+              "doc-40"
+            ],
+            "target": [
+              "doc-42"
+            ]
+          }
+        ],
+        "pages": [
+          "doc-42"
+        ],
+        "in_pool": false,
+        "named": "A",
+        "name_code": "A"
+      }
+    }
+  },
+  "invalid": [],
+  "unknown": [
+    "ReLU"
+  ],
+  "suggestions": [
+    "ACON",
+    "ACON-C",
+    "ELU"
+  ],
+  "incomplete": false
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LectureQuiz · Проверка заданий</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f1;color:#173b35;font:17px/1.53 system-ui}main{max-width:820px;margin:auto;padding:36px 16px}
+header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+a,summary{color:#12624e}small{color:#506c66}section{background:white;border:1px solid #dce5db;border-radius:20px;padding:clamp(16px,4vw,36px);margin:20px 0}
+button,select,input{font:inherit;color:inherit;padding:11px 15px;border:1px solid #cfddd1;background:#fff;border-radius:12px;cursor:pointer;max-width:100%}button:hover{border-color:#09634f}button:disabled{opacity:.52}button:focus-visible{outline:2px solid teal}button.pick{display:block;width:100%;margin:8px 0;text-align:left}button.chosen{background:#d7eae0}button.primary{color:#fff;background:#09634f}blockquote{padding:16px;margin:12px 0;background:#f4f6ed;border-left:3px solid #a2b977}h2{font-size:22px;line-height:1.28;margin-top:12px}textarea{width:100%;font:inherit;border:1px solid #cfddd1;border-radius:12px;padding:10px}progress{width:100%;accent-color:#09634f;height:9px}#msg{color:#933}p{margin:12px 0}
+</style>
+<main><header><b>LectureQuiz　/　Рецензирование</b><a href="lab.html">К сравнению</a></header>
+<h1>Проверка без названий моделей</h1>
+<p>Сначала решите задание. Затем сверьтесь с фрагментом лекции и оцените, можно ли выдать задание без исправлений. Работайте по одному, до просмотра результатов. Ответы остаются в этой вкладке до выгрузки.</p>
+<div class="row"><label>Набор <select id="group"><option value="full">Целые задания</option><option value="fixed">Заданный ключ</option></select></label><button id="save">Скачать оценки</button><label>Продолжить <input id="load" type="file" accept=".json" style="width:160px"></label></div>
+<p role="alert" id="msg"></p><progress id="done"></progress><section id="card"></section><div class="row"><button id="prev">← Назад</button><small id="status"></small><button id="next">Дальше →</button></div></main>
+<script>
+const source=/*REVIEW*/, $=x=>document.getElementById(x);
+let results={},i=0;
+function el(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
+function button(text,fn,cls){const b=el('button',text);b.onclick=fn;b.className=cls||'';return b}
+function show(){
+ const group=source.tasks[$('group').value],r=group[i],box=$('card'),a=results[r.id];
+ const count=group.filter(r=>results[r.id]?.decision).length;
+ $('done').max=group.length;$('done').value=count;
+ $('status').textContent='Оценено '+count+' из '+group.length;
+ $('prev').disabled=!i;$('next').disabled=i===group.length-1;
+ box.replaceChildren(el('small','Задание '+(i+1)+' из '+group.length),el('h2',r.q));
+ [...r.options,'Несколько верных ответов','Нет верного ответа или неясно условие'].forEach((text,j)=>{
+   const b=button(text,()=>{if(!results[r.id])results[r.id]={answer:j};show()},'pick'+(a?.answer===j?' chosen':''));
+   b.disabled=!!a;box.append(b)
+ });
+ if(!a)return;
+ box.append(el('strong','Предложенный ключ — '+r.options[r.correct]),el('blockquote',r.quote));
+ if(r.why)box.append(el('p',r.why));
+ box.append(el('p','Есть один верный вариант, он следует из фрагмента, пояснение корректно, формулировка ясна и альтернативы правдоподобны?'));
+ const note=el('textarea','');note.placeholder='Причина отказа или комментарий';note.value=a.note||'';note.oninput=()=>a.note=note.value;box.append(note);
+ for(const d of ['Принять','Исправить','Отклонить'])box.append(button(d,()=>{a.decision=d;show()},a.decision===d?'primary':''));
+}
+$('group').onchange=()=>{i=0;show()};$('prev').onclick=()=>{i--;show()};$('next').onclick=()=>{i++;show();$('card').scrollIntoView()};
+$('save').onclick=()=>{const a=el('a','');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:source.version,results},null,2)],{type:'application/json'}));a.download='review-'+source.version+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('load').onchange=async e=>{try{
+ const data=JSON.parse(await e.target.files[0].text());
+ const ids=new Set(Object.values(source.tasks).flat().map(x=>x.id));
+ if(data.version!==source.version||!data.results||Object.entries(data.results).some(([k,a])=>!ids.has(k)||!Number.isInteger(a.answer)||a.answer<0||a.answer>5))throw Error();
+ if(Object.keys(results).length&&!confirm('Заменить текущие оценки загруженными?'))return;
+ results=data.results;$('msg').textContent='';i=0;show();
+}catch{$('msg').textContent='Проверьте версию и формат файла.'}};
+show()
+</script></html>

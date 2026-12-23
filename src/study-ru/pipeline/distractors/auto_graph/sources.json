@@ -1,0 +1,27 @@
+{
+  "n1": {
+    "pages": 115,
+    "title": "Введение в глубокое обучение",
+    "sha256": "1faddee0393ed363405e76745b35a632e370aa61e88dfea796cc1bf80b846c4b"
+  },
+  "n3": {
+    "pages": 150,
+    "title": "Трансформеры",
+    "sha256": "c3ab3e32b4d7153daddca55ee4484d6849aaf8f51b9f00a62fa7018ff483b95d"
+  },
+  "e1": {
+    "pages": 144,
+    "title": "Классификация и детекция",
+    "sha256": "22a12d6fed16b841e58f9fd2dbf7be39808f754521c467e06f4d12664e32a714"
+  },
+  "e2": {
+    "pages": 71,
+    "title": "Сегментация и видео",
+    "sha256": "dff40985b9e769fbf495e99b74361eeba36431cb2a324fed79b836ef681f147a"
+  },
+  "e6": {
+    "pages": 71,
+    "title": "Качество и глубина",
+    "sha256": "dcdc1a71214b1c72a6661ebe07fedd8f6e13f1a71fab6fa184ee6e372629ea80"
+  }
+}

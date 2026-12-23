@@ -1,0 +1,188 @@
+{
+  "pilot": {
+    "E0": {
+      "n": 12,
+      "slots": 36,
+      "complete": 12,
+      "P": 21,
+      "risk": 3,
+      "full": 3,
+      "wtl": [
+        0,
+        12,
+        0
+      ]
+    },
+    "E2": {
+      "n": 12,
+      "slots": 36,
+      "complete": 12,
+      "P": 28,
+      "risk": 0,
+      "full": 8,
+      "wtl": [
+        6,
+        4,
+        2
+      ]
+    },
+    "E4": {
+      "n": 12,
+      "slots": 36,
+      "complete": 12,
+      "P": 32,
+      "risk": 1,
+      "full": 8,
+      "wtl": [
+        7,
+        4,
+        1
+      ]
+    },
+    "S2": {
+      "n": 12,
+      "slots": 17,
+      "complete": 5,
+      "P": 10,
+      "risk": 2,
+      "full": 1,
+      "wtl": [
+        2,
+        3,
+        7
+      ]
+    },
+    "L2": {
+      "n": 12,
+      "slots": 22,
+      "complete": 6,
+      "P": 9,
+      "risk": 0,
+      "full": 2,
+      "wtl": [
+        1,
+        4,
+        7
+      ]
+    },
+    "A2": {
+      "n": 12,
+      "slots": 26,
+      "complete": 7,
+      "P": 11,
+      "risk": 1,
+      "full": 2,
+      "wtl": [
+        2,
+        4,
+        6
+      ]
+    },
+    "N4": {
+      "n": 12,
+      "slots": 36,
+      "complete": 12,
+      "P": 18,
+      "risk": 4,
+      "full": 2,
+      "wtl": [
+        2,
+        5,
+        5
+      ]
+    },
+    "A4": {
+      "n": 12,
+      "slots": 36,
+      "complete": 12,
+      "P": 16,
+      "risk": 3,
+      "full": 2,
+      "wtl": [
+        2,
+        5,
+        5
+      ]
+    }
+  },
+  "transfer": {
+    "E0": {
+      "n": 8,
+      "slots": 24,
+      "complete": 8,
+      "P": 5,
+      "risk": 1,
+      "full": 1,
+      "wtl": [
+        0,
+        8,
+        0
+      ]
+    },
+    "S2": {
+      "n": 8,
+      "slots": 10,
+      "complete": 0,
+      "P": 5,
+      "risk": 0,
+      "full": 0,
+      "wtl": [
+        3,
+        4,
+        1
+      ]
+    },
+    "L2": {
+      "n": 8,
+      "slots": 21,
+      "complete": 6,
+      "P": 10,
+      "risk": 0,
+      "full": 1,
+      "wtl": [
+        5,
+        2,
+        1
+      ]
+    },
+    "A2": {
+      "n": 8,
+      "slots": 22,
+      "complete": 6,
+      "P": 11,
+      "risk": 0,
+      "full": 1,
+      "wtl": [
+        5,
+        2,
+        1
+      ]
+    },
+    "N4": {
+      "n": 8,
+      "slots": 24,
+      "complete": 8,
+      "P": 7,
+      "risk": 0,
+      "full": 1,
+      "wtl": [
+        3,
+        3,
+        2
+      ]
+    },
+    "A4": {
+      "n": 8,
+      "slots": 24,
+      "complete": 8,
+      "P": 13,
+      "risk": 0,
+      "full": 3,
+      "wtl": [
+        4,
+        4,
+        0
+      ]
+    }
+  }
+}

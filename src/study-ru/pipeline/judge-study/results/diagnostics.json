@@ -1,0 +1,252 @@
+{
+  "control": {
+    "n": 31,
+    "agreements": 31,
+    "max_delta": 0.2364218831062317,
+    "inference_seconds": 327.97
+  },
+  "generated": {
+    "qwen": {
+      "supported": {
+        "n": 63,
+        "pass_count": 63,
+        "positive": 47,
+        "tp": 47,
+        "fp": 16,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.746,
+        "recall": 1.0,
+        "f1": 0.8545
+      },
+      "solver_only": {
+        "n": 63,
+        "pass_count": 52,
+        "positive": 30,
+        "tp": 26,
+        "fp": 26,
+        "fn": 4,
+        "tn": 7,
+        "precision": 0.5,
+        "recall": 0.8667,
+        "f1": 0.6341
+      },
+      "option_only": {
+        "n": 63,
+        "pass_count": 2,
+        "positive": 30,
+        "tp": 1,
+        "fp": 1,
+        "fn": 29,
+        "tn": 32,
+        "precision": 0.5,
+        "recall": 0.0333,
+        "f1": 0.0625
+      },
+      "passed": [
+        "initial/e1-129",
+        "recheck/e1-64"
+      ],
+      "unique_passed": [
+        "recheck/e1-64"
+      ],
+      "ready_passed": []
+    },
+    "gemma": {
+      "supported": {
+        "n": 63,
+        "pass_count": 62,
+        "positive": 47,
+        "tp": 47,
+        "fp": 15,
+        "fn": 0,
+        "tn": 1,
+        "precision": 0.7581,
+        "recall": 1.0,
+        "f1": 0.8624
+      },
+      "solver_only": {
+        "n": 63,
+        "pass_count": 57,
+        "positive": 30,
+        "tp": 29,
+        "fp": 28,
+        "fn": 1,
+        "tn": 5,
+        "precision": 0.5088,
+        "recall": 0.9667,
+        "f1": 0.6667
+      },
+      "option_only": {
+        "n": 63,
+        "pass_count": 28,
+        "positive": 30,
+        "tp": 18,
+        "fp": 10,
+        "fn": 12,
+        "tn": 23,
+        "precision": 0.6429,
+        "recall": 0.6,
+        "f1": 0.6207
+      },
+      "passed": [
+        "baseline/n1-24",
+        "baseline/n1-26",
+        "baseline/n1-53",
+        "baseline/n1-80",
+        "baseline/n1-101",
+        "baseline/n1-104",
+        "baseline/e1-105",
+        "baseline/e1-137",
+        "baseline/n3-94",
+        "baseline/n3-96",
+        "baseline/n3-134",
+        "baseline/n3-136",
+        "initial/n1-24",
+        "initial/n1-57",
+        "initial/n1-68",
+        "initial/n1-95",
+        "initial/n1-101",
+        "initial/e1-64",
+        "initial/e1-129",
+        "initial/n3-20",
+        "initial/n3-134",
+        "recheck/n1-20",
+        "recheck/n1-57",
+        "recheck/n1-68",
+        "recheck/n1-69",
+        "recheck/n1-95",
+        "recheck/e1-64"
+      ],
+      "unique_passed": [
+        "baseline/n1-24",
+        "baseline/n1-26",
+        "baseline/n1-53",
+        "baseline/n1-80",
+        "baseline/n1-101",
+        "baseline/n1-104",
+        "baseline/e1-105",
+        "baseline/n3-96",
+        "baseline/n3-134",
+        "baseline/n3-136",
+        "initial/n1-24",
+        "initial/n1-101",
+        "initial/n3-20",
+        "recheck/n1-20",
+        "recheck/n1-69",
+        "recheck/n1-95",
+        "recheck/e1-64"
+      ],
+      "ready_passed": [
+        "baseline/n3-136",
+        "initial/n1-101"
+      ]
+    },
+    "unique": {
+      "same": 38,
+      "better": 16,
+      "worse": 9
+    },
+    "ready": {
+      "same": 38,
+      "worse": 23,
+      "better": 2
+    }
+  },
+  "rules": {
+    "qwen": {
+      "supported": {
+        "n": 10,
+        "pass_count": 10,
+        "positive": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "solver_only": {
+        "n": 10,
+        "pass_count": 1,
+        "positive": 10,
+        "tp": 1,
+        "fp": 0,
+        "fn": 9,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818
+      },
+      "option_only": {
+        "n": 10,
+        "pass_count": 0,
+        "positive": 10,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "tn": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "passed": [],
+      "unique_passed": [],
+      "ready_passed": []
+    },
+    "gemma": {
+      "supported": {
+        "n": 10,
+        "pass_count": 4,
+        "positive": 10,
+        "tp": 4,
+        "fp": 0,
+        "fn": 6,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714
+      },
+      "solver_only": {
+        "n": 10,
+        "pass_count": 3,
+        "positive": 10,
+        "tp": 3,
+        "fp": 0,
+        "fn": 7,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.3,
+        "f1": 0.4615
+      },
+      "option_only": {
+        "n": 10,
+        "pass_count": 1,
+        "positive": 10,
+        "tp": 1,
+        "fp": 0,
+        "fn": 9,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818
+      },
+      "passed": [
+        "initial/e1-105"
+      ],
+      "unique_passed": [
+        "initial/e1-105"
+      ],
+      "ready_passed": []
+    },
+    "unique": {
+      "same": 9,
+      "better": 1
+    },
+    "ready": {
+      "same": 9,
+      "worse": 1
+    }
+  }
+}

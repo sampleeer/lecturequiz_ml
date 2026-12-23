@@ -1,0 +1,50 @@
+{
+  "n1": {
+    "pages": 18,
+    "baseline_issued": 15,
+    "baseline_accepted": 6,
+    "any_accepted": 9,
+    "generated": 15,
+    "computed": 5,
+    "variants": 369
+  },
+  "n3": {
+    "pages": 6,
+    "baseline_issued": 2,
+    "baseline_accepted": 0,
+    "any_accepted": 2,
+    "generated": 6,
+    "computed": 2,
+    "variants": 34
+  },
+  "e1": {
+    "pages": 6,
+    "baseline_issued": 6,
+    "baseline_accepted": 1,
+    "any_accepted": 4,
+    "generated": 5,
+    "computed": 1,
+    "variants": 35
+  },
+  "all": {
+    "pages": 30,
+    "baseline_issued": 23,
+    "baseline_accepted": 7,
+    "any_accepted": 15,
+    "generated": 26,
+    "computed": 8,
+    "variants": 438
+  },
+  "flags": {
+    "total": 18,
+    "bad": 18,
+    "missed": 79,
+    "good": 0
+  },
+  "abstain": [
+    "n1-24",
+    "n1-26",
+    "n1-104",
+    "e1-129"
+  ]
+}

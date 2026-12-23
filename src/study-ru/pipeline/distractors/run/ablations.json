@@ -1,0 +1,442 @@
+{
+  "E3_first3": {
+    "n1-26": {
+      "selected": [
+        "AND",
+        "OR",
+        "NAND"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-37": {
+      "selected": [
+        "Sigmoid",
+        "Tanh",
+        "Softplus"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-68": {
+      "selected": [
+        "Gradient descent",
+        "Stochastic optimization",
+        "Adam optimization"
+      ],
+      "grades": "PWW",
+      "full": 0
+    },
+    "n1-90": {
+      "selected": [
+        "Adam",
+        "RMSprop",
+        "AdaGrad"
+      ],
+      "grades": "PPW",
+      "full": 0
+    },
+    "n1-95": {
+      "selected": [
+        "RMSProp",
+        "Adam",
+        "AdaDelta"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-101": {
+      "selected": [
+        "Adamax",
+        "RMSprop",
+        "AdaGrad"
+      ],
+      "grades": "PPW",
+      "full": 0
+    },
+    "e1-73": {
+      "selected": [
+        "ResNeXt",
+        "SENet",
+        "SKNet"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "e1-79": {
+      "selected": [
+        "ResNet",
+        "VGG",
+        "Inception"
+      ],
+      "grades": "WWP",
+      "full": 0
+    },
+    "e1-137": {
+      "selected": [
+        "RoI Pool",
+        "Feature Map",
+        "Anchor Box"
+      ],
+      "grades": "PWW",
+      "full": 0
+    },
+    "n3-20": {
+      "selected": [
+        "GRU",
+        "RNN",
+        "CNN"
+      ],
+      "grades": "PKW",
+      "full": 0
+    },
+    "n3-94": {
+      "selected": [
+        "Cross-attention",
+        "Multi-head attention",
+        "Temporal attention"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n3-134": {
+      "selected": [
+        "Grouped-Query Attention",
+        "Self-Attention Cache",
+        "Value-Key Buffer"
+      ],
+      "grades": "WKK",
+      "full": 0
+    }
+  },
+  "E4_no_bonus": {
+    "n1-26": {
+      "selected": [
+        "XOR with noise",
+        "OR",
+        "XNOR"
+      ],
+      "grades": "WPK",
+      "full": 0
+    },
+    "n1-37": {
+      "selected": [
+        "Leaky ReLU",
+        "ELU",
+        "GELU"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-68": {
+      "selected": [
+        "Forward-mode autodiff",
+        "Метод комплексного шага",
+        "Weight initialization"
+      ],
+      "grades": "PPW",
+      "full": 0
+    },
+    "n1-90": {
+      "selected": [
+        "AdaDelta",
+        "SGD",
+        "Nesterov"
+      ],
+      "grades": "WPP",
+      "full": 0
+    },
+    "n1-95": {
+      "selected": [
+        "AdaDelta",
+        "AdaMax",
+        "RMSProp"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-101": {
+      "selected": [
+        "Adam",
+        "Adamax",
+        "AdamSaruya"
+      ],
+      "grades": "PPU",
+      "full": 0
+    },
+    "e1-73": {
+      "selected": [
+        "DenseNet",
+        "ResNeXt",
+        "AlexNet"
+      ],
+      "grades": "PPW",
+      "full": 0
+    },
+    "e1-79": {
+      "selected": [
+        "DenseNet",
+        "SqueezeNet",
+        "EfficientNet"
+      ],
+      "grades": "WPP",
+      "full": 0
+    },
+    "e1-137": {
+      "selected": [
+        "RoI Pooling",
+        "Feature Map",
+        "RoI Crop"
+      ],
+      "grades": "PWK",
+      "full": 0
+    },
+    "n3-20": {
+      "selected": [
+        "Stacked RNN",
+        "Elman RNN",
+        "GRU"
+      ],
+      "grades": "KPP",
+      "full": 0
+    },
+    "n3-94": {
+      "selected": [
+        "Cross-attention",
+        "Temporal attention",
+        "Feed-forward attention"
+      ],
+      "grades": "PPU",
+      "full": 0
+    },
+    "n3-134": {
+      "selected": [
+        "Кэш запросов",
+        "Кэш логитов",
+        "Value-Key Buffer"
+      ],
+      "grades": "PPK",
+      "full": 0
+    }
+  },
+  "E4_no_E1": {
+    "n1-26": {
+      "selected": [
+        "XNOR",
+        "OR",
+        "NOR"
+      ],
+      "grades": "KPP",
+      "full": 0
+    },
+    "n1-37": {
+      "selected": [
+        "Leaky ReLU",
+        "ELU",
+        "GELU"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-68": {
+      "selected": [
+        "Forward-mode autodiff",
+        "Метод комплексного шага",
+        "Метод конечных разностей"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-90": {
+      "selected": [
+        "AdaDelta",
+        "AdaGrad",
+        "Nesterov"
+      ],
+      "grades": "WWP",
+      "full": 0
+    },
+    "n1-95": {
+      "selected": [
+        "AdaDelta",
+        "AdaMax",
+        "RMSProp"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-101": {
+      "selected": [
+        "Adam",
+        "Adamax",
+        "Momentum"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "e1-73": {
+      "selected": [
+        "DenseNet",
+        "ResNeXt",
+        "AlexNet"
+      ],
+      "grades": "PPW",
+      "full": 0
+    },
+    "e1-79": {
+      "selected": [
+        "DenseNet",
+        "SqueezeNet",
+        "EfficientNet"
+      ],
+      "grades": "WPP",
+      "full": 0
+    },
+    "e1-137": {
+      "selected": [
+        "RoI Pooling",
+        "Deformable RoI Pooling",
+        "PSRoI Pooling"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n3-20": {
+      "selected": [
+        "Elman RNN",
+        "GRU",
+        "Jordan RNN"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n3-94": {
+      "selected": [
+        "Cross-attention",
+        "Additive attention",
+        "Multi-head attention"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n3-134": {
+      "selected": [
+        "Кэш запросов",
+        "Кэш логитов",
+        "Кэш весов"
+      ],
+      "grades": "PPP",
+      "full": 1
+    }
+  },
+  "E4_no_graph": {
+    "n1-26": {
+      "selected": [
+        "XOR with noise",
+        "OR",
+        "XNOR"
+      ],
+      "grades": "WPK",
+      "full": 0
+    },
+    "n1-37": {
+      "selected": [
+        "Leaky ReLU",
+        "GELU",
+        "Softplus"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "n1-68": {
+      "selected": [
+        "Weight initialization",
+        "data backward",
+        "Adam optimization"
+      ],
+      "grades": "WUW",
+      "full": 0
+    },
+    "n1-90": {
+      "selected": [
+        "AdaDelta",
+        "SGD",
+        "Nesterov"
+      ],
+      "grades": "WPP",
+      "full": 0
+    },
+    "n1-95": {
+      "selected": [
+        "AdaDelta",
+        "RMSProp",
+        "Momentum"
+      ],
+      "grades": "PPW",
+      "full": 0
+    },
+    "n1-101": {
+      "selected": [
+        "AdamSaruya",
+        "Adamax",
+        "AdamSimpson"
+      ],
+      "grades": "UPU",
+      "full": 0
+    },
+    "e1-73": {
+      "selected": [
+        "DenseNet",
+        "ResNeXt",
+        "SKNet"
+      ],
+      "grades": "PPP",
+      "full": 1
+    },
+    "e1-79": {
+      "selected": [
+        "DenseNet",
+        "SqueezeNet",
+        "EfficientNet"
+      ],
+      "grades": "WPP",
+      "full": 0
+    },
+    "e1-137": {
+      "selected": [
+        "RoI Crop",
+        "Feature Map",
+        "RoI Pool"
+      ],
+      "grades": "KWP",
+      "full": 0
+    },
+    "n3-20": {
+      "selected": [
+        "Stacked RNN",
+        "GRU",
+        "BiRNN"
+      ],
+      "grades": "KPK",
+      "full": 0
+    },
+    "n3-94": {
+      "selected": [
+        "Cross-attention",
+        "Temporal attention",
+        "Feed-forward attention"
+      ],
+      "grades": "PPU",
+      "full": 0
+    },
+    "n3-134": {
+      "selected": [
+        "Query-Value Cache",
+        "Sequential-KV-Cache",
+        "Value-Key Buffer"
+      ],
+      "grades": "UUK",
+      "full": 0
+    }
+  }
+}

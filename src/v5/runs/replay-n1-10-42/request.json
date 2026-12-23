@@ -1,0 +1,9 @@
+{
+  "mode": "replay",
+  "config": {
+    "lecture": "n1",
+    "count": 10,
+    "seed": 42
+  },
+  "pages": null
+}

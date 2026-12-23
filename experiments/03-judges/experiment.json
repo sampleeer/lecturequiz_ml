@@ -1,0 +1,13 @@
+{
+  "directory": "pipeline/judge-study",
+  "entry_points": [
+    "experiment.py",
+    "analyze.py"
+  ],
+  "outputs": [
+    "results/summary.json"
+  ],
+  "commands": [
+    "analyze.py"
+  ]
+}

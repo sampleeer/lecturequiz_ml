@@ -1,0 +1,27 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Экспертиза вопросов</title>
+<style>body{max-width:720px;margin:auto;padding:20px;background:#f6f7f2;color:#163936;font:17px/1.5 system-ui}article{background:white;border:1px solid #dfe5df;border-radius:20px;padding:20px;margin:18px 0}label{cursor:pointer;display:block;padding:6px}input[type=text],button{display:block;width:100%;padding:12px;font:inherit;box-sizing:border-box;border:1px solid #b5caba;border-radius:8px;margin:10px 0}button{background:#09634f;color:white;cursor:pointer}small{color:#516c68}</style>
+<h1>Проверка вопросов</h1>
+<p>Пройдите 26 заданий по лекциям 7 и 8 об обучении с подкреплением. Сверяйтесь с оригинальными страницами PDF. Если ответов несколько, верного нет или данных недостаточно, отметьте это. Укажите в комментарии неточности и слишком очевидные неверные варианты.</p>
+<p>Ответы хранятся в этой вкладке до перезагрузки. В конце скачайте файл. Сайт ничего не отправляет.</p>
+<form id="survey"><label>Код рецензента<input type="text" required pattern=".*\S.*" id="reviewer" placeholder="Например, R1"></label><div id="rows"></div><button>Скачать результаты</button></form>
+<script>
+const questions=/*QUESTIONS*/,id=/*RELEASE*/;
+const form=document.getElementById('survey');
+questions.forEach((q,i)=>{
+ const block=document.createElement('article');
+ const title=document.createElement('small');title.textContent=(i+1)+' / 26 · '+q.course+' · стр. '+q.page;
+ const h=document.createElement('p');h.textContent=q.question;block.append(title,h);
+ [...q.options,'Несколько верных ответов','Нет верного ответа','Недостаточно данных'].forEach((a,j)=>{
+   const l=document.createElement('label'),r=document.createElement('input');
+   r.type='radio';r.name=q.id;r.required=true;r.value=j;l.append(r,' '+a);block.append(l);
+ });
+ const note=document.createElement('input');note.type='text';note.name='note'+q.id;note.placeholder='Комментарий или правка';block.append(note);
+ document.getElementById('rows').append(block);
+});
+form.onsubmit=e=>{
+ e.preventDefault();const f=new FormData(form);
+ const report={id,reviewer:document.getElementById('reviewer').value.trim(),answers:questions.map(q=>({id:q.id,choice:+f.get(q.id),note:f.get('note'+q.id)}))};
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));a.download=id+'-'+report.reviewer+'.json';a.click();
+};
+</script></html>

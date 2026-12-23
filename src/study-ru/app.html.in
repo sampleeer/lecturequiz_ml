@@ -1,0 +1,57 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LectureQuiz · Машинное обучение</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#142d34;font:17px/1.53 -apple-system,BlinkMacSystemFont,Arial,sans-serif}main,header,footer{max-width:980px;margin:auto;padding:20px 34px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ccd7d5}
+.logo{font-size:23px;letter-spacing:-.7px;font-weight:800}.logo span{color:#087564}small,.muted,footer{color:#49646a;font-size:15px}
+button,input,select{font:inherit;padding:10px 15px;border-radius:8px;background:white;border:1px solid #bdcecc;color:inherit;max-width:100%}button{cursor:pointer}button:enabled:hover{border-color:#087564;box-shadow:0 2px 6px #11333316}button:disabled{cursor:default}
+.primary,.on{background:#086753;color:white;border-color:#086753}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #df922d}
+h1,h2,h3{line-height:1.23;letter-spacing:-.4px;margin:17px 0}h1{font-size:clamp(28px,4vw,39px)}h2{font-size:clamp(22px,3vw,28px)}h3{font-size:19px}
+section{background:white;border:1px solid #d5dfde;padding:26px 30px;border-radius:14px;margin-top:22px;overflow-wrap:anywhere}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread{justify-content:space-between}.option{display:block;width:100%;text-align:left;margin:9px 0;white-space:pre-wrap;overflow-wrap:anywhere}.option b{display:inline-block;width:36px;color:#527275}
+.good{background:#e0f3e7;color:#105435}.bad{background:#fce5de;color:#842a1c}blockquote{margin:12px 0;padding:12px 18px;border-left:3px solid #82ada3;background:#f1f5f4;font-size:16px}
+progress{accent-color:#07765d;width:100%;height:8px}label{display:block;padding:7px 0}input[type=checkbox]{width:19px;height:19px;vertical-align:middle;accent-color:#086753}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid #d5dfde;padding:10px}td:first-child,th:first-child{text-align:left}th{font-size:15px}pre{white-space:pre-wrap;font-size:15px}details{margin:15px 0}summary{cursor:pointer;color:#086753;font-weight:600}
+@media(max-width:600px){main,header,footer{padding:14px}section{padding:15px}td,th{padding:5px;font-size:14px}button{font-size:16px}}
+</style>
+<header><div class="logo">Lecture<span>Quiz</span> <small> / Машинное обучение</small></div><div class="row" id="nav"></div></header>
+<main id="root"></main><footer>Работает локально. Страница не передаёт ответы в сеть.</footer>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),root=$('root'),nav=$('nav');
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let num=0,score=0,variant=0,marks={},nameId='',chosen=null,teacher=data.mode==='review',tab='quiz',historyRows=[];
+const labels=['Вопрос понятен без слайда и проверяет учебную цель','Ключ следует из фрагмента с учётом всех условий','Ровно один вариант верен, пояснение корректно','Первый дистрактор неверен и правдоподобен','Второй дистрактор неверен и правдоподобен','Третий дистрактор неверен и правдоподобен','Русский язык и терминология корректны, подсказок нет'];
+function shuffle(arr){for(let j=arr.length-1;j>0;j--){let i=Math.floor(Math.random()*(j+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr}
+function setNav(){if(!teacher)nav.innerHTML=['Тест','Эксперимент'].map((l,i)=>'<button class="'+((tab==='quiz')===(i===0)?'on':'')+'" onclick="'+(i?'research()':'quiz()')+'">'+l+'</button>').join('')}
+function evidence(r){return '<details><summary>Источник · '+esc(r.slide.topic)+' · стр. '+esc(r.slide.page)+' ('+esc(r.slide.id)+')</summary><blockquote>'+esc(r.slide.quote)+'</blockquote></details>'}
+function start(){root.innerHTML='<h1>Независимая проверка</h1><p>Всего заданий — '+data.rows.length+'. Сначала решите вопрос без источника. Затем сверьтесь с фрагментом и отметьте только выполненные критерии. Оставьте флажок пустым, если есть сомнения.</p><p>Один недочёт означает, что нужна правка. Все три альтернативы должны быть опровержимы с учётом условий. Работайте независимо. После завершения сохраните JSON. При перезагрузке ответы сбрасываются.</p><label>Код рецензента <input id="who" maxlength="40" placeholder="Например, R1"></label><button class="primary" onclick="begin()">Начать проверку</button>'}
+function begin(){nameId=$('who').value.trim();if(nameId)quiz();else $('who').focus()}
+function quiz(){
+ tab='quiz';setNav();let pack=teacher?data.rows:data.quizzes[variant];
+ if(num>=pack.length){
+ root.innerHTML=teacher?'<h1>Проверено заданий — '+num+'</h1><button class="primary" onclick="download()">Сохранить JSON</button>':'<h1>Ваш результат — '+score+' из '+num+'</h1><button onclick="again()" class="primary">Другой вариант</button>'+historyRows.join('');return}
+ let r=pack[num],x=r.item,opts=teacher?[...r.options]:shuffle([x.answer,...x.wrong]);if(teacher)opts.push('?');
+ root.innerHTML=(teacher?'<h2>Проверка · '+esc(nameId)+'</h2>':'<h1>Тест по машинному обучению</h1><p class="muted">У каждого вопроса один верный ответ. Эти задания собраны по правилам курса. Ответы моделей доступны в разделе «Эксперимент».</p>')+
+ '<section><div class="row spread"><b>Задание '+(num+1)+' из '+pack.length+'</b><small>'+(teacher?'Без указания метода':'Верно — '+score)+'</small></div><progress value="'+num+'" max="'+pack.length+'"></progress><h2>'+esc(x.q)+'</h2><div id="options"></div><div id="reveal"></div></section>';
+ let box=$('options');
+ opts.forEach((v,i)=>{let b=document.createElement('button');b.className='option';b.innerHTML='<b>'+'АБВГ–'[i]+'</b>'+esc(v==='?'?'Нет однозначного ответа':v);box.append(b);
+ b.onclick=()=>{chosen=v;let ok=v===x.answer;if(!teacher&&ok)score++;
+ [...box.children].forEach((el,j)=>{el.disabled=true;if(opts[j]===x.answer)el.classList.add('good');else if(i===j)el.classList.add('bad')});
+ let reveal=$('reveal');reveal.innerHTML='<h3>'+(teacher?'Ключ автора':ok?'Верно':'Правильный ответ')+' — '+esc(x.answer)+'</h3>'+esc(x.why)+evidence(r);
+ if(teacher){reveal.querySelector('details').open=true;reveal.innerHTML+=labels.map((v,j)=>'<label><input type="checkbox" id="c'+j+'"> '+v+(j>=3&&j<=5?' · '+esc(x.wrong[j-3]):'')+'</label>').join('')}
+ else historyRows.push('<section><b>'+esc(x.q)+'</b><p>Ваш ответ — '+esc(v)+'</p>'+reveal.innerHTML+'</section>');
+ reveal.innerHTML+='<p><button class="primary" id="next">'+(teacher?'Сохранить оценку':num===pack.length-1?'Итоги':'Далее')+'</button></p>';
+ $('next').onclick=()=>{if(teacher)marks[r.blind]={choice:chosen,checks:labels.map((_,j)=>$('c'+j).checked)};num++;chosen=null;quiz();scrollTo(0,0)};
+ if(!teacher)nav.querySelectorAll('button').forEach(el=>el.disabled=true)
+ }})
+}
+function again(){num=score=0;historyRows=[];variant=(variant+1)%data.quizzes.length;quiz()}
+function download(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({reviewer:nameId,marks})],{type:'application/json'}));a.download='review-'+nameId+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+const armName={SA:'Qwen2.5 1.5B · A',SB:'Qwen2.5 1.5B · B',LA:'Qwen3 4B · A',LB:'Qwen3 4B · B'};
+function research(){tab='lab';setNav();let a=data.audit;
+root.innerHTML='<h1>Что получилось у двух моделей</h1><p>По 30 одинаковых фрагментов в каждом условии. A — прямой запрос. B — правила для русского языка, типичные ошибки и один пример. Ключ, однозначность и готовность оценил ИИ-ассистент. Это предварительный разбор.</p><div style="overflow:auto"><table><tr><th>Модель и запрос</th><th>Формат</th><th>Ключ</th><th>Однозначно</th><th>Без правок</th></tr>'+Object.keys(armName).map(k=>'<tr><td>'+armName[k]+'</td><td>'+data.metrics.arms[k].passed+'</td>'+['key','unique','ready'].map(c=>'<td>'+a[c].arms[k].passed+'</td>').join('')+'</tr>').join('')+'</table></div><h2>Сравнение на одной странице</h2><select id="slide" aria-label="Страница">'+data.rows.filter(r=>r.arm==='SA').map(r=>'<option value="'+esc(r.slide.id)+'">'+esc(r.slide.id+' · '+r.slide.topic)+'</option>').join('')+'</select><div id="cases"></div>';
+$('slide').onchange=cases;$('slide').value='e1-79';cases()}
+function cases(){let rs=data.rows.filter(r=>r.slide.id===$('slide').value).sort((a,b)=>a.arm.localeCompare(b.arm));$('cases').innerHTML='<blockquote>'+esc(rs[0].slide.quote)+'</blockquote>'+rs.map(r=>'<section><b>'+armName[r.arm]+'</b>'+(r.item?'<h3>'+esc(r.item.q)+'</h3>Ключ — '+esc(r.item.answer)+'<p>Альтернативы — '+r.item.wrong.map(esc).join(' / ')+'</p><p><b>Разбор ИИ</b> · '+esc(r.note.reason)+'</p>':'<p>Не прошёл формат · '+esc(r.status)+'</p>')+'<details><summary>Исходный ответ</summary><pre>'+esc(r.raw)+'</pre></details></section>').join('')}
+teacher?start():quiz();
+</script></html>

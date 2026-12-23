@@ -1,0 +1,14 @@
+{
+  "directory": ".",
+  "entry_points": [
+    "generate.py",
+    "evaluate.py"
+  ],
+  "outputs": [
+    "metrics.json",
+    "audit-summary.json"
+  ],
+  "commands": [
+    "build.py"
+  ]
+}

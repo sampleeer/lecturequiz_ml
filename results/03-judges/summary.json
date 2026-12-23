@@ -1,0 +1,590 @@
+{
+  "all": {
+    "qwen": {
+      "agrees": 61,
+      "stable_key": 53,
+      "four_ok": 2,
+      "judge_ok": 2,
+      "passed": 12,
+      "screened": 10,
+      "key_true": 73,
+      "distractors": {
+        "B": 34,
+        "C": 41,
+        "A": 144
+      },
+      "n": 73,
+      "unique": {
+        "n": 73,
+        "pass_count": 2,
+        "positive": 40,
+        "tp": 1,
+        "fp": 1,
+        "fn": 39,
+        "tn": 32,
+        "precision": 0.5,
+        "recall": 0.025,
+        "f1": 0.0476
+      },
+      "ready": {
+        "n": 73,
+        "pass_count": 2,
+        "positive": 10,
+        "tp": 0,
+        "fp": 2,
+        "fn": 10,
+        "tn": 61,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "gemma": {
+      "agrees": 63,
+      "stable_key": 60,
+      "four_ok": 29,
+      "judge_ok": 28,
+      "passed": 36,
+      "screened": 34,
+      "key_true": 66,
+      "distractors": {
+        "B": 147,
+        "C": 30,
+        "A": 42
+      },
+      "n": 73,
+      "unique": {
+        "n": 73,
+        "pass_count": 28,
+        "positive": 40,
+        "tp": 18,
+        "fp": 10,
+        "fn": 22,
+        "tn": 23,
+        "precision": 0.6429,
+        "recall": 0.45,
+        "f1": 0.5294
+      },
+      "ready": {
+        "n": 73,
+        "pass_count": 28,
+        "positive": 10,
+        "tp": 2,
+        "fp": 26,
+        "fn": 8,
+        "tn": 37,
+        "precision": 0.0714,
+        "recall": 0.2,
+        "f1": 0.1053
+      }
+    }
+  },
+  "generated": {
+    "qwen": {
+      "agrees": 57,
+      "stable_key": 52,
+      "four_ok": 2,
+      "judge_ok": 2,
+      "passed": 2,
+      "screened": 0,
+      "key_true": 63,
+      "distractors": {
+        "B": 34,
+        "C": 40,
+        "A": 115
+      },
+      "n": 63,
+      "unique": {
+        "n": 63,
+        "pass_count": 2,
+        "positive": 30,
+        "tp": 1,
+        "fp": 1,
+        "fn": 29,
+        "tn": 32,
+        "precision": 0.5,
+        "recall": 0.0333,
+        "f1": 0.0625
+      },
+      "ready": {
+        "n": 63,
+        "pass_count": 2,
+        "positive": 2,
+        "tp": 0,
+        "fp": 2,
+        "fn": 2,
+        "tn": 59,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "gemma": {
+      "agrees": 58,
+      "stable_key": 57,
+      "four_ok": 28,
+      "judge_ok": 27,
+      "passed": 26,
+      "screened": 24,
+      "key_true": 62,
+      "distractors": {
+        "B": 130,
+        "C": 25,
+        "A": 34
+      },
+      "n": 63,
+      "unique": {
+        "n": 63,
+        "pass_count": 27,
+        "positive": 30,
+        "tp": 17,
+        "fp": 10,
+        "fn": 13,
+        "tn": 23,
+        "precision": 0.6296,
+        "recall": 0.5667,
+        "f1": 0.5965
+      },
+      "ready": {
+        "n": 63,
+        "pass_count": 27,
+        "positive": 2,
+        "tp": 2,
+        "fp": 25,
+        "fn": 0,
+        "tn": 36,
+        "precision": 0.0741,
+        "recall": 1.0,
+        "f1": 0.1379
+      }
+    }
+  },
+  "rules": {
+    "qwen": {
+      "agrees": 4,
+      "stable_key": 1,
+      "four_ok": 0,
+      "judge_ok": 0,
+      "passed": 10,
+      "screened": 10,
+      "key_true": 10,
+      "distractors": {
+        "A": 29,
+        "C": 1
+      },
+      "n": 10,
+      "unique": {
+        "n": 10,
+        "pass_count": 0,
+        "positive": 10,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "tn": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ready": {
+        "n": 10,
+        "pass_count": 0,
+        "positive": 8,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "tn": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "gemma": {
+      "agrees": 5,
+      "stable_key": 3,
+      "four_ok": 1,
+      "judge_ok": 1,
+      "passed": 10,
+      "screened": 10,
+      "key_true": 4,
+      "distractors": {
+        "A": 8,
+        "B": 17,
+        "C": 5
+      },
+      "n": 10,
+      "unique": {
+        "n": 10,
+        "pass_count": 1,
+        "positive": 10,
+        "tp": 1,
+        "fp": 0,
+        "fn": 9,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818
+      },
+      "ready": {
+        "n": 10,
+        "pass_count": 1,
+        "positive": 8,
+        "tp": 0,
+        "fp": 1,
+        "fn": 8,
+        "tn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "direct": {
+    "qwen": {
+      "agrees": 25,
+      "stable_key": 25,
+      "four_ok": 0,
+      "judge_ok": 0,
+      "passed": 0,
+      "screened": 0,
+      "key_true": 26,
+      "distractors": {
+        "B": 14,
+        "C": 25,
+        "A": 39
+      },
+      "n": 26,
+      "unique": {
+        "n": 26,
+        "pass_count": 0,
+        "positive": 14,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "tn": 12,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ready": {
+        "n": 26,
+        "pass_count": 0,
+        "positive": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 25,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "gemma": {
+      "agrees": 24,
+      "stable_key": 24,
+      "four_ok": 13,
+      "judge_ok": 12,
+      "passed": 12,
+      "screened": 12,
+      "key_true": 26,
+      "distractors": {
+        "B": 57,
+        "C": 12,
+        "A": 9
+      },
+      "n": 26,
+      "unique": {
+        "n": 26,
+        "pass_count": 12,
+        "positive": 14,
+        "tp": 10,
+        "fp": 2,
+        "fn": 4,
+        "tn": 10,
+        "precision": 0.8333,
+        "recall": 0.7143,
+        "f1": 0.7692
+      },
+      "ready": {
+        "n": 26,
+        "pass_count": 12,
+        "positive": 1,
+        "tp": 1,
+        "fp": 11,
+        "fn": 0,
+        "tn": 14,
+        "precision": 0.0833,
+        "recall": 1.0,
+        "f1": 0.1538
+      }
+    }
+  },
+  "initial_text": {
+    "qwen": {
+      "agrees": 18,
+      "stable_key": 16,
+      "four_ok": 1,
+      "judge_ok": 1,
+      "passed": 1,
+      "screened": 0,
+      "key_true": 19,
+      "distractors": {
+        "A": 40,
+        "B": 11,
+        "C": 6
+      },
+      "n": 19,
+      "unique": {
+        "n": 19,
+        "pass_count": 1,
+        "positive": 7,
+        "tp": 0,
+        "fp": 1,
+        "fn": 7,
+        "tn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ready": {
+        "n": 19,
+        "pass_count": 1,
+        "positive": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "tn": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "gemma": {
+      "agrees": 18,
+      "stable_key": 18,
+      "four_ok": 9,
+      "judge_ok": 9,
+      "passed": 8,
+      "screened": 7,
+      "key_true": 19,
+      "distractors": {
+        "A": 11,
+        "B": 40,
+        "C": 6
+      },
+      "n": 19,
+      "unique": {
+        "n": 19,
+        "pass_count": 9,
+        "positive": 7,
+        "tp": 3,
+        "fp": 6,
+        "fn": 4,
+        "tn": 6,
+        "precision": 0.3333,
+        "recall": 0.4286,
+        "f1": 0.375
+      },
+      "ready": {
+        "n": 19,
+        "pass_count": 9,
+        "positive": 1,
+        "tp": 1,
+        "fp": 8,
+        "fn": 0,
+        "tn": 10,
+        "precision": 0.1111,
+        "recall": 1.0,
+        "f1": 0.2
+      }
+    }
+  },
+  "repair": {
+    "qwen": {
+      "agrees": 14,
+      "stable_key": 11,
+      "four_ok": 1,
+      "judge_ok": 1,
+      "passed": 1,
+      "screened": 0,
+      "key_true": 18,
+      "distractors": {
+        "A": 36,
+        "C": 9,
+        "B": 9
+      },
+      "n": 18,
+      "unique": {
+        "n": 18,
+        "pass_count": 1,
+        "positive": 9,
+        "tp": 1,
+        "fp": 0,
+        "fn": 8,
+        "tn": 9,
+        "precision": 1.0,
+        "recall": 0.1111,
+        "f1": 0.2
+      },
+      "ready": {
+        "n": 18,
+        "pass_count": 1,
+        "positive": 0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      }
+    },
+    "gemma": {
+      "agrees": 16,
+      "stable_key": 15,
+      "four_ok": 6,
+      "judge_ok": 6,
+      "passed": 6,
+      "screened": 5,
+      "key_true": 17,
+      "distractors": {
+        "B": 33,
+        "A": 14,
+        "C": 7
+      },
+      "n": 18,
+      "unique": {
+        "n": 18,
+        "pass_count": 6,
+        "positive": 9,
+        "tp": 4,
+        "fp": 2,
+        "fn": 5,
+        "tn": 7,
+        "precision": 0.6667,
+        "recall": 0.4444,
+        "f1": 0.5333
+      },
+      "ready": {
+        "n": 18,
+        "pass_count": 6,
+        "positive": 0,
+        "tp": 0,
+        "fp": 6,
+        "fn": 0,
+        "tn": 12,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      }
+    }
+  },
+  "workflow": {
+    "qwen": {
+      "before_guards": [
+        "initial/n1-37",
+        "initial/n1-40",
+        "initial/n1-53",
+        "initial/n1-60",
+        "initial/n1-90",
+        "initial/e1-73",
+        "initial/e1-79",
+        "initial/e1-105",
+        "initial/e1-129",
+        "initial/n3-103",
+        "initial/n3-136",
+        "recheck/e1-64"
+      ],
+      "after_guards": [
+        "initial/n1-37",
+        "initial/n1-40",
+        "initial/n1-53",
+        "initial/n1-60",
+        "initial/n1-90",
+        "initial/e1-73",
+        "initial/e1-79",
+        "initial/e1-105",
+        "initial/n3-103",
+        "initial/n3-136"
+      ],
+      "text_after_guards": [],
+      "ready_after_guards": [
+        "initial/n1-37",
+        "initial/n1-40",
+        "initial/n1-53",
+        "initial/n1-60",
+        "initial/n1-90",
+        "initial/e1-79",
+        "initial/n3-103",
+        "initial/n3-136"
+      ]
+    },
+    "gemma": {
+      "before_guards": [
+        "initial/n1-24",
+        "initial/n1-37",
+        "initial/n1-40",
+        "initial/n1-53",
+        "initial/n1-57",
+        "initial/n1-60",
+        "initial/n1-68",
+        "initial/n1-90",
+        "initial/n1-95",
+        "initial/n1-101",
+        "initial/e1-73",
+        "initial/e1-79",
+        "initial/e1-105",
+        "initial/e1-129",
+        "initial/n3-20",
+        "initial/n3-103",
+        "initial/n3-134",
+        "initial/n3-136",
+        "recheck/n1-20",
+        "recheck/n1-69",
+        "recheck/e1-64"
+      ],
+      "after_guards": [
+        "initial/n1-24",
+        "initial/n1-37",
+        "initial/n1-40",
+        "initial/n1-53",
+        "initial/n1-57",
+        "initial/n1-60",
+        "initial/n1-68",
+        "initial/n1-90",
+        "initial/n1-95",
+        "initial/n1-101",
+        "initial/e1-73",
+        "initial/e1-79",
+        "initial/e1-105",
+        "initial/n3-20",
+        "initial/n3-103",
+        "initial/n3-134",
+        "initial/n3-136",
+        "recheck/n1-20",
+        "recheck/n1-69"
+      ],
+      "text_after_guards": [
+        "initial/n1-24",
+        "initial/n1-57",
+        "initial/n1-68",
+        "initial/n1-95",
+        "initial/n1-101",
+        "initial/n3-20",
+        "initial/n3-134",
+        "recheck/n1-20",
+        "recheck/n1-69"
+      ],
+      "ready_after_guards": [
+        "initial/n1-37",
+        "initial/n1-40",
+        "initial/n1-53",
+        "initial/n1-60",
+        "initial/n1-90",
+        "initial/n1-101",
+        "initial/e1-79",
+        "initial/n3-103",
+        "initial/n3-136"
+      ]
+    }
+  }
+}

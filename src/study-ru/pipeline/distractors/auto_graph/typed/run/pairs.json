@@ -1,0 +1,530 @@
+[
+  {
+    "id": "e2-24",
+    "text": "3D U-Net"
+  },
+  {
+    "id": "n3-94",
+    "text": "Temporal attention"
+  },
+  {
+    "id": "n3-134",
+    "text": "Value-Key Buffer"
+  },
+  {
+    "id": "n3-94",
+    "text": "Cross-attention"
+  },
+  {
+    "id": "n3-134",
+    "text": "Positional KV Buffer"
+  },
+  {
+    "id": "n3-20",
+    "text": "Attentive Reader"
+  },
+  {
+    "id": "e2-13",
+    "text": "3D U-Net"
+  },
+  {
+    "id": "e2-58",
+    "text": "TPA"
+  },
+  {
+    "id": "n1-37",
+    "text": "LReLU"
+  },
+  {
+    "id": "e1-73",
+    "text": "MobileNet"
+  },
+  {
+    "id": "n3-134",
+    "text": "Grouped-Query Attention"
+  },
+  {
+    "id": "e6-28",
+    "text": "IScore"
+  },
+  {
+    "id": "e6-22",
+    "text": "SISIM"
+  },
+  {
+    "id": "e2-13",
+    "text": "DenseNet"
+  },
+  {
+    "id": "e2-58",
+    "text": "MOTP"
+  },
+  {
+    "id": "e6-69",
+    "text": "PortraMat"
+  },
+  {
+    "id": "e6-33",
+    "text": "ViTScore"
+  },
+  {
+    "id": "e1-79",
+    "text": "GoogLeNet"
+  },
+  {
+    "id": "e6-28",
+    "text": "VQScore"
+  },
+  {
+    "id": "n1-68",
+    "text": "Gradient descent"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "e2-13",
+    "text": "V-Net"
+  },
+  {
+    "id": "n1-68",
+    "text": "Stochastic optimization"
+  },
+  {
+    "id": "e2-13",
+    "text": "backbone"
+  },
+  {
+    "id": "e6-33",
+    "text": "CLIPscore"
+  },
+  {
+    "id": "e6-28",
+    "text": "FIDScore"
+  },
+  {
+    "id": "e6-22",
+    "text": "SIIM"
+  },
+  {
+    "id": "n1-26",
+    "text": "XNOR"
+  },
+  {
+    "id": "e6-22",
+    "text": "SSIMD"
+  },
+  {
+    "id": "e2-54",
+    "text": "FusionSORT"
+  },
+  {
+    "id": "n1-68",
+    "text": "Learning rate scheduling"
+  },
+  {
+    "id": "n1-95",
+    "text": "RMSprop"
+  },
+  {
+    "id": "n1-37",
+    "text": "ACON"
+  },
+  {
+    "id": "n1-90",
+    "text": "SGD"
+  },
+  {
+    "id": "n3-20",
+    "text": "Stacked RNN"
+  },
+  {
+    "id": "e2-24",
+    "text": "FPN"
+  },
+  {
+    "id": "e6-28",
+    "text": "BLEU"
+  },
+  {
+    "id": "n3-20",
+    "text": "GRU"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adam"
+  },
+  {
+    "id": "e6-22",
+    "text": "ERQA"
+  },
+  {
+    "id": "e2-54",
+    "text": "OnlineSORT"
+  },
+  {
+    "id": "n1-68",
+    "text": "data backward"
+  },
+  {
+    "id": "n3-134",
+    "text": "Self-Attention Cache"
+  },
+  {
+    "id": "e2-54",
+    "text": "SORT"
+  },
+  {
+    "id": "e6-69",
+    "text": "PlaneNet"
+  },
+  {
+    "id": "e2-13",
+    "text": "ResNet"
+  },
+  {
+    "id": "n3-20",
+    "text": "ATTENTION"
+  },
+  {
+    "id": "n1-101",
+    "text": "Ftrl"
+  },
+  {
+    "id": "e6-28",
+    "text": "IS"
+  },
+  {
+    "id": "e2-24",
+    "text": "DeepLab"
+  },
+  {
+    "id": "e1-79",
+    "text": "AlexNet"
+  },
+  {
+    "id": "e6-28",
+    "text": "CIDEr"
+  },
+  {
+    "id": "n3-94",
+    "text": "feedforward layer"
+  },
+  {
+    "id": "n3-20",
+    "text": "RNN"
+  },
+  {
+    "id": "n3-20",
+    "text": "Elman"
+  },
+  {
+    "id": "e1-137",
+    "text": "Feature Map"
+  },
+  {
+    "id": "n1-37",
+    "text": "Softmax"
+  },
+  {
+    "id": "e1-137",
+    "text": "RPN"
+  },
+  {
+    "id": "n1-68",
+    "text": "backprop"
+  },
+  {
+    "id": "e2-58",
+    "text": "IDF"
+  },
+  {
+    "id": "e1-73",
+    "text": "SKNet"
+  },
+  {
+    "id": "n1-90",
+    "text": "Nesterov"
+  },
+  {
+    "id": "e6-69",
+    "text": "TrimatNet"
+  },
+  {
+    "id": "e1-137",
+    "text": "FPN"
+  },
+  {
+    "id": "n1-26",
+    "text": "NAND"
+  },
+  {
+    "id": "e6-28",
+    "text": "FID"
+  },
+  {
+    "id": "e6-33",
+    "text": "StairReward"
+  },
+  {
+    "id": "e1-79",
+    "text": "VGG"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adamax"
+  },
+  {
+    "id": "e2-58",
+    "text": "IDF1"
+  },
+  {
+    "id": "e1-73",
+    "text": "DenseNet"
+  },
+  {
+    "id": "e2-54",
+    "text": "BoT-SORT"
+  },
+  {
+    "id": "e2-58",
+    "text": "MOTA"
+  },
+  {
+    "id": "n3-134",
+    "text": "GROUPED-QUERY ATTENTION"
+  },
+  {
+    "id": "e2-13",
+    "text": "VGG"
+  },
+  {
+    "id": "e2-54",
+    "text": "ClusterSORT"
+  },
+  {
+    "id": "n1-101",
+    "text": "RMSprop"
+  },
+  {
+    "id": "e6-22",
+    "text": "SSIN"
+  },
+  {
+    "id": "e1-73",
+    "text": "VGG16"
+  },
+  {
+    "id": "e6-33",
+    "text": "PromptReward"
+  },
+  {
+    "id": "n1-90",
+    "text": "Adagrad"
+  },
+  {
+    "id": "e2-13",
+    "text": "Conv"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Pool"
+  },
+  {
+    "id": "n3-134",
+    "text": "Sequential-KV-Cache"
+  },
+  {
+    "id": "e2-58",
+    "text": "DET"
+  },
+  {
+    "id": "e2-54",
+    "text": "TrackSORT"
+  },
+  {
+    "id": "n1-68",
+    "text": "Adam optimization"
+  },
+  {
+    "id": "n1-90",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "e6-33",
+    "text": "PickScore"
+  },
+  {
+    "id": "e1-73",
+    "text": "ResNeXt"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Crop"
+  },
+  {
+    "id": "e6-33",
+    "text": "LatentScore"
+  },
+  {
+    "id": "e2-54",
+    "text": "VisionSORT"
+  },
+  {
+    "id": "e6-33",
+    "text": "TextualInversion"
+  },
+  {
+    "id": "n1-68",
+    "text": "layer-wise update"
+  },
+  {
+    "id": "e6-22",
+    "text": "FID"
+  },
+  {
+    "id": "e2-24",
+    "text": "U-Net"
+  },
+  {
+    "id": "e1-79",
+    "text": "Inception"
+  },
+  {
+    "id": "e2-24",
+    "text": "backbone"
+  },
+  {
+    "id": "n1-95",
+    "text": "RMSProp"
+  },
+  {
+    "id": "n1-37",
+    "text": "Sigmoid"
+  },
+  {
+    "id": "e6-28",
+    "text": "InceptionScore"
+  },
+  {
+    "id": "n3-134",
+    "text": "ROTARY POSITION EMBEDDINGS"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Pooling"
+  },
+  {
+    "id": "e1-79",
+    "text": "ResNet"
+  },
+  {
+    "id": "n1-37",
+    "text": "ELU"
+  },
+  {
+    "id": "e6-28",
+    "text": "ERQA"
+  },
+  {
+    "id": "n1-26",
+    "text": "OR"
+  },
+  {
+    "id": "e6-22",
+    "text": "CLIPscore"
+  },
+  {
+    "id": "e6-69",
+    "text": "MattingNet"
+  },
+  {
+    "id": "n1-90",
+    "text": "RMSprop"
+  },
+  {
+    "id": "n1-68",
+    "text": "Weight initialization"
+  },
+  {
+    "id": "e1-79",
+    "text": "EfficientNet"
+  },
+  {
+    "id": "e6-69",
+    "text": "DepthAnything"
+  },
+  {
+    "id": "n1-95",
+    "text": "Adadelta"
+  },
+  {
+    "id": "e1-73",
+    "text": "AlexNet"
+  },
+  {
+    "id": "n3-134",
+    "text": "FLASHATTENTION"
+  },
+  {
+    "id": "n1-26",
+    "text": "XOR with noise"
+  },
+  {
+    "id": "e6-33",
+    "text": "Text2ImageScore"
+  },
+  {
+    "id": "n1-37",
+    "text": "Tanh"
+  },
+  {
+    "id": "n3-94",
+    "text": "Multi-head attention"
+  },
+  {
+    "id": "n1-95",
+    "text": "Adam"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adagrad"
+  },
+  {
+    "id": "n3-94",
+    "text": "ENCODER-DECODER"
+  },
+  {
+    "id": "e2-54",
+    "text": "ByteTrack"
+  },
+  {
+    "id": "e1-73",
+    "text": "VGG"
+  },
+  {
+    "id": "e6-69",
+    "text": "Absolute Relative Error"
+  },
+  {
+    "id": "e6-33",
+    "text": "CLIPScore"
+  },
+  {
+    "id": "e1-79",
+    "text": "VisionTransformer"
+  },
+  {
+    "id": "e1-73",
+    "text": "SENet"
+  },
+  {
+    "id": "e2-24",
+    "text": "SegNet"
+  },
+  {
+    "id": "e6-69",
+    "text": "DeepMat"
+  }
+]

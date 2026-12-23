@@ -1,0 +1,875 @@
+{
+  "n1-26": {
+    "E0": [
+      "XNOR",
+      "NAND",
+      "OR"
+    ],
+    "S2": [],
+    "L2": [],
+    "A2": [],
+    "E1": [
+      "XNOR",
+      "XOR with noise",
+      "NAND with delay"
+    ],
+    "E3": [
+      "AND",
+      "OR",
+      "NAND",
+      "NOR",
+      "XNOR",
+      "NOT"
+    ]
+  },
+  "n1-37": {
+    "E0": [
+      "Sigmoid",
+      "Tanh",
+      "Softmax"
+    ],
+    "S2": [
+      "ACON",
+      "ACON-C",
+      "ActivateOrNot",
+      "ELU",
+      "LReLU",
+      "LU",
+      "step",
+      "Swish",
+      "tanh"
+    ],
+    "L2": [
+      "ACON",
+      "ELU",
+      "LReLU",
+      "step",
+      "Swish",
+      "tanh"
+    ],
+    "A2": [
+      "ACON",
+      "ELU",
+      "LReLU",
+      "step",
+      "Swish",
+      "tanh",
+      "ACON-C",
+      "ActivateOrNot",
+      "LU"
+    ],
+    "E1": [
+      "Sigmoid",
+      "Tanh",
+      "Linear"
+    ],
+    "E3": [
+      "Sigmoid",
+      "Tanh",
+      "Softplus",
+      "Leaky ReLU",
+      "GELU",
+      "Swish"
+    ]
+  },
+  "n1-68": {
+    "E0": [
+      "Gradient descent",
+      "Stochastic optimization",
+      "Adam optimization"
+    ],
+    "S2": [
+      "backprop"
+    ],
+    "L2": [],
+    "A2": [
+      "backprop"
+    ],
+    "E1": [
+      "reverse pass",
+      "layer-wise update",
+      "data backward"
+    ],
+    "E3": [
+      "Gradient descent",
+      "Stochastic optimization",
+      "Adam optimization",
+      "Momentum method",
+      "Learning rate scheduling",
+      "Weight initialization"
+    ]
+  },
+  "n1-90": {
+    "E0": [
+      "Adagrad",
+      "RMSprop",
+      "Nesterov"
+    ],
+    "S2": [],
+    "L2": [],
+    "A2": [],
+    "E1": [
+      "Adagrad",
+      "Nesterov",
+      "RMSprop"
+    ],
+    "E3": [
+      "Adam",
+      "RMSprop",
+      "AdaGrad",
+      "Nesterov",
+      "SGD",
+      "AdaDelta"
+    ]
+  },
+  "n1-95": {
+    "E0": [
+      "RMSProp",
+      "Adam",
+      "AdaDelta"
+    ],
+    "S2": [
+      "Adam",
+      "Nadam",
+      "RMSprop"
+    ],
+    "L2": [
+      "Adadelta",
+      "Adam",
+      "ADAMW",
+      "AMSGRAD",
+      "RMSprop",
+      "SUPER-CONVERGENCE"
+    ],
+    "A2": [
+      "Adam",
+      "RMSprop",
+      "Adadelta",
+      "ADAMW",
+      "AMSGRAD",
+      "SUPER-CONVERGENCE",
+      "Nadam"
+    ],
+    "E1": [
+      "RMSProp",
+      "Adam",
+      "AdaDelta"
+    ],
+    "E3": [
+      "RMSProp",
+      "Adam",
+      "AdaDelta",
+      "Nesterov",
+      "Ftrl",
+      "Momentum"
+    ]
+  },
+  "n1-101": {
+    "E0": [
+      "Adagrad",
+      "RMSprop",
+      "Ftrl"
+    ],
+    "S2": [
+      "Adagrad",
+      "Adam",
+      "RMSprop"
+    ],
+    "L2": [],
+    "A2": [
+      "Adagrad",
+      "Adam",
+      "RMSprop"
+    ],
+    "E1": [
+      "AdamSimpson",
+      "AdamSaruya",
+      "AdamRobinson"
+    ],
+    "E3": [
+      "Adamax",
+      "RMSprop",
+      "AdaGrad",
+      "SGD",
+      "Ftrl",
+      "Momentum"
+    ]
+  },
+  "e1-73": {
+    "E0": [
+      "ResNeXt",
+      "SENet",
+      "SKNet"
+    ],
+    "S2": [
+      "MobileNet",
+      "Inception",
+      "CNN",
+      "MIT",
+      "SAM",
+      "VGG",
+      "ViT",
+      "AlexNet",
+      "CenterNet",
+      "EfficentNet",
+      "EfficientNet",
+      "GoogLeNet",
+      "Imagenet",
+      "RetinaNet"
+    ],
+    "L2": [
+      "MobileNet",
+      "VGG16",
+      "VGG19",
+      "GoogLeNet",
+      "VGG",
+      "Backbone",
+      "convolution",
+      "Depthwise Separable Convolution",
+      "EfficientNet",
+      "Imagenet",
+      "Inception",
+      "Inception v1-4",
+      "max pool",
+      "Network",
+      "Pointwise convolution",
+      "Residual block",
+      "RetinaNet",
+      "skip connection",
+      "SSD",
+      "Swin Transformer",
+      "Transfer Learning",
+      "Transformer",
+      "Vision Transformer",
+      "ViT",
+      "YOLO"
+    ],
+    "A2": [
+      "MobileNet",
+      "VGG",
+      "VGG16",
+      "VGG19",
+      "GoogLeNet",
+      "Inception",
+      "ViT",
+      "CNN",
+      "MIT",
+      "SAM",
+      "EfficientNet",
+      "Imagenet",
+      "RetinaNet",
+      "Backbone",
+      "convolution",
+      "Depthwise Separable Convolution",
+      "Inception v1-4",
+      "max pool",
+      "Network",
+      "Pointwise convolution",
+      "Residual block",
+      "skip connection",
+      "SSD",
+      "Swin Transformer",
+      "Transfer Learning",
+      "Transformer",
+      "Vision Transformer",
+      "YOLO",
+      "AlexNet",
+      "CenterNet",
+      "EfficentNet"
+    ],
+    "E1": [
+      "ResNeXt",
+      "SENet",
+      "ResNeSt"
+    ],
+    "E3": [
+      "ResNeXt",
+      "SENet",
+      "SKNet",
+      "ResNeSt",
+      "DenseNet",
+      "VGG"
+    ]
+  },
+  "e1-79": {
+    "E0": [
+      "ResNet",
+      "VGG",
+      "Inception"
+    ],
+    "S2": [
+      "ResNet",
+      "Inception",
+      "AlexNet",
+      "CenterNet",
+      "EfficentNet",
+      "EfficientNet",
+      "GoogLeNet",
+      "Imagenet",
+      "RetinaNet"
+    ],
+    "L2": [
+      "ResNet",
+      "GoogLeNet",
+      "VGG",
+      "Backbone",
+      "convolution",
+      "Depthwise Separable Convolution",
+      "EfficientNet",
+      "Imagenet",
+      "Inception",
+      "Inception v1-4",
+      "max pool",
+      "Network",
+      "Pointwise convolution",
+      "Residual block",
+      "RetinaNet",
+      "skip connection",
+      "SSD",
+      "Swin Transformer",
+      "Transfer Learning",
+      "Transformer",
+      "VGG16",
+      "VGG19",
+      "Vision Transformer",
+      "ViT",
+      "YOLO"
+    ],
+    "A2": [
+      "ResNet",
+      "GoogLeNet",
+      "VGG",
+      "Inception",
+      "EfficientNet",
+      "Imagenet",
+      "RetinaNet",
+      "Backbone",
+      "convolution",
+      "Depthwise Separable Convolution",
+      "Inception v1-4",
+      "max pool",
+      "Network",
+      "Pointwise convolution",
+      "Residual block",
+      "skip connection",
+      "SSD",
+      "Swin Transformer",
+      "Transfer Learning",
+      "Transformer",
+      "VGG16",
+      "VGG19",
+      "Vision Transformer",
+      "ViT",
+      "YOLO",
+      "AlexNet",
+      "CenterNet",
+      "EfficentNet"
+    ],
+    "E1": [
+      "ResNet",
+      "EfficientNet",
+      "VisionTransformer"
+    ],
+    "E3": [
+      "ResNet",
+      "VGG",
+      "Inception",
+      "DenseNet",
+      "EfficientNet",
+      "SqueezeNet"
+    ]
+  },
+  "e1-137": {
+    "E0": [
+      "RoI Pool",
+      "FPN",
+      "RPN"
+    ],
+    "S2": [],
+    "L2": [
+      "RoI Pooling",
+      "RPN"
+    ],
+    "A2": [
+      "RoI Pooling",
+      "RPN"
+    ],
+    "E1": [
+      "RoI Pool",
+      "RPN",
+      "RoI Crop"
+    ],
+    "E3": [
+      "RoI Pool",
+      "Feature Map",
+      "Anchor Box",
+      "NMS",
+      "Softmax",
+      "Loss Function"
+    ]
+  },
+  "n3-20": {
+    "E0": [
+      "GRU",
+      "RNN",
+      "Elman"
+    ],
+    "S2": [
+      "GRU"
+    ],
+    "L2": [
+      "GRU",
+      "ATTENTION",
+      "Attentive Reader",
+      "ENCODER-DECODER",
+      "FOVEAL GLIMPSES",
+      "Impatient Reader",
+      "RECURRENT VISUAL ATTENTION",
+      "soft attention",
+      "backpropagation",
+      "candidate cell state",
+      "exploding gradients",
+      "forget gate",
+      "Gated Recurrent Units",
+      "Input gate",
+      "peepholes",
+      "ResNet",
+      "vanishing gradients",
+      "ВНИМАНИЕ",
+      "ТРАНСФОРМЕР"
+    ],
+    "A2": [
+      "GRU",
+      "ATTENTION",
+      "Attentive Reader",
+      "ENCODER-DECODER",
+      "FOVEAL GLIMPSES",
+      "Impatient Reader",
+      "RECURRENT VISUAL ATTENTION",
+      "soft attention",
+      "backpropagation",
+      "candidate cell state",
+      "exploding gradients",
+      "forget gate",
+      "Gated Recurrent Units",
+      "Input gate",
+      "peepholes",
+      "ResNet",
+      "vanishing gradients",
+      "ВНИМАНИЕ",
+      "ТРАНСФОРМЕР"
+    ],
+    "E1": [
+      "GRU",
+      "RNN",
+      "Elman"
+    ],
+    "E3": [
+      "GRU",
+      "RNN",
+      "CNN",
+      "Elman",
+      "BiRNN",
+      "Stacked RNN"
+    ]
+  },
+  "n3-94": {
+    "E0": [
+      "Cross-attention",
+      "Multi-head attention",
+      "Temporal attention"
+    ],
+    "S2": [],
+    "L2": [
+      "ENCODER-DECODER",
+      "feedforward layer"
+    ],
+    "A2": [
+      "ENCODER-DECODER",
+      "feedforward layer"
+    ],
+    "E1": [
+      "Cross-attention",
+      "Multi-head attention",
+      "Temporal attention"
+    ],
+    "E3": [
+      "Cross-attention",
+      "Multi-head attention",
+      "Temporal attention",
+      "Local attention",
+      "Global attention",
+      "Feed-forward attention"
+    ]
+  },
+  "n3-134": {
+    "E0": [
+      "Grouped-Query Attention",
+      "Self-Attention Cache",
+      "Positional KV Buffer"
+    ],
+    "S2": [],
+    "L2": [
+      "FLASHATTENTION",
+      "GROUPED-QUERY ATTENTION",
+      "ROTARY POSITION EMBEDDINGS"
+    ],
+    "A2": [
+      "FLASHATTENTION",
+      "GROUPED-QUERY ATTENTION",
+      "ROTARY POSITION EMBEDDINGS"
+    ],
+    "E1": [
+      "Grouped-Query Attention",
+      "Weighted-KV-Cache",
+      "Sequential-KV-Cache"
+    ],
+    "E3": [
+      "Grouped-Query Attention",
+      "Self-Attention Cache",
+      "Value-Key Buffer",
+      "Token-Value Storage",
+      "Attention Memory",
+      "Query-Value Cache"
+    ]
+  },
+  "e2-13": {
+    "E0": [
+      "ResNet",
+      "VGG",
+      "DenseNet"
+    ],
+    "S2": [],
+    "L2": [
+      "3D U-Net",
+      "backbone",
+      "Conv",
+      "DeepLab",
+      "Dilated Convolutions",
+      "FCN",
+      "Loss",
+      "Max pooling",
+      "pooling",
+      "PSPNet",
+      "ReLU",
+      "Skip-connections",
+      "U-Net+"
+    ],
+    "A2": [
+      "3D U-Net",
+      "backbone",
+      "Conv",
+      "DeepLab",
+      "Dilated Convolutions",
+      "FCN",
+      "Loss",
+      "Max pooling",
+      "pooling",
+      "PSPNet",
+      "ReLU",
+      "Skip-connections",
+      "U-Net+"
+    ],
+    "E1": [
+      "DenseNet",
+      "ResNet",
+      "V-Net"
+    ],
+    "E3": [
+      "ResNet",
+      "VGG",
+      "DenseNet",
+      "Inception",
+      "Swin Transformer",
+      "EfficientNet"
+    ]
+  },
+  "e2-24": {
+    "E0": [
+      "FPN",
+      "SegNet",
+      "DeepLab"
+    ],
+    "S2": [
+      "FlowNet",
+      "ResNet"
+    ],
+    "L2": [
+      "DeepLab",
+      "3D U-Net",
+      "backbone",
+      "Conv",
+      "Dilated Convolutions",
+      "FCN",
+      "Loss",
+      "Max pooling",
+      "pooling",
+      "ReLU",
+      "Skip-connections",
+      "U-Net",
+      "U-Net+"
+    ],
+    "A2": [
+      "DeepLab",
+      "3D U-Net",
+      "backbone",
+      "Conv",
+      "Dilated Convolutions",
+      "FCN",
+      "Loss",
+      "Max pooling",
+      "pooling",
+      "ReLU",
+      "Skip-connections",
+      "U-Net",
+      "U-Net+",
+      "FlowNet",
+      "ResNet"
+    ],
+    "E1": [
+      "PSPN",
+      "DeepLabv3+",
+      "FPN"
+    ],
+    "E3": [
+      "FPN",
+      "DeepLab",
+      "SegNet",
+      "U-Net",
+      "HRNet",
+      "Mask R-CNN"
+    ]
+  },
+  "e2-54": {
+    "E0": [
+      "TrackSORT",
+      "OnlineSORT",
+      "FusionSORT"
+    ],
+    "S2": [
+      "BoT-SORT"
+    ],
+    "L2": [
+      "SORT"
+    ],
+    "A2": [
+      "SORT",
+      "BoT-SORT"
+    ],
+    "E1": [
+      "TrackSORT",
+      "VisionSORT",
+      "ClusterSORT"
+    ],
+    "E3": [
+      "SORT",
+      "ByteTrack",
+      "FairMOT",
+      "SDP",
+      "KCF",
+      "MOT17"
+    ]
+  },
+  "e2-58": {
+    "E0": [
+      "MOTA",
+      "IDF",
+      "DET"
+    ],
+    "S2": [
+      "IDF1",
+      "MOTA"
+    ],
+    "L2": [
+      "IDF1",
+      "MOTA"
+    ],
+    "A2": [
+      "IDF1",
+      "MOTA"
+    ],
+    "E1": [
+      "MOTA",
+      "mAP",
+      "TPA"
+    ],
+    "E3": [
+      "MOTA",
+      "MOTP",
+      "IDF1",
+      "DET",
+      "ASS",
+      "F1"
+    ]
+  },
+  "e6-22": {
+    "E0": [
+      "SIIM",
+      "SISIM",
+      "SSIN"
+    ],
+    "S2": [],
+    "L2": [
+      "CLIPscore",
+      "ERQA",
+      "FID",
+      "IS",
+      "MOS",
+      "PLCC",
+      "PSNR"
+    ],
+    "A2": [
+      "CLIPscore",
+      "ERQA",
+      "FID",
+      "IS",
+      "MOS",
+      "PLCC",
+      "PSNR"
+    ],
+    "E1": [
+      "SSIN",
+      "SIIM",
+      "SISIM"
+    ],
+    "E3": [
+      "SIIM",
+      "SSIN",
+      "MSIM",
+      "SISIM",
+      "SSIMD",
+      "SSIMF"
+    ]
+  },
+  "e6-28": {
+    "E0": [
+      "FIDScore",
+      "IScore",
+      "InceptionScore"
+    ],
+    "S2": [
+      "ArtScore",
+      "PickScore"
+    ],
+    "L2": [
+      "ERQA",
+      "FID",
+      "IS",
+      "MOS",
+      "PLCC",
+      "PSNR",
+      "SSIM",
+      "ImageReward",
+      "PickScore",
+      "StairReward"
+    ],
+    "A2": [
+      "ERQA",
+      "FID",
+      "IS",
+      "MOS",
+      "PLCC",
+      "PSNR",
+      "SSIM",
+      "PickScore",
+      "ImageReward",
+      "StairReward",
+      "ArtScore"
+    ],
+    "E1": [
+      "FIDScore",
+      "BLEU",
+      "CIDEr"
+    ],
+    "E3": [
+      "FIDScore",
+      "IScore",
+      "InceptionScore",
+      "LSUM",
+      "BIScore",
+      "VQScore"
+    ]
+  },
+  "e6-33": {
+    "E0": [
+      "CLIPScore",
+      "LatentScore",
+      "TextualInversion"
+    ],
+    "S2": [
+      "StairReward"
+    ],
+    "L2": [
+      "CLIPscore",
+      "PickScore",
+      "StairReward"
+    ],
+    "A2": [
+      "StairReward",
+      "CLIPscore",
+      "PickScore"
+    ],
+    "E1": [],
+    "E3": [
+      "CLIPScore",
+      "BLIPScore",
+      "Text2ImageScore",
+      "DiffusionScore",
+      "ViTScore",
+      "PromptReward"
+    ]
+  },
+  "e6-69": {
+    "E0": [
+      "DeepMat",
+      "PortraMat",
+      "MattingNet"
+    ],
+    "S2": [
+      "PlaneNet",
+      "ResNet"
+    ],
+    "L2": [
+      "Absolute Relative Error",
+      "DepthAnything",
+      "Depth from Stereo",
+      "KITTI",
+      "Lidar",
+      "MiDaS",
+      "Monocular depth estimation",
+      "NeW CRFs",
+      "NYU-Depth",
+      "PlaneNet",
+      "Structured light camera",
+      "ToF"
+    ],
+    "A2": [
+      "PlaneNet",
+      "Absolute Relative Error",
+      "DepthAnything",
+      "Depth from Stereo",
+      "KITTI",
+      "Lidar",
+      "MiDaS",
+      "Monocular depth estimation",
+      "NeW CRFs",
+      "NYU-Depth",
+      "Structured light camera",
+      "ToF",
+      "ResNet"
+    ],
+    "E1": [
+      "DeepLab",
+      "MattingNet",
+      "TrimapNet"
+    ],
+    "E3": [
+      "DeepMat",
+      "PortraMat",
+      "FaceMat",
+      "MattingNet",
+      "TrimatNet",
+      "HumanMat"
+    ]
+  }
+}

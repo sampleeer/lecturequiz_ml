@@ -1,0 +1,184 @@
+[
+  {
+    "id": "r7-3",
+    "origin": "reference",
+    "rank": 2,
+    "top": "r7-20",
+    "context": [
+      "r7-3",
+      "r7-5",
+      "r7-11",
+      "r7-14"
+    ],
+    "span": "функция подкрепления",
+    "exact": false
+  },
+  {
+    "id": "r7-5",
+    "origin": "reference",
+    "rank": 2,
+    "top": "r7-11",
+    "context": [
+      "r7-3",
+      "r7-5",
+      "r7-11",
+      "r7-14"
+    ],
+    "span": "функции подкрепления и стратегии",
+    "exact": false
+  },
+  {
+    "id": "r7-11",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r7-11",
+    "context": [
+      "r7-5",
+      "r7-11",
+      "r7-14",
+      "r7-18"
+    ],
+    "span": "функции подкрепления и стратегии",
+    "exact": false
+  },
+  {
+    "id": "r7-14",
+    "origin": "reference",
+    "rank": 3,
+    "top": "r7-20",
+    "context": [
+      "r7-11",
+      "r7-14",
+      "r7-18",
+      "r7-19"
+    ],
+    "span": "Вассерштейна",
+    "exact": true
+  },
+  {
+    "id": "r7-18",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r7-18",
+    "context": [
+      "r7-14",
+      "r7-18",
+      "r7-19",
+      "r7-20"
+    ],
+    "span": "в латентном",
+    "exact": false
+  },
+  {
+    "id": "r7-19",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r7-19",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "абстрактное представление среды",
+    "exact": false
+  },
+  {
+    "id": "r7-20",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r7-20",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "для обучения",
+    "exact": false
+  },
+  {
+    "id": "r7-22",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r7-22",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "как дополнительный вход для агента",
+    "exact": false
+  },
+  {
+    "id": "r8-5",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r8-5",
+    "context": [
+      "r8-5",
+      "r8-6",
+      "r8-8",
+      "r8-9"
+    ],
+    "span": "15к",
+    "exact": false
+  },
+  {
+    "id": "r8-6",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r8-6",
+    "context": [
+      "r8-5",
+      "r8-6",
+      "r8-8",
+      "r8-9"
+    ],
+    "span": "мы можем использовать обучение с подкреплением",
+    "exact": false
+  },
+  {
+    "id": "r8-8",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r8-8",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "последнего",
+    "exact": false
+  },
+  {
+    "id": "r8-9",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r8-9",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "15к",
+    "exact": true
+  },
+  {
+    "id": "r8-10",
+    "origin": "reference",
+    "rank": 1,
+    "top": "r8-10",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "AI alignment",
+    "exact": true
+  }
+]

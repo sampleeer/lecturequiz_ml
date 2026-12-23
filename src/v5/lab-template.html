@@ -1,0 +1,81 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LectureQuiz · Проверка генерации v5</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f2;color:#163936;font:16px/1.53 system-ui}main{max-width:1070px;margin:auto;padding:28px 20px 70px}
+header,nav,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}a{color:#08634c;text-decoration-thickness:1px;text-underline-offset:4px}small,.sub{color:#4d6763;font-size:14px}header{padding-bottom:20px;border-bottom:1px solid #d5dfd9}
+h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-.04em;max-width:900px;margin-top:24px}h2{font-size:clamp(23px,3vw,31px);letter-spacing:-.03em;line-height:1.14;margin-top:42px}
+h3{font-size:18px;line-height:1.35}p{max-width:855px}article,.note,.metrics{background:#fff;border:1px solid #d6e0d9;border-radius:20px;padding:22px;margin-top:18px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);background:#123d37;color:#fff;gap:22px;border:none;padding:26px}
+.metrics strong{font-size:36px;font-weight:650;display:block;color:#ceefaf}.metrics span{display:block;color:#e3eee9}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;min-width:540px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:10px 12px;border-bottom:1px solid #d5dfd9}th:first-child,td:first-child{text-align:left}th{font-size:14px;font-weight:600;background:#e8efe7}tr:last-child td{border-bottom:0}td b{color:#09634f}
+.note{background:#ecf2df;border:0}details{padding:10px 0}summary{cursor:pointer;color:#09634f;font-weight:600}li{margin:5px 0}blockquote{padding:14px 18px;margin:12px 0 24px;border-left:3px solid #82ae8a;background:#edf3e9;overflow-wrap:anywhere}
+button,select{cursor:pointer;color:inherit;background:white;font:inherit;border:1px solid #c5d6cd;padding:10px 14px;border-radius:10px;max-width:100%}button.active{background:#125948;color:#fff}button:disabled{opacity:.5}
+select{max-width:100%}.filters{display:flex;gap:7px;flex-wrap:wrap}.label{letter-spacing:.07em;color:#196850;font-weight:650;font-size:13px;text-transform:uppercase}.score{color:#8c4426;font-weight:600}.ok{color:#08724f}.entry{padding-top:18px;border-top:1px solid #dbe3da;margin-top:14px;overflow-wrap:anywhere}
+.entry ol{list-style-type:upper-alpha;padding-left:28px}.entry h3{margin-top:8px}.entry small{display:block;margin-bottom:12px}.summary{font-size:18px;max-width:850px}code{font:14px ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:#edf2ed;border-radius:12px}
+@media(max-width:680px){main{padding:20px 13px}.metrics{grid-template-columns:1fr;gap:12px;padding:18px}.metrics strong{font-size:26px}.metrics span{font-size:15px}article,.note{padding:16px}nav{gap:9px}header{font-size:14px}h2{margin-top:30px}}
+</style><main>
+<header><strong>LectureQuiz　/　v5</strong><nav><a href="index.html">Пройти тест</a><a href="direct.html">Без правок</a><a href="review.html">Слепая оценка</a><a href="#inspect">Все попытки</a></nav></header>
+<h1>Может ли модель сама составить тест по лекции?</h1>
+<p class="summary">На 30 фрагментах из трёх лекций модели выбирали факт, составляли вопрос, правильный ответ, три альтернативы и объяснение. Сложнее всего оказалось исключить второй правильный ответ.</p>
+<div class="metrics">{{HERO}}</div>
+<p class="sub" style="margin-top:10px">Пилот на знакомых материалах. Оценка одного ИИ-редактора. Независимой экспертизы преподавателей пока нет.</p>
+<h2>Сначала даём ключ и альтернативы</h2>
+<p>Во всех четырёх запусках исходные 30 заданий одинаковы. Модель пишет только вопрос. Считаем, сколько формулировок ИИ-редактор принял без правок. Задания с плохими исходными вариантами остаются в знаменателе.</p>
+<article class="scroll">{{FIXED}}</article>
+<p class="sub">В 13 заданиях использованы фрагменты двух лекций по обучению с подкреплением из прошлой проверки. Ещё 17 заданий взяты из прежнего банка по нейросетям и компьютерному зрению. Здесь применяется новая рубрика. Прямое сравнение со старой оценкой 3/13 некорректно.</p>
+<h2>Теперь даём только материал</h2>
+<p>Для каждой страницы подготовлены заголовок и короткая выдержка. Ключей и образцов ответов по этим страницам в запросе нет. На первом этапе пробуем три инструкции. В четвёртом запуске проверяем гипотезу, возникшую после просмотра ошибок.</p>
+<article class="scroll">{{OPEN}}</article>
+<details><summary>Что означает каждый столбец</summary>
+<p>«Формат» включает разбор JSON, длину, язык вопроса, четыре различных варианта и отсутствие прямой подсказки. Затем Qwen2.5 1.5B получает только отрывок, вопрос и варианты. Порядок циклически сдвигается четыре раза. Доступен ответ X для неоднозначного вопроса.</p>
+<p>Автопроверка требует совпадения с ключом минимум в трёх порядках и положительной средней разности между вероятностью ключа и сильнейшего конкурента, включая X. Вероятности нормированы по пяти буквам. Оценка для ранжирования равна числу совпадений плюс средняя разность. При равенстве сохраняется первый вариант в порядке 8B, 8B с ситуацией, 4B.</p>
+<p>«Редактор» означает, что ИИ счёл вопрос пригодным без изменений после сверки с источником. «Обе проверки» означает пересечение условий. Отдельная модель для решения видела только содержание. Первые три инструкции оценивались вперемешку, без метки генератора и баллов. Четвёртый запуск оценивался отдельно с известной инструкцией.</p></details>
+<div class="note">{{RESULT}}</div>
+<h2>Можно ли исправить выбор первой позиции?</h2>
+<p>По сохранённым вероятностям проверили ещё два способа объединить четыре решения для каждой из 120 попыток. Для каждого варианта берём среднее вероятностей или их логарифмов после восстановления порядка. Пропускаем задание, если ключ опережает остальные варианты, включая X. Для страницы выбираем наибольший отрыв от второго места.</p>
+<article class="scroll">{{ALT}}</article>
+<p class="sub">Всего редактор принял 23 из 120 попыток. Среднее вероятностей оставило 19 из них, одновременно пропустив 68 непригодных. В выдаче из одного задания на страницу пригодны 8 из 30 против 7 из 23 по исходному правилу. Покрытие выше, доля пригодных ниже. Это дополнительный анализ на тех же данных.</p>
+<h2>Где теряется качество</h2>
+<p>Берём по одному наиболее высоко оценённому заданию из первых трёх попыток на страницу. Если ни одно не прошло автоматическую проверку, пропускаем страницу. Последний столбец показывает, сколько страниц можно было бы покрыть, если просмотреть все три попытки и вручную выбрать удачные.</p>
+<article class="scroll">{{BREAKDOWN}}</article>
+<p style="margin-top:16px">{{ERRORS}}</p>
+<div class="note"><b>Почему уверенность проверяющего обманчива</b><p>На странице 95 модель предложила выбрать метод, который меняет скорость обучения с учётом прошлых градиентов. Проверяющий выбрал AdaGrad во всех четырёх порядках. Но среди вариантов был и RMSProp. Выбор правильной буквы не доказывает, что остальные три неверны.</p><button id="sample">Разобрать этот случай</button></div>
+<h2 id="inspect">Разбор по страницам</h2>
+<div class="filters"><button id="open">Всё задание</button><button id="fixed">Только вопрос</button><select id="page" aria-label="Страница"></select></div>
+<article id="output"></article>
+<h2>Как повторить</h2>
+<p>{{DEMO}}</p>
+<pre><code>node quiz.js "Николенко, лекция 1, 10 вопросов, вариант 42"
+node quiz.js --verify n1-10-42.json
+python3 reproduce.py</code></pre>
+<p>Для нового прогона на GPU откройте <a href="LectureQuiz_v5_all.ipynb" download>полный ноутбук</a> в Colab. Веса и программное окружение зафиксированы в коде и архивах. На другом оборудовании ответы могут измениться. Подробности и ограничения доступны в <a href="README.md">инструкции</a>.</p>
+<p><a href="evaluation.json">Выгрузить разметку</a> · <a href="metrics.json">Все показатели</a> · <a href="rubric.md">Критерии оценки</a></p>
+</main><script>
+const data=/*AUDIT*/,names=/*LABELS*/,$=id=>document.getElementById(id);
+function el(tag,text,cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
+let openMode=true;
+function pick(mode){
+ openMode=mode;
+ $('open').className=mode?'active':'';$('fixed').className=!mode?'active':'';
+ const ids=[...new Set(data.filter(r=>r.open===mode).map(r=>r.id))];
+ $('page').replaceChildren(...ids.map(id=>new Option(id.split('-')[0].replace(/^n/,'Николенко ').replace(/^e/,'Ефимова ').replace(/^r/,'RL ')+' · стр. '+id.split('-')[1],id)));
+ show()
+}
+function show(){
+ const group=data.filter(r=>r.open===openMode&&r.id===$('page').value).sort((a,b)=>Object.keys(names).indexOf(a.model)-Object.keys(names).indexOf(b.model));
+ const box=$('output'),source=group[0];box.replaceChildren(el('div',source.topic+' · стр. '+source.page,'label'),el('blockquote',source.quote));
+ for(const r of group){
+  const n=el('div','','entry');
+  n.append(el('div',names[r.model]+(r.winner?' · выбран из трёх':''),'label'),el('h3',r.q||'Не удалось получить вопрос из JSON'));
+  if(r.q){
+   const list=el('ol','');r.options.forEach((v,j)=>list.append(el('li',v+(j===r.correct?' ✓':''),j===r.correct?'ok':'')));n.append(list);
+   if(r.why)n.append(el('p',r.why));
+  }
+  n.append(el('small',r.errors.length?'Отказ до решения · '+r.errors.join(', '):'Решения в исходной нумерации · '+r.votes.map(v=>'ABCDX'[v]).join('  ')+' · совпало '+r.hits+'/4 · '+(r.passed?'пройдено':'отказ')+' · '+r.score.toFixed(2)));
+  n.append(el('div','ИИ-редактор · '+r.note,r.accepted?'score ok':'score'));box.append(n)
+ }
+}
+$('open').onclick=()=>pick(true);$('fixed').onclick=()=>pick(false);$('page').onchange=show;
+$('sample').onclick=()=>{pick(true);$('page').value='n1-95';show();$('inspect').scrollIntoView()};
+pick(true)
+</script></html>

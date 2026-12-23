@@ -1,0 +1,145 @@
+﻿sample	id	method	grades	duplicate	slots	complete	P	risk	full	options
+pilot	n1-26	E0	KPP	0	3	1	2	1	0	XNOR | NAND | OR
+pilot	n1-26	S2		0	0	0	0	0	0	
+pilot	n1-26	L2		0	0	0	0	0	0	
+pilot	n1-26	A2		0	0	0	0	0	0	
+pilot	n1-26	N4	WPK	0	3	1	1	1	0	XOR with noise | OR | XNOR
+pilot	n1-26	A4	WPK	0	3	1	1	1	0	XOR with noise | OR | XNOR
+pilot	n1-26	E2	PPP	0	3	1	3	0	1	AND | NAND | NOR
+pilot	n1-26	E4	KPP	0	3	1	2	1	0	XNOR | OR | NOR
+pilot	n1-37	E0	PPW	0	3	1	2	0	0	Sigmoid | Tanh | Softmax
+pilot	n1-37	S2	PPP	1	3	1	3	0	0	ACON | ACON-C | ActivateOrNot
+pilot	n1-37	L2	PPP	0	3	1	3	0	1	ACON | ELU | LReLU
+pilot	n1-37	A2	PPP	0	3	1	3	0	1	ACON | ELU | LReLU
+pilot	n1-37	N4	PPP	0	3	1	3	0	1	Leaky ReLU | GELU | Softplus
+pilot	n1-37	A4	PPP	0	3	1	3	0	1	LReLU | ELU | ACON
+pilot	n1-37	E2	PPP	0	3	1	3	0	1	ELU | GELU | Leaky ReLU
+pilot	n1-37	E4	PPP	0	3	1	3	0	1	Leaky ReLU | ELU | GELU
+pilot	n1-68	E0	PWW	0	3	1	1	0	0	Gradient descent | Stochastic optimization | Adam optimization
+pilot	n1-68	S2	K	0	1	0	0	1	0	backprop
+pilot	n1-68	L2		0	0	0	0	0	0	
+pilot	n1-68	A2	K	0	1	0	0	1	0	backprop
+pilot	n1-68	N4	WUW	0	3	1	0	0	0	Weight initialization | data backward | Adam optimization
+pilot	n1-68	A4	KWU	0	3	1	0	1	0	backprop | Weight initialization | data backward
+pilot	n1-68	E2	PPP	0	3	1	3	0	1	Forward-mode autodiff | Метод комплексного шага | Метод конечных разностей
+pilot	n1-68	E4	PPP	0	3	1	3	0	1	Forward-mode autodiff | Метод комплексного шага | Метод конечных разностей
+pilot	n1-90	E0	WPP	0	3	1	2	0	0	Adagrad | RMSprop | Nesterov
+pilot	n1-90	S2		0	0	0	0	0	0	
+pilot	n1-90	L2		0	0	0	0	0	0	
+pilot	n1-90	A2		0	0	0	0	0	0	
+pilot	n1-90	N4	WPP	0	3	1	2	0	0	AdaDelta | SGD | Nesterov
+pilot	n1-90	A4	WPP	0	3	1	2	0	0	AdaDelta | SGD | Nesterov
+pilot	n1-90	E2	WWP	0	3	1	1	0	0	AdaDelta | AdaGrad | Adam
+pilot	n1-90	E4	WPP	0	3	1	2	0	0	AdaDelta | SGD | Nesterov
+pilot	n1-95	E0	PPP	0	3	1	3	0	1	RMSProp | Adam | AdaDelta
+pilot	n1-95	S2	PPP	0	3	1	3	0	1	Adam | Nadam | RMSprop
+pilot	n1-95	L2	PPP	0	3	1	3	0	1	Adadelta | Adam | ADAMW
+pilot	n1-95	A2	PPP	0	3	1	3	0	1	Adam | RMSprop | Adadelta
+pilot	n1-95	N4	PPW	0	3	1	2	0	0	AdaDelta | RMSProp | Momentum
+pilot	n1-95	A4	PPP	0	3	1	3	0	1	AdaDelta | RMSProp | Adam
+pilot	n1-95	E2	PPP	0	3	1	3	0	1	AdaDelta | Adam | AdaMax
+pilot	n1-95	E4	PPP	0	3	1	3	0	1	AdaDelta | AdaMax | RMSProp
+pilot	n1-101	E0	WPW	0	3	1	1	0	0	Adagrad | RMSprop | Ftrl
+pilot	n1-101	S2	WPP	0	3	1	2	0	0	Adagrad | Adam | RMSprop
+pilot	n1-101	L2		0	0	0	0	0	0	
+pilot	n1-101	A2	WPP	0	3	1	2	0	0	Adagrad | Adam | RMSprop
+pilot	n1-101	N4	UPU	0	3	1	1	0	0	AdamSaruya | Adamax | AdamSimpson
+pilot	n1-101	A4	PWP	0	3	1	2	0	0	Adam | Adagrad | RMSprop
+pilot	n1-101	E2	WWP	0	3	1	1	0	0	AdaDelta | AdaGrad | Adam
+pilot	n1-101	E4	PPP	0	3	1	3	0	1	Adam | Adamax | Momentum
+pilot	e1-73	E0	PPP	0	3	1	3	0	1	ResNeXt | SENet | SKNet
+pilot	e1-73	S2	WWK	0	3	1	0	1	0	MobileNet | Inception | CNN
+pilot	e1-73	L2	WWW	0	3	1	0	0	0	MobileNet | VGG16 | VGG19
+pilot	e1-73	A2	WWW	0	3	1	0	0	0	MobileNet | VGG | VGG16
+pilot	e1-73	N4	PPP	0	3	1	3	0	1	DenseNet | ResNeXt | SKNet
+pilot	e1-73	A4	WPW	0	3	1	1	0	0	MobileNet | DenseNet | VGG16
+pilot	e1-73	E2	WPW	0	3	1	1	0	0	AlexNet | DenseNet | EfficientNet
+pilot	e1-73	E4	PPW	0	3	1	2	0	0	DenseNet | ResNeXt | AlexNet
+pilot	e1-79	E0	WWP	0	3	1	1	0	0	ResNet | VGG | Inception
+pilot	e1-79	S2	WPW	0	3	1	1	0	0	ResNet | Inception | AlexNet
+pilot	e1-79	L2	WPW	0	3	1	1	0	0	ResNet | GoogLeNet | VGG
+pilot	e1-79	A2	WPW	0	3	1	1	0	0	ResNet | GoogLeNet | VGG
+pilot	e1-79	N4	WPP	0	3	1	2	0	0	DenseNet | SqueezeNet | EfficientNet
+pilot	e1-79	A4	PWW	0	3	1	1	0	0	EfficientNet | VisionTransformer | ResNet
+pilot	e1-79	E2	WWP	0	3	1	1	0	0	AlexNet | DenseNet | EfficientNet
+pilot	e1-79	E4	WPP	0	3	1	2	0	0	DenseNet | SqueezeNet | EfficientNet
+pilot	e1-137	E0	PWW	0	3	1	1	0	0	RoI Pool | FPN | RPN
+pilot	e1-137	S2		0	0	0	0	0	0	
+pilot	e1-137	L2	PW	0	2	0	1	0	0	RoI Pooling | RPN
+pilot	e1-137	A2	PW	0	2	0	1	0	0	RoI Pooling | RPN
+pilot	e1-137	N4	KWP	0	3	1	1	1	0	RoI Crop | Feature Map | RoI Pool
+pilot	e1-137	A4	PWW	0	3	1	1	0	0	RoI Pooling | RPN | Feature Map
+pilot	e1-137	E2	PPP	0	3	1	3	0	1	Deformable RoI Pooling | PSRoI Pooling | RoI Pooling
+pilot	e1-137	E4	PPP	0	3	1	3	0	1	RoI Pooling | Deformable RoI Pooling | PSRoI Pooling
+pilot	n3-20	E0	PKP	0	3	1	2	1	0	GRU | RNN | Elman
+pilot	n3-20	S2	P	0	1	0	1	0	0	GRU
+pilot	n3-20	L2	PWW	0	3	1	1	0	0	GRU | ATTENTION | Attentive Reader
+pilot	n3-20	A2	PWW	0	3	1	1	0	0	GRU | ATTENTION | Attentive Reader
+pilot	n3-20	N4	KPK	0	3	1	1	1	0	Stacked RNN | GRU | BiRNN
+pilot	n3-20	A4	WPK	0	3	1	1	1	0	Attentive Reader | GRU | Stacked RNN
+pilot	n3-20	E2	PPP	0	3	1	3	0	1	Elman RNN | GRU | Jordan RNN
+pilot	n3-20	E4	PPP	0	3	1	3	0	1	Elman RNN | GRU | Jordan RNN
+pilot	n3-94	E0	PPP	0	3	1	3	0	1	Cross-attention | Multi-head attention | Temporal attention
+pilot	n3-94	S2		0	0	0	0	0	0	
+pilot	n3-94	L2	WW	0	2	0	0	0	0	ENCODER-DECODER | feedforward layer
+pilot	n3-94	A2	WW	0	2	0	0	0	0	ENCODER-DECODER | feedforward layer
+pilot	n3-94	N4	PPU	0	3	1	2	0	0	Cross-attention | Temporal attention | Feed-forward attention
+pilot	n3-94	A4	PWW	0	3	1	1	0	0	Cross-attention | feedforward layer | ENCODER-DECODER
+pilot	n3-94	E2	PPP	0	3	1	3	0	1	Additive attention | Cross-attention | Multi-head attention
+pilot	n3-94	E4	PPP	0	3	1	3	0	1	Cross-attention | Additive attention | Multi-head attention
+pilot	n3-134	E0	WKU	0	3	1	0	1	0	Grouped-Query Attention | Self-Attention Cache | Positional KV Buffer
+pilot	n3-134	S2		0	0	0	0	0	0	
+pilot	n3-134	L2	WWW	0	3	1	0	0	0	FLASHATTENTION | GROUPED-QUERY ATTENTION | ROTARY POSITION EMBEDDINGS
+pilot	n3-134	A2	WWW	0	3	1	0	0	0	FLASHATTENTION | GROUPED-QUERY ATTENTION | ROTARY POSITION EMBEDDINGS
+pilot	n3-134	N4	UUK	0	3	1	0	1	0	Query-Value Cache | Sequential-KV-Cache | Value-Key Buffer
+pilot	n3-134	A4	WUW	0	3	1	0	0	0	Grouped-Query Attention | Sequential-KV-Cache | ROTARY POSITION EMBEDDINGS
+pilot	n3-134	E2	PPP	0	3	1	3	0	1	Кэш весов | Кэш запросов | Кэш логитов
+pilot	n3-134	E4	PPP	0	3	1	3	0	1	Кэш запросов | Кэш логитов | Кэш весов
+transfer	e2-13	E0	WWW	0	3	1	0	0	0	ResNet | VGG | DenseNet
+transfer	e2-13	S2		0	0	0	0	0	0	
+transfer	e2-13	L2	PWW	0	3	1	1	0	0	3D U-Net | backbone | Conv
+transfer	e2-13	A2	PWW	0	3	1	1	0	0	3D U-Net | backbone | Conv
+transfer	e2-13	N4	PWW	0	3	1	1	0	0	V-Net | DenseNet | ResNet
+transfer	e2-13	A4	PPW	0	3	1	2	0	0	3D U-Net | V-Net | DenseNet
+transfer	e2-24	E0	PPP	0	3	1	3	0	1	FPN | SegNet | DeepLab
+transfer	e2-24	S2	WW	0	2	0	0	0	0	FlowNet | ResNet
+transfer	e2-24	L2	PPW	0	3	1	2	0	0	DeepLab | 3D U-Net | backbone
+transfer	e2-24	A2	PPW	0	3	1	2	0	0	DeepLab | 3D U-Net | backbone
+transfer	e2-24	N4	PPU	0	3	1	2	0	0	SegNet | U-Net | PSPN
+transfer	e2-24	A4	PPP	0	3	1	3	0	1	U-Net | 3D U-Net | DeepLab
+transfer	e2-54	E0	UUU	0	3	1	0	0	0	TrackSORT | OnlineSORT | FusionSORT
+transfer	e2-54	S2	P	0	1	0	1	0	0	BoT-SORT
+transfer	e2-54	L2	P	0	1	0	1	0	0	SORT
+transfer	e2-54	A2	PP	0	2	0	2	0	0	SORT | BoT-SORT
+transfer	e2-54	N4	UUP	0	3	1	1	0	0	ClusterSORT | VisionSORT | SORT
+transfer	e2-54	A4	PPU	0	3	1	2	0	0	SORT | BoT-SORT | ClusterSORT
+transfer	e2-58	E0	PUU	0	3	1	1	0	0	MOTA | IDF | DET
+transfer	e2-58	S2	PP	0	2	0	2	0	0	IDF1 | MOTA
+transfer	e2-58	L2	PP	0	2	0	2	0	0	IDF1 | MOTA
+transfer	e2-58	A2	PP	0	2	0	2	0	0	IDF1 | MOTA
+transfer	e2-58	N4	PPP	0	3	1	3	0	1	MOTA | IDF1 | MOTP
+transfer	e2-58	A4	PPP	0	3	1	3	0	1	MOTA | IDF1 | MOTP
+transfer	e6-22	E0	UUK	0	3	1	0	1	0	SIIM | SISIM | SSIN
+transfer	e6-22	S2		0	0	0	0	0	0	
+transfer	e6-22	L2	WPW	0	3	1	1	0	0	CLIPscore | ERQA | FID
+transfer	e6-22	A2	WPW	0	3	1	1	0	0	CLIPscore | ERQA | FID
+transfer	e6-22	N4	UUU	0	3	1	0	0	0	SSIMD | SISIM | SIIM
+transfer	e6-22	A4	WUU	0	3	1	0	0	0	CLIPscore | SSIMD | SISIM
+transfer	e6-28	E0	WUW	0	3	1	0	0	0	FIDScore | IScore | InceptionScore
+transfer	e6-28	S2	WP	0	2	0	1	0	0	ArtScore | PickScore
+transfer	e6-28	L2	WWW	0	3	1	0	0	0	ERQA | FID | IS
+transfer	e6-28	A2	WWW	0	3	1	0	0	0	ERQA | FID | IS
+transfer	e6-28	N4	WWU	0	3	1	0	0	0	InceptionScore | FIDScore | IScore
+transfer	e6-28	A4	WWW	0	3	1	0	0	0	InceptionScore | FIDScore | ERQA
+transfer	e6-33	E0	PUW	0	3	1	1	0	0	CLIPScore | LatentScore | TextualInversion
+transfer	e6-33	S2	P	0	1	0	1	0	0	StairReward
+transfer	e6-33	L2	PPP	0	3	1	3	0	1	CLIPscore | PickScore | StairReward
+transfer	e6-33	A2	PPP	0	3	1	3	0	1	StairReward | CLIPscore | PickScore
+transfer	e6-33	N4	UUU	0	3	1	0	0	0	DiffusionScore | Text2ImageScore | PromptReward
+transfer	e6-33	A4	PPP	0	3	1	3	0	1	StairReward | CLIPscore | PickScore
+transfer	e6-69	E0	UUU	0	3	1	0	0	0	DeepMat | PortraMat | MattingNet
+transfer	e6-69	S2	WW	0	2	0	0	0	0	PlaneNet | ResNet
+transfer	e6-69	L2	WWW	0	3	1	0	0	0	Absolute Relative Error | DepthAnything | Depth from Stereo
+transfer	e6-69	A2	WWW	0	3	1	0	0	0	PlaneNet | Absolute Relative Error | DepthAnything
+transfer	e6-69	N4	UUU	0	3	1	0	0	0	MattingNet | PortraMat | TrimatNet
+transfer	e6-69	A4	WUU	0	3	1	0	0	0	PlaneNet | MattingNet | PortraMat

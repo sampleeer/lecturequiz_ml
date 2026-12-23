@@ -1,0 +1,89 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LectureQuiz · Проверка судей</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f6f7f4;color:#142d34;max-width:1080px;padding:24px 34px 60px;font:17px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid #c8d8d1;padding-bottom:15px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:800;letter-spacing:-.7px}.logo span{color:#087564}small,.muted{color:#49646a;font-size:15px}
+h1,h2,h3{line-height:1.18;letter-spacing:-.5px}h1{font-size:clamp(29px,4vw,40px);margin:26px 0 12px}h2{font-size:26px;margin:29px 0 15px}h3{font-size:21px;margin:15px 0}p{margin:10px 0}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:15px 0}
+input,select,button{font:inherit;background:white;color:inherit;padding:9px 13px;border:1px solid #bdcecc;border-radius:8px;max-width:100%}button{cursor:pointer}button:enabled:hover{border-color:#087564}button:disabled{opacity:.55}
+:focus-visible{outline:3px solid #da8c2c}#item{flex:1;min-width:120px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #d5dfde;padding:9px 12px}th{font-size:15px;background:#e8efeb}th:first-child,td:first-child{text-align:left}
+.stats th:not(:first-child){width:21%}.pass{color:#00634f;font-weight:700}.stop{color:#9e3f21;font-weight:600}
+section{background:white;border:1px solid #d5dfde;padding:22px 26px;border-radius:14px;overflow-wrap:anywhere}
+blockquote{border-left:3px solid #82ada3;padding:10px 14px;background:#f2f6f4;margin:13px 0}
+details{margin-top:13px}summary{cursor:pointer;color:#086753}a{color:#086753}
+@media(max-width:680px){body{padding:15px}th,td{font-size:14px;padding:7px 4px}section{padding:12px}.stats th:not(:first-child){width:24%}table{table-layout:fixed;overflow-wrap:anywhere}.votes th:first-child{width:46%}#item{flex-basis:100%}button{flex:1}}
+</style></head>
+<body>
+<header><div class="logo">Lecture<span>Quiz</span></div><small>Сравнение моделей для проверки заданий</small></header>
+<h1>Какие задания пропускают судьи?</h1>
+<p>Один банк из 73 версий заданий по 30 страницам. У судей одни и те же вопросы, варианты и инструкции. Авторский ключ скрыт.</p>
+<div class="row"><label for="group">Выборка</label><select id="group">
+<option value="generated">Все задания от Qwen3</option>
+<option value="direct">Прямой запрос</option>
+<option value="initial_text">Раздельная генерация</option>
+<option value="repair">Исправленные версии</option>
+<option value="rules">Задания по правилам</option>
+<option value="all">Весь банк</option>
+</select></div>
+<div id="summary"></div>
+<p class="muted">Строгий допуск требует, чтобы судья подтвердил ключ, отверг три альтернативы и выбрал ключ при обоих порядках. «Мало данных» ведёт к отказу. Правила курса и дополнительные фильтры здесь не влияют на допуск.</p>
+<p class="muted">Опорная разметка — предварительная оценка ИИ-ассистента. Показатель «без правок» также учитывает язык, объяснение и качество дистракторов. Экспертной оценки людей пока нет.</p>
+<h2>Разбор решений</h2>
+<div class="row"><select aria-label="Фильтр" id="filter"><option value="all">Все решения</option><option value="different">Судьи разошлись</option><option value="gemma">Допуск Gemma</option><option value="qwen">Допуск Qwen</option><option value="ready">Без правок по разметке</option><option value="false">Пропущена неоднозначность</option></select><small id="count"></small></div>
+<div class="row"><select id="item" aria-label="Задание"></select><button id="prev">Назад</button><button id="next">Далее</button></div>
+<section id="detail"></section>
+<script>
+const data=/*PAYLOAD*/;
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const labels={A:'верно',B:'неверно',C:'мало данных'};
+const stage={initial:'Первая версия',recheck:'Исправление',baseline:'Прямой запрос'};
+const models=['qwen','gemma'];
+const headings='<tr><th>Показатель</th><th>Qwen2.5 1.5B</th><th>Gemma 3 4B</th></tr>';
+const line=(name,fn)=>'<tr><td>'+name+'</td>'+models.map(m=>'<td>'+fn(m)+'</td>').join('')+'</tr>';
+const percent=x=>x==null?'—':(100*x).toFixed(1).replace('.',',')+'%';
+const group={generated:r=>r.route!=='rule',direct:r=>r.stage==='baseline',initial_text:r=>r.route==='text'&&r.stage==='initial',repair:r=>r.stage==='recheck',rules:r=>r.route==='rule',all:r=>true};
+const filter={all:r=>true,different:r=>r.qwen.judge_ok!==r.gemma.judge_ok,gemma:r=>r.gemma.judge_ok,qwen:r=>r.qwen.judge_ok,ready:r=>r.reference.ready,false:r=>!r.reference.unique&&(r.qwen.judge_ok||r.gemma.judge_ok)};
+let active=[];
+function update(){
+ const s=data.scores[$('group').value],n=s.qwen.n;
+ const fields=[
+ ['Ключ выбран в обоих порядках',m=>s[m].stable_key+' / '+n],
+ ['Все четыре варианта оценены как у автора',m=>s[m].four_ok+' / '+n],
+ ['Строгий допуск',m=>'<strong>'+s[m].judge_ok+' / '+n+'</strong>'],
+ ['Из допущенных однозначны',m=>s[m].unique.tp+' / '+s[m].judge_ok],
+ ['Из допущенных требуют правок',m=>s[m].ready.fp+' / '+s[m].judge_ok],
+ ['Доля сохранённых однозначных заданий',m=>s[m].unique.tp+' / '+s[m].unique.positive+' · '+percent(s[m].unique.recall)],
+ ['Дистрактор признан верным',m=>s[m].distractors.A+' / '+(3*n)]
+ ];
+ $('summary').innerHTML='<table class="stats">'+headings+fields.map(([name,fn])=>line(name,m=>s[m].judge_ok===0&&name.startsWith('Из допущенных')?'—':fn(m))).join('')+'</table>';
+ refresh();
+}
+function refresh(){
+ active=data.items.filter(r=>group[$('group').value](r)&&filter[$('filter').value](r));
+ $('count').textContent='Версий — '+active.length;
+ $('item').innerHTML=active.map((r,i)=>'<option value="'+i+'">'+esc(r.page+' · '+stage[r.stage]+' · '+r.slide.topic)+'</option>').join('');
+ $('item').disabled=$('prev').disabled=$('next').disabled=!active.length;
+ show();
+}
+function show(){
+ const r=active[Number($('item').value)];
+ if(!r){$('detail').textContent='По этому фильтру заданий нет.';return}
+ const x=r.item;
+ const opts=[x.answer,...x.wrong];
+ $('detail').innerHTML='<small>'+esc(r.page)+' · '+stage[r.stage]+' · '+(r.route==='rule'?'правило курса':'Qwen3')+'</small><h3>'+esc(x.q)+'</h3>'+
+ '<table class="votes"><tr><th>Ответ</th><th>Qwen2.5</th><th>Gemma 3</th></tr>'+
+ opts.map((v,i)=>line((i===0?'<b>Ключ</b> · ':'')+esc(v),m=>labels[r[m].labels[i]])).join('')+
+ line('Оба раза выбран ключ',m=>r[m].stable_key?'да':'нет')+
+ line('Строгий допуск',m=>r[m].judge_ok?'<span class="pass">да</span>':'<span class="stop">нет</span>')+'</table>'+
+ '<p><b>Разбор ИИ</b> · '+esc(r.note)+'</p><p class="muted">Однозначно — '+(r.reference.unique?'да':'нет')+'. Без правок — '+(r.reference.ready?'да':'нет')+'.</p>'+
+ '<details><summary>Источник и объяснение автора</summary><blockquote>'+esc(r.slide.quote)+'</blockquote><p>'+esc(x.why)+'</p></details>'+
+ '<details><summary>Решения при двух порядках</summary>'+models.map(m=>'<p><b>'+(m==='gemma'?'Gemma 3':'Qwen2.5')+'</b> · '+r[m].answers.map(v=>esc(v??'нет ответа')).join(' / ')+'</p>').join('')+'</details>';
+}
+$('group').onchange=()=>{$('filter').value='all';update()};$('filter').onchange=refresh;$('item').onchange=show;
+for(const [id,d] of [['next',1],['prev',-1]])$(id).onclick=()=>{$('item').selectedIndex=($('item').selectedIndex+active.length+d)%active.length;show()};
+update();
+</script></body></html>

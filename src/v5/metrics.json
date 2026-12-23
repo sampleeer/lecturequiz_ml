@@ -1,0 +1,199 @@
+{
+  "fixed": {
+    "v4": {
+      "total": 30,
+      "valid": 27,
+      "passed": 6,
+      "accepted": 3,
+      "both": 1
+    },
+    "prompt": {
+      "total": 30,
+      "valid": 27,
+      "passed": 3,
+      "accepted": 1,
+      "both": 1
+    },
+    "q4": {
+      "total": 30,
+      "valid": 27,
+      "passed": 13,
+      "accepted": 10,
+      "both": 4
+    },
+    "q8": {
+      "total": 30,
+      "valid": 25,
+      "passed": 12,
+      "accepted": 12,
+      "both": 7
+    }
+  },
+  "rl": {
+    "v4": {
+      "total": 13,
+      "valid": 12,
+      "passed": 5,
+      "accepted": 2,
+      "both": 0
+    },
+    "prompt": {
+      "total": 13,
+      "valid": 10,
+      "passed": 1,
+      "accepted": 0,
+      "both": 0
+    },
+    "q4": {
+      "total": 13,
+      "valid": 10,
+      "passed": 3,
+      "accepted": 5,
+      "both": 2
+    },
+    "q8": {
+      "total": 13,
+      "valid": 9,
+      "passed": 3,
+      "accepted": 4,
+      "both": 2
+    }
+  },
+  "other": {
+    "v4": {
+      "total": 17,
+      "valid": 15,
+      "passed": 1,
+      "accepted": 1,
+      "both": 1
+    },
+    "prompt": {
+      "total": 17,
+      "valid": 17,
+      "passed": 2,
+      "accepted": 1,
+      "both": 1
+    },
+    "q4": {
+      "total": 17,
+      "valid": 17,
+      "passed": 10,
+      "accepted": 5,
+      "both": 2
+    },
+    "q8": {
+      "total": 17,
+      "valid": 16,
+      "passed": 9,
+      "accepted": 8,
+      "both": 5
+    }
+  },
+  "open": {
+    "q8-0": {
+      "total": 30,
+      "valid": 28,
+      "passed": 17,
+      "accepted": 7,
+      "both": 4
+    },
+    "q8-1": {
+      "total": 30,
+      "valid": 29,
+      "passed": 14,
+      "accepted": 4,
+      "both": 4
+    },
+    "q4-2": {
+      "total": 30,
+      "valid": 21,
+      "passed": 11,
+      "accepted": 3,
+      "both": 2
+    },
+    "all": {
+      "total": 90,
+      "valid": 78,
+      "passed": 42,
+      "accepted": 14,
+      "both": 10
+    }
+  },
+  "best": {
+    "total": 23,
+    "valid": 23,
+    "passed": 23,
+    "accepted": 7,
+    "both": 7
+  },
+  "lectures": {
+    "n1": {
+      "pages": 18,
+      "total": 15,
+      "valid": 15,
+      "passed": 15,
+      "accepted": 6,
+      "both": 6,
+      "any_good": 8,
+      "any_good_passed": 6
+    },
+    "n3": {
+      "pages": 6,
+      "total": 2,
+      "valid": 2,
+      "passed": 2,
+      "accepted": 0,
+      "both": 0,
+      "any_good": 0,
+      "any_good_passed": 0
+    },
+    "e1": {
+      "pages": 6,
+      "total": 6,
+      "valid": 6,
+      "passed": 6,
+      "accepted": 1,
+      "both": 1,
+      "any_good": 3,
+      "any_good_passed": 2
+    }
+  },
+  "rejected": {
+    "F": 4,
+    "A": 6,
+    "L": 3,
+    "D": 3
+  },
+  "extra": {
+    "total": 30,
+    "valid": 27,
+    "passed": 9,
+    "accepted": 9,
+    "both": 1
+  },
+  "extended": {
+    "total": 23,
+    "accepted": 7,
+    "any_good": 15
+  },
+  "sensitivity": {
+    "votes": {
+      "passed": 51,
+      "correct": 11,
+      "selected": 23,
+      "approved": 7
+    },
+    "log": {
+      "passed": 77,
+      "correct": 19,
+      "selected": 29,
+      "approved": 7
+    },
+    "mean": {
+      "passed": 87,
+      "correct": 19,
+      "selected": 30,
+      "approved": 8
+    }
+  }
+}

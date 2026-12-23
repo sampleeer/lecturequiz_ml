@@ -1,0 +1,53 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LectureQuiz · Проверка генерации</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 18px 70px;background:#f5f6f1;color:#163936;font:16px/1.5 system-ui;max-width:1070px}nav,section,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{justify-content:space-between;font-size:15px;margin-bottom:32px}h1{font-size:clamp(28px,5vw,47px);letter-spacing:-.04em;margin:0}a{color:#09634f}small,label{font-size:14px;color:#516c68}section{margin:24px 0;align-items:stretch}section div,article{background:white;border:1px solid #dfe5df;border-radius:17px;padding:20px}section div{flex:1 1 190px}section b{display:block;font-size:26px}article{margin:16px auto}h2{font-size:20px;line-height:1.35;font-weight:600}blockquote{margin:14px 0;padding:8px 18px;border-left:3px solid #de9959;color:#435e59}label{flex:1 1 185px}input,select,button,textarea{width:100%;margin-top:5px;border:1px solid #bacbc5;border-radius:10px;font:inherit;color:#163936;background:white;padding:11px}button{width:auto;cursor:pointer}button:enabled:hover{border-color:green}button:disabled{opacity:.5}summary{cursor:pointer}footer{margin-top:18px;display:flex;gap:12px;align-items:center}strong{color:#08634c}details{margin-top:16px}article div{padding:9px 0}article p{margin:5px 0}article ul{margin:4px 0}article small{display:block}input:focus,select:focus,button:focus-visible{outline:2px solid #549586}textarea{resize:vertical}#stats{margin-left:auto}nav b{margin-right:auto}.bad{color:#9e3b17}
+</style>
+<nav><b>LectureQuiz · v4</b><a href="demo/index.html">Пройти тест</a><a href="review.html">Слепая оценка</a></nav>
+<h1>Проверка генерации</h1>
+<p>Здесь собраны все исходные формулировки. Ученик получал фрагмент, тему и целевой ответ. Варианты подготовлены заранее. Для пар фильтры применяются к версии после обучения. RuBERT ищет ответ в четырёх фрагментах. Совпадение с ключом не гарантирует однозначности. Для каждого примера обе версии ученика видели одинаковое задание.</p>
+<section id="metrics"></section>
+<div class="row"><label>Часть эксперимента<select id="split"><option value="test">Новые лекции · до и после</option><option value="mlx">Mac · лекция 1, вариант 42</option><option value="train">Учитель · обучение</option><option value="valid">Учитель · валидация</option></select></label>
+<label>Лекция<select id="lecture"></select></label><label>Отбор<select id="filter"><option value="all">Все примеры</option><option value="pass">Прошли фильтр формы</option><option value="fail">Не прошли фильтр формы</option><option value="exact">RuBERT нашла ключ</option><option value="selected">Вошли в тренажёр</option></select></label>
+<label>Поиск<input id="search" type="search" placeholder="Например, ResNet"></label></div>
+<p id="about"></p><footer><button id="prev">← Назад</button><button id="next">Далее →</button><small id="stats" aria-live="polite"></small></footer>
+<div id="items"></div>
+<script>
+const data=/*DATA*/, $=s=>document.getElementById(s);
+function text(el,tag,s,cls=''){let c=document.createElement(tag);c.className=cls;c.textContent=s;el.append(c);return c}
+for(const [v,k] of data.metrics){let d=text($('metrics'),'div','');text(d,'b',v);text(d,'small',k)}
+let start=0;
+const size=6;
+function group(){
+ const g=$('split').value,menu=$('lecture'); menu.replaceChildren(new Option('Все лекции',''));
+ for(const k of Object.keys(data.labels))if(data.rows.some(r=>r.group===g&&r.lecture===k))menu.add(new Option(data.labels[k],k));
+ $('filter').value='all';$('search').value='';
+ for(const opt of $('filter').options)opt.disabled=(g==='mlx'&&['selected','exact'].includes(opt.value))||(g==='test'&&opt.value==='selected');
+ $('about').textContent=({test:'Сравнение на 13 новых фрагментах. В обеих версиях совпадают исходные данные и порядок вариантов.',mlx:'Локальный прогон на Mac по первой лекции Николенко. Темы знакомы модели, ключи и варианты отредактированы. Эти пять примеров показывают работу программы и не входят в независимый тест.',train:'Черновики учителя по десяти лекциям. Автоматический фильтр проверяет форму вопроса. В итоговый банк попадают только отредактированные задания.',valid:'Лекция 6 по компьютерному зрению использовалась для выбора эпохи по функции потерь.'})[g];
+ render(0)
+}
+function render(n){
+ const box=$('items'),sel=$('filter').value,lec=$('lecture').value,q=$('search').value.toLowerCase().trim();
+ const rows=data.rows.filter(r=>r.group===$('split').value&&(!lec||r.lecture===lec)&&(!q||[r.quote,...r.options,...r.drafts.map(d=>d.q)].join(' ').toLowerCase().includes(q))&&(
+ sel==='all'||sel==='selected'&&r.final||sel==='exact'&&r.drafts.at(-1).qa?.exact||sel==='pass'&&!r.drafts.at(-1).errors.length||sel==='fail'&&r.drafts.at(-1).errors.length));
+ start=Math.max(0,Math.min(n,Math.floor((rows.length-1)/size)*size));box.replaceChildren();
+ $('stats').textContent=rows.length?(start+1)+'–'+Math.min(start+size,rows.length)+' из '+rows.length:'Нет совпадений';
+ $('prev').disabled=start===0;$('next').disabled=start+size>=rows.length;
+ for(const r of rows.slice(start,start+size)){
+   const a=text(box,'article','');text(a,'small',data.labels[r.lecture]+' · стр. '+r.page+' · '+r.id);
+   for(const d of r.drafts){
+     const t=text(a,'div','');text(t,'strong',d.name);text(t,'h2',d.q||'Пустая генерация');
+     text(t,'small',d.errors.length?'Причина отсева — '+d.errors.join(', '):'Фильтр формы пройден',d.errors.length?'bad':'');
+     if(d.qa)text(t,'small','RuBERT извлекла «'+d.qa.span+'» · '+(d.qa.exact?'совпадает с ключом':'не совпадает с ключом')+' · место исходного фрагмента в поиске E5 — '+d.qa.rank);
+     if(d.note)text(t,'p',d.note);
+   }
+   text(a,'p',r.options.map((x,i)=>'ABCD'[i]+'. '+x).join('   ·   '));text(a,'strong','Ключ — '+r.options[r.correct]);
+   text(a,'blockquote',r.quote);
+   if(r.final){const e=text(a,'details','');text(e,'summary','Редакция для тренажёра');text(e,'h2',r.final.q);text(e,'p',r.final.answers.join(' · '));text(e,'p',r.final.why)}
+ }
+}
+$('prev').onclick=()=>render(start-size);$('next').onclick=()=>render(start+size);
+$('split').onchange=group;for(const k of ['filter','search','lecture'])$(k).oninput=()=>render(0);
+if(location.hash==='#mac')$('split').value='mlx';
+group()
+</script></html>

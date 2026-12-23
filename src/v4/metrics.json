@@ -1,0 +1,86 @@
+{
+  "train": {
+    "n": 478,
+    "exact": 87,
+    "top1": 329,
+    "top3": 399
+  },
+  "valid": {
+    "n": 15,
+    "exact": 7,
+    "top1": 14,
+    "top3": 15
+  },
+  "empty": {
+    "n": 13,
+    "exact": 0,
+    "top1": 2,
+    "top3": 6
+  },
+  "reference": {
+    "n": 13,
+    "exact": 3,
+    "top1": 10,
+    "top3": 13
+  },
+  "before": {
+    "n": 13,
+    "exact": 3,
+    "top1": 11,
+    "top3": 12,
+    "form": 9,
+    "leak": 4,
+    "accepted": 0,
+    "exact_and_accepted": 0
+  },
+  "after": {
+    "n": 13,
+    "exact": 1,
+    "top1": 11,
+    "top3": 13,
+    "form": 12,
+    "leak": 1,
+    "accepted": 3,
+    "exact_and_accepted": 1
+  },
+  "pairs": {
+    "01": 3,
+    "00": 10
+  },
+  "train_flags": {
+    "format": 21,
+    "language": 22,
+    "meta": 9,
+    "leak": 115
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "validation": 1.0207195599873862,
+      "train": null,
+      "seconds": 2.1845133304595947
+    },
+    {
+      "epoch": 1,
+      "validation": 0.9221346358458201,
+      "train": 1.0594050650795301,
+      "seconds": 100.45903420448303
+    },
+    {
+      "epoch": 2,
+      "validation": 0.9106794575850169,
+      "train": 0.9195390616854032,
+      "seconds": 98.7522828578949
+    }
+  ],
+  "epoch": 2,
+  "input_sha256": "480b53c40196edc6bdce79134d03a35e69635e23d264268c07954514bf821995",
+  "mlx_before": {
+    "n": 5,
+    "form": 0
+  },
+  "mlx_after": {
+    "n": 5,
+    "form": 4
+  }
+}

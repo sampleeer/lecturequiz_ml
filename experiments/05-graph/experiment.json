@@ -1,0 +1,14 @@
+{
+  "directory": "pipeline/distractors/auto_graph",
+  "entry_points": [
+    "extract.py",
+    "graph_auto.py",
+    "compare_auto.py"
+  ],
+  "outputs": [
+    "run/summary.json"
+  ],
+  "commands": [
+    "replay.py"
+  ]
+}

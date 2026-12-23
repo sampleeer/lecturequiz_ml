@@ -1,0 +1,102 @@
+{
+  "n1-26": [
+    "XOR with noise",
+    "OR",
+    "XNOR"
+  ],
+  "n1-37": [
+    "LReLU",
+    "ELU",
+    "ACON"
+  ],
+  "n1-68": [
+    "Weight initialization",
+    "data backward",
+    "Adam optimization"
+  ],
+  "n1-90": [
+    "AdaDelta",
+    "SGD",
+    "Nesterov"
+  ],
+  "n1-95": [
+    "AdaDelta",
+    "RMSProp",
+    "Adam"
+  ],
+  "n1-101": [
+    "Adam",
+    "Adagrad",
+    "RMSprop"
+  ],
+  "e1-73": [
+    "MobileNet",
+    "DenseNet",
+    "VGG16"
+  ],
+  "e1-79": [
+    "EfficientNet",
+    "VisionTransformer",
+    "ResNet"
+  ],
+  "e1-137": [
+    "RoI Pooling",
+    "RPN",
+    "Feature Map"
+  ],
+  "n3-20": [
+    "Attentive Reader",
+    "GRU",
+    "Stacked RNN"
+  ],
+  "n3-94": [
+    "Cross-attention",
+    "feedforward layer",
+    "ENCODER-DECODER"
+  ],
+  "n3-134": [
+    "Grouped-Query Attention",
+    "Sequential-KV-Cache",
+    "ROTARY POSITION EMBEDDINGS"
+  ],
+  "e2-13": [
+    "3D U-Net",
+    "V-Net",
+    "DenseNet"
+  ],
+  "e2-24": [
+    "U-Net",
+    "3D U-Net",
+    "DeepLab"
+  ],
+  "e2-54": [
+    "SORT",
+    "BoT-SORT",
+    "ClusterSORT"
+  ],
+  "e2-58": [
+    "MOTA",
+    "IDF1",
+    "MOTP"
+  ],
+  "e6-22": [
+    "CLIPscore",
+    "SSIMD",
+    "SISIM"
+  ],
+  "e6-28": [
+    "InceptionScore",
+    "FIDScore",
+    "ERQA"
+  ],
+  "e6-33": [
+    "StairReward",
+    "CLIPscore",
+    "PickScore"
+  ],
+  "e6-69": [
+    "PlaneNet",
+    "MattingNet",
+    "PortraMat"
+  ]
+}

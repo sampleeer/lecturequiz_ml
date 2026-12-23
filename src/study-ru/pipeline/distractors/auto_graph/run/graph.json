@@ -1,0 +1,6153 @@
+{
+  "nodes": {
+    "n1:tanh": {
+      "label": "tanh",
+      "deck": "n1",
+      "pages": [
+        "n1-35"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:step": {
+      "label": "step",
+      "deck": "n1",
+      "pages": [
+        "n1-36"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:relu": {
+      "label": "ReLU",
+      "deck": "n1",
+      "pages": [
+        "n1-37",
+        "n1-38",
+        "n1-39",
+        "n1-40",
+        "n1-41"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:lrelu": {
+      "label": "LReLU",
+      "deck": "n1",
+      "pages": [
+        "n1-40"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:elu": {
+      "label": "ELU",
+      "deck": "n1",
+      "pages": [
+        "n1-41"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:swish": {
+      "label": "Swish",
+      "deck": "n1",
+      "pages": [
+        "n1-42"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:acon": {
+      "label": "ACON",
+      "deck": "n1",
+      "pages": [
+        "n1-44",
+        "n1-45",
+        "n1-46"
+      ],
+      "groups": [
+        "n1:модель:функцииактивации",
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:dbn": {
+      "label": "DBN",
+      "deck": "n1",
+      "pages": [
+        "n1-30"
+      ],
+      "groups": [
+        "n1:модель:архитектуры",
+        "n1:раздел:историяannиперцептрон"
+      ]
+    },
+    "n1:градиентныйспуск": {
+      "label": "градиентный спуск",
+      "deck": "n1",
+      "pages": [
+        "n1-48",
+        "n1-52",
+        "n1-58",
+        "n1-59",
+        "n1-60",
+        "n1-61",
+        "n1-74"
+      ],
+      "groups": [
+        "n1:модель:оптимизация"
+      ]
+    },
+    "n1:frop": {
+      "label": "FROP",
+      "deck": "n1",
+      "pages": [
+        "n1-62",
+        "n1-63",
+        "n1-64",
+        "n1-65",
+        "n1-66",
+        "n1-67",
+        "n1-68",
+        "n1-69",
+        "n1-70",
+        "n1-71",
+        "n1-72"
+      ],
+      "groups": [
+        "n1:модель:оптимизация"
+      ]
+    },
+    "n1:bprop": {
+      "label": "BPROP",
+      "deck": "n1",
+      "pages": [
+        "n1-62",
+        "n1-63",
+        "n1-64",
+        "n1-65",
+        "n1-66",
+        "n1-67",
+        "n1-68",
+        "n1-69",
+        "n1-70",
+        "n1-71",
+        "n1-72"
+      ],
+      "groups": [
+        "n1:модель:оптимизация",
+        "n1:модель:графвычислений"
+      ]
+    },
+    "n1:backprop": {
+      "label": "backprop",
+      "deck": "n1",
+      "pages": [
+        "n1-67",
+        "n1-68",
+        "n1-69",
+        "n1-71"
+      ],
+      "groups": [
+        "n1:модель:оптимизация",
+        "n1:раздел:графвычисленийfropandbprop"
+      ]
+    },
+    "n1:forwardpropagation": {
+      "label": "forward propagation",
+      "deck": "n1",
+      "pages": [
+        "n1-66"
+      ],
+      "groups": [
+        "n1:модель:оптимизация"
+      ]
+    },
+    "n1:fropandbprop": {
+      "label": "FROP AND BPROP",
+      "deck": "n1",
+      "pages": [
+        "n1-70",
+        "n1-71",
+        "n1-72"
+      ],
+      "groups": [
+        "n1:модель:графвычислений"
+      ]
+    },
+    "n1:стохастическийградиентныйспуск": {
+      "label": "СТОХАСТИЧЕСКИЙ ГРАДИЕНТНЫЙ СПУСК",
+      "deck": "n1",
+      "pages": [
+        "n1-79",
+        "n1-80",
+        "n1-81",
+        "n1-82",
+        "n1-83",
+        "n1-84",
+        "n1-85",
+        "n1-86",
+        "n1-87",
+        "n1-88"
+      ],
+      "groups": [
+        "n1:модель:градиентныйспуск"
+      ]
+    },
+    "n1:методмоментов": {
+      "label": "МЕТОД МОМЕНТОВ",
+      "deck": "n1",
+      "pages": [
+        "n1-89",
+        "n1-90",
+        "n1-91",
+        "n1-92",
+        "n1-93"
+      ],
+      "groups": [
+        "n1:модель:градиентныйспуск"
+      ]
+    },
+    "n1:адаптивныеметодыградиентногоспуска": {
+      "label": "АДАПТИВНЫЕ МЕТОДЫ ГРАДИЕНТНОГО СПУСКА",
+      "deck": "n1",
+      "pages": [
+        "n1-94",
+        "n1-95",
+        "n1-96",
+        "n1-97"
+      ],
+      "groups": [
+        "n1:модель:градиентныйспуск"
+      ]
+    },
+    "n1:adagrad": {
+      "label": "Adagrad",
+      "deck": "n1",
+      "pages": [
+        "n1-95",
+        "n1-100"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска",
+        "n1:раздел:адаптивныеметодыградиентногоспуска"
+      ]
+    },
+    "n1:rmsprop": {
+      "label": "RMSprop",
+      "deck": "n1",
+      "pages": [
+        "n1-99"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска",
+        "n1:раздел:адаптивныеметодыградиентногоспуска",
+        "n1:суффикс:sprop"
+      ]
+    },
+    "n1:adadelta": {
+      "label": "Adadelta",
+      "deck": "n1",
+      "pages": [
+        "n1-99"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска"
+      ]
+    },
+    "n1:adam": {
+      "label": "Adam",
+      "deck": "n1",
+      "pages": [
+        "n1-100",
+        "n1-101",
+        "n1-103",
+        "n1-104",
+        "n1-105",
+        "n1-106",
+        "n1-107",
+        "n1-108",
+        "n1-109",
+        "n1-110",
+        "n1-111",
+        "n1-112"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска",
+        "n1:раздел:адаптивныеметодыградиентногоспуска",
+        "n1:раздел:adamadamwидругиеживотные"
+      ]
+    },
+    "n1:adamw": {
+      "label": "ADAMW",
+      "deck": "n1",
+      "pages": [
+        "n1-103",
+        "n1-104",
+        "n1-105",
+        "n1-106",
+        "n1-107",
+        "n1-108",
+        "n1-109",
+        "n1-110",
+        "n1-111",
+        "n1-112"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска"
+      ]
+    },
+    "n1:amsgrad": {
+      "label": "AMSGRAD",
+      "deck": "n1",
+      "pages": [
+        "n1-113",
+        "n1-114"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска",
+        "n1:раздел:superconvergenceиamsgrad"
+      ]
+    },
+    "n1:superconvergence": {
+      "label": "SUPER-CONVERGENCE",
+      "deck": "n1",
+      "pages": [
+        "n1-113",
+        "n1-114"
+      ],
+      "groups": [
+        "n1:модель:адаптивныеметодыградиентногоспуска",
+        "n1:раздел:superconvergenceиamsgrad",
+        "n1:суффикс:convergence"
+      ]
+    },
+    "n3:lstm": {
+      "label": "LSTM",
+      "deck": "n3",
+      "pages": [
+        "n3-2",
+        "n3-17",
+        "n3-18",
+        "n3-19",
+        "n3-20",
+        "n3-21",
+        "n3-22",
+        "n3-23",
+        "n3-24",
+        "n3-25",
+        "n3-69"
+      ],
+      "groups": [
+        "n3:модель:rnn",
+        "n3:модель:recurrentvisualattention",
+        "n3:модель:sequencetosequence",
+        "n3:раздел:сегодня"
+      ]
+    },
+    "n3:gru": {
+      "label": "GRU",
+      "deck": "n3",
+      "pages": [
+        "n3-2",
+        "n3-17",
+        "n3-26",
+        "n3-27",
+        "n3-28"
+      ],
+      "groups": [
+        "n3:модель:rnn",
+        "n3:модель:recurrentvisualattention",
+        "n3:раздел:сегодня"
+      ]
+    },
+    "n3:внимание": {
+      "label": "ВНИМАНИЕ",
+      "deck": "n3",
+      "pages": [
+        "n3-1",
+        "n3-2"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:трансформер": {
+      "label": "ТРАНСФОРМЕР",
+      "deck": "n3",
+      "pages": [
+        "n3-1",
+        "n3-2"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:explodinggradients": {
+      "label": "exploding gradients",
+      "deck": "n3",
+      "pages": [
+        "n3-13"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:vanishinggradients": {
+      "label": "vanishing gradients",
+      "deck": "n3",
+      "pages": [
+        "n3-13"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:inputgate": {
+      "label": "Input gate",
+      "deck": "n3",
+      "pages": [
+        "n3-20",
+        "n3-21"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:forgetgate": {
+      "label": "forget gate",
+      "deck": "n3",
+      "pages": [
+        "n3-20"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:candidatecellstate": {
+      "label": "candidate cell state",
+      "deck": "n3",
+      "pages": [
+        "n3-21"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:peepholes": {
+      "label": "peepholes",
+      "deck": "n3",
+      "pages": [
+        "n3-23"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:gatedrecurrentunits": {
+      "label": "Gated Recurrent Units",
+      "deck": "n3",
+      "pages": [
+        "n3-26"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:longshorttermmemory": {
+      "label": "long short-term memory",
+      "deck": "n3",
+      "pages": [
+        "n3-20"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:resnet": {
+      "label": "ResNet",
+      "deck": "n3",
+      "pages": [
+        "n3-19"
+      ],
+      "groups": [
+        "n3:модель:rnn",
+        "n3:суффикс:net"
+      ]
+    },
+    "n3:backpropagation": {
+      "label": "backpropagation",
+      "deck": "n3",
+      "pages": [
+        "n3-7"
+      ],
+      "groups": [
+        "n3:модель:rnn"
+      ]
+    },
+    "n3:fovealglimpses": {
+      "label": "FOVEAL GLIMPSES",
+      "deck": "n3",
+      "pages": [
+        "n3-34"
+      ],
+      "groups": [
+        "n3:модель:recurrentvisualattention"
+      ]
+    },
+    "n3:attention": {
+      "label": "ATTENTION",
+      "deck": "n3",
+      "pages": [
+        "n3-36",
+        "n3-37",
+        "n3-38",
+        "n3-39",
+        "n3-40",
+        "n3-41",
+        "n3-42",
+        "n3-43",
+        "n3-44",
+        "n3-45",
+        "n3-46",
+        "n3-47",
+        "n3-48",
+        "n3-49"
+      ],
+      "groups": [
+        "n3:модель:recurrentvisualattention"
+      ]
+    },
+    "n3:encoderdecoder": {
+      "label": "ENCODER-DECODER",
+      "deck": "n3",
+      "pages": [
+        "n3-50",
+        "n3-56",
+        "n3-57",
+        "n3-89"
+      ],
+      "groups": [
+        "n3:модель:sequencetosequence",
+        "n3:модель:showattendandtell",
+        "n3:раздел:encoderdecoderархитектуры"
+      ]
+    },
+    "n3:softattention": {
+      "label": "soft attention",
+      "deck": "n3",
+      "pages": [
+        "n3-59",
+        "n3-77",
+        "n3-81",
+        "n3-83",
+        "n3-85"
+      ],
+      "groups": [
+        "n3:модель:sequencetosequence",
+        "n3:модель:attention"
+      ]
+    },
+    "n3:recurrentvisualattention": {
+      "label": "RECURRENT VISUAL ATTENTION",
+      "deck": "n3",
+      "pages": [
+        "n3-47",
+        "n3-48",
+        "n3-49"
+      ],
+      "groups": [
+        "n3:модель:sequencetosequence"
+      ]
+    },
+    "n3:attentivereader": {
+      "label": "Attentive Reader",
+      "deck": "n3",
+      "pages": [
+        "n3-70"
+      ],
+      "groups": [
+        "n3:модель:sequencetosequence"
+      ]
+    },
+    "n3:impatientreader": {
+      "label": "Impatient Reader",
+      "deck": "n3",
+      "pages": [
+        "n3-71"
+      ],
+      "groups": [
+        "n3:модель:sequencetosequence"
+      ]
+    },
+    "n3:hardattention": {
+      "label": "hard attention",
+      "deck": "n3",
+      "pages": [
+        "n3-77",
+        "n3-78",
+        "n3-80",
+        "n3-82",
+        "n3-84"
+      ],
+      "groups": [
+        "n3:модель:attention"
+      ]
+    },
+    "n3:selfattention": {
+      "label": "self-attention",
+      "deck": "n3",
+      "pages": [
+        "n3-90",
+        "n3-92",
+        "n3-93",
+        "n3-94",
+        "n3-95",
+        "n3-96",
+        "n3-97"
+      ],
+      "groups": [
+        "n3:модель:showattendandtell"
+      ]
+    },
+    "n3:feedforwardlayer": {
+      "label": "feedforward layer",
+      "deck": "n3",
+      "pages": [
+        "n3-90"
+      ],
+      "groups": [
+        "n3:модель:showattendandtell"
+      ]
+    },
+    "n3:swiglu": {
+      "label": "SWIGLU",
+      "deck": "n3",
+      "pages": [
+        "n3-132",
+        "n3-133"
+      ],
+      "groups": [
+        "n3:модель:разныефункцииактивации",
+        "n3:суффикс:glu"
+      ]
+    },
+    "n3:ffn": {
+      "label": "FFN",
+      "deck": "n3",
+      "pages": [
+        "n3-127",
+        "n3-132",
+        "n3-133",
+        "n3-144",
+        "n3-102"
+      ],
+      "groups": [
+        "n3:модель:разныефункцииактивации",
+        "n3:модель:flashattention",
+        "n3:раздел:двавидасмешиваниятокеныиканалы",
+        "n3:раздел:нормализацияrmsnormprelnиpostln",
+        "n3:раздел:другиеулучшения"
+      ]
+    },
+    "n3:kvкэш": {
+      "label": "KV-КЭШ",
+      "deck": "n3",
+      "pages": [
+        "n3-134",
+        "n3-135",
+        "n3-136",
+        "n3-137",
+        "n3-138"
+      ],
+      "groups": [
+        "n3:модель:архитектуры"
+      ]
+    },
+    "n3:groupedqueryattention": {
+      "label": "GROUPED-QUERY ATTENTION",
+      "deck": "n3",
+      "pages": [
+        "n3-134",
+        "n3-135",
+        "n3-136",
+        "n3-137",
+        "n3-138"
+      ],
+      "groups": [
+        "n3:модель:архитектуры"
+      ]
+    },
+    "n3:flashattention": {
+      "label": "FLASHATTENTION",
+      "deck": "n3",
+      "pages": [
+        "n3-139",
+        "n3-140",
+        "n3-141",
+        "n3-142",
+        "n3-143"
+      ],
+      "groups": [
+        "n3:модель:архитектуры"
+      ]
+    },
+    "n3:rotarypositionembeddings": {
+      "label": "ROTARY POSITION EMBEDDINGS",
+      "deck": "n3",
+      "pages": [
+        "n3-121",
+        "n3-122",
+        "n3-123",
+        "n3-124",
+        "n3-125"
+      ],
+      "groups": [
+        "n3:модель:архитектуры"
+      ]
+    },
+    "n3:rmsnorm": {
+      "label": "RMSNORM",
+      "deck": "n3",
+      "pages": [
+        "n3-126",
+        "n3-127",
+        "n3-128",
+        "n3-129",
+        "n3-130",
+        "n3-131"
+      ],
+      "groups": [
+        "n3:модель:нормализация",
+        "n3:раздел:нормализацияrmsnormprelnиpostln",
+        "n3:суффикс:norm"
+      ]
+    },
+    "n3:preln": {
+      "label": "PRE-LN",
+      "deck": "n3",
+      "pages": [
+        "n3-126",
+        "n3-127",
+        "n3-128",
+        "n3-129",
+        "n3-130",
+        "n3-131",
+        "n3-147"
+      ],
+      "groups": [
+        "n3:модель:нормализация",
+        "n3:модель:flashattention",
+        "n3:раздел:нормализацияrmsnormprelnиpostln",
+        "n3:раздел:рецептвделеэксперимент"
+      ]
+    },
+    "n3:postln": {
+      "label": "POST-LN",
+      "deck": "n3",
+      "pages": [
+        "n3-126",
+        "n3-127",
+        "n3-128",
+        "n3-129",
+        "n3-130",
+        "n3-131"
+      ],
+      "groups": [
+        "n3:модель:нормализация",
+        "n3:раздел:нормализацияrmsnormprelnиpostln"
+      ]
+    },
+    "n3:softmax": {
+      "label": "softmax",
+      "deck": "n3",
+      "pages": [
+        "n3-140"
+      ],
+      "groups": [
+        "n3:модель:flashattention"
+      ]
+    },
+    "n3:hbm": {
+      "label": "HBM",
+      "deck": "n3",
+      "pages": [
+        "n3-142"
+      ],
+      "groups": [
+        "n3:модель:flashattention"
+      ]
+    },
+    "n3:sram": {
+      "label": "SRAM",
+      "deck": "n3",
+      "pages": [
+        "n3-142"
+      ],
+      "groups": [
+        "n3:модель:flashattention"
+      ]
+    },
+    "n3:rope": {
+      "label": "RoPE",
+      "deck": "n3",
+      "pages": [
+        "n3-147"
+      ],
+      "groups": [
+        "n3:модель:flashattention",
+        "n3:раздел:рецептвделеэксперимент"
+      ]
+    },
+    "n3:inductionhead": {
+      "label": "induction head",
+      "deck": "n3",
+      "pages": [
+        "n3-149"
+      ],
+      "groups": [
+        "n3:модель:flashattention"
+      ]
+    },
+    "e1:convolution": {
+      "label": "convolution",
+      "deck": "e1",
+      "pages": [
+        "e1-44",
+        "e1-45",
+        "e1-46",
+        "e1-74",
+        "e1-79",
+        "e1-80"
+      ],
+      "groups": [
+        "e1:модель:объектыизображения",
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:transposedconvolution": {
+      "label": "Transposed convolution",
+      "deck": "e1",
+      "pages": [
+        "e1-44"
+      ],
+      "groups": [
+        "e1:модель:объектыизображения"
+      ]
+    },
+    "e1:pooling": {
+      "label": "pooling",
+      "deck": "e1",
+      "pages": [
+        "e1-39"
+      ],
+      "groups": [
+        "e1:модель:объектыизображения"
+      ]
+    },
+    "e1:v1": {
+      "label": "V1",
+      "deck": "e1",
+      "pages": [
+        "e1-33"
+      ],
+      "groups": [
+        "e1:модель:архитектуры"
+      ]
+    },
+    "e1:maxunpooling": {
+      "label": "Max Unpooling",
+      "deck": "e1",
+      "pages": [
+        "e1-44"
+      ],
+      "groups": [
+        "e1:модель:методыувеличения"
+      ]
+    },
+    "e1:classification": {
+      "label": "classification",
+      "deck": "e1",
+      "pages": [
+        "e1-48"
+      ],
+      "groups": [
+        "e1:модель:метрики"
+      ]
+    },
+    "e1:detect": {
+      "label": "detect",
+      "deck": "e1",
+      "pages": [
+        "e1-48"
+      ],
+      "groups": [
+        "e1:модель:classification"
+      ]
+    },
+    "e1:imagenet": {
+      "label": "Imagenet",
+      "deck": "e1",
+      "pages": [
+        "e1-53",
+        "e1-69",
+        "e1-84",
+        "e1-85",
+        "e1-86",
+        "e1-32"
+      ],
+      "groups": [
+        "e1:модель:mnist",
+        "e1:модель:crossentropy",
+        "e1:модель:cnn",
+        "e1:суффикс:net",
+        "e1:раздел:наборыданныхдляработысизображениямиimagenet"
+      ]
+    },
+    "e1:mscoco": {
+      "label": "MS COCO",
+      "deck": "e1",
+      "pages": [
+        "e1-54"
+      ],
+      "groups": [
+        "e1:модель:mnist",
+        "e1:модель:crossentropy"
+      ]
+    },
+    "e1:celeba": {
+      "label": "CelebA",
+      "deck": "e1",
+      "pages": [
+        "e1-55"
+      ],
+      "groups": [
+        "e1:модель:mnist"
+      ]
+    },
+    "e1:vgg16": {
+      "label": "VGG16",
+      "deck": "e1",
+      "pages": [
+        "e1-70"
+      ],
+      "groups": [
+        "e1:модель:alexnet",
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:vgg19": {
+      "label": "VGG19",
+      "deck": "e1",
+      "pages": [
+        "e1-70"
+      ],
+      "groups": [
+        "e1:модель:alexnet",
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:resnet": {
+      "label": "ResNet",
+      "deck": "e1",
+      "pages": [
+        "e1-73",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-11"
+      ],
+      "groups": [
+        "e1:модель:alexnet",
+        "e1:модель:cnn",
+        "e1:модель:backbone",
+        "e1:раздел:краткаяисториякомпьютерногозрения",
+        "e1:суффикс:net",
+        "e1:шаблон:семействосетей"
+      ]
+    },
+    "e1:relu": {
+      "label": "ReLU",
+      "deck": "e1",
+      "pages": [
+        "e1-69"
+      ],
+      "groups": [
+        "e1:модель:crossentropyloss"
+      ]
+    },
+    "e1:skipconnection": {
+      "label": "skip connection",
+      "deck": "e1",
+      "pages": [
+        "e1-73"
+      ],
+      "groups": [
+        "e1:модель:crossentropyloss",
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:mnist": {
+      "label": "MNIST",
+      "deck": "e1",
+      "pages": [
+        "e1-52"
+      ],
+      "groups": [
+        "e1:модель:crossentropy",
+        "e1:раздел:наборыданныхдляработысизображениямиклассификация"
+      ]
+    },
+    "e1:inception": {
+      "label": "Inception",
+      "deck": "e1",
+      "pages": [
+        "e1-77",
+        "e1-78"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:раздел:семействосетейinception",
+        "e1:шаблон:семействосетей"
+      ]
+    },
+    "e1:mobilenet": {
+      "label": "MobileNet",
+      "deck": "e1",
+      "pages": [
+        "e1-79",
+        "e1-80",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:модель:backbone",
+        "e1:шаблон:семействосетей",
+        "e1:суффикс:net"
+      ]
+    },
+    "e1:efficientnet": {
+      "label": "EfficientNet",
+      "deck": "e1",
+      "pages": [
+        "e1-81"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:шаблон:семейство",
+        "e1:суффикс:net"
+      ]
+    },
+    "e1:vit": {
+      "label": "ViT",
+      "deck": "e1",
+      "pages": [
+        "e1-82",
+        "e1-12"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:раздел:краткаяисториякомпьютерногозрения"
+      ]
+    },
+    "e1:swintransformer": {
+      "label": "Swin Transformer",
+      "deck": "e1",
+      "pages": [
+        "e1-83"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:inceptionv14": {
+      "label": "Inception v1-4",
+      "deck": "e1",
+      "pages": [
+        "e1-78"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:depthwiseseparableconvolution": {
+      "label": "Depthwise Separable Convolution",
+      "deck": "e1",
+      "pages": [
+        "e1-79",
+        "e1-80"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:backbone": {
+      "label": "Backbone",
+      "deck": "e1",
+      "pages": [
+        "e1-87"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:transferlearning": {
+      "label": "Transfer Learning",
+      "deck": "e1",
+      "pages": [
+        "e1-88",
+        "e1-89"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:yolo": {
+      "label": "YOLO",
+      "deck": "e1",
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-120",
+        "e1-121",
+        "e1-133",
+        "e1-136"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:модель:одностадийные",
+        "e1:модель:detection",
+        "e1:модель:singlestage",
+        "e1:раздел:таксономия",
+        "e1:список:e1105",
+        "e1:раздел:семействоyolo",
+        "e1:шаблон:семейство",
+        "e1:раздел:семействоrcnn"
+      ]
+    },
+    "e1:ssd": {
+      "label": "SSD",
+      "deck": "e1",
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-122",
+        "e1-123",
+        "e1-124",
+        "e1-125",
+        "e1-126"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:модель:одностадийные",
+        "e1:модель:detection",
+        "e1:модель:singlestage",
+        "e1:раздел:таксономия",
+        "e1:список:e1105"
+      ]
+    },
+    "e1:retinanet": {
+      "label": "RetinaNet",
+      "deck": "e1",
+      "pages": [
+        "e1-95",
+        "e1-105",
+        "e1-125",
+        "e1-126"
+      ],
+      "groups": [
+        "e1:модель:cnn",
+        "e1:модель:одностадийные",
+        "e1:модель:detection",
+        "e1:модель:singlestage",
+        "e1:суффикс:net",
+        "e1:раздел:таксономия",
+        "e1:список:e1105"
+      ]
+    },
+    "e1:pointwiseconvolution": {
+      "label": "Pointwise convolution",
+      "deck": "e1",
+      "pages": [
+        "e1-74"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:maxpool": {
+      "label": "max pool",
+      "deck": "e1",
+      "pages": [
+        "e1-78"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:residualblock": {
+      "label": "Residual block",
+      "deck": "e1",
+      "pages": [
+        "e1-73"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:network": {
+      "label": "Network",
+      "deck": "e1",
+      "pages": [
+        "e1-77"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:transformer": {
+      "label": "Transformer",
+      "deck": "e1",
+      "pages": [
+        "e1-82",
+        "e1-83"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:visiontransformer": {
+      "label": "Vision Transformer",
+      "deck": "e1",
+      "pages": [
+        "e1-82"
+      ],
+      "groups": [
+        "e1:модель:cnn"
+      ]
+    },
+    "e1:rcnn": {
+      "label": "R-CNN",
+      "deck": "e1",
+      "pages": [
+        "e1-105",
+        "e1-136",
+        "e1-137"
+      ],
+      "groups": [
+        "e1:модель:двустадийные",
+        "e1:модель:twostage",
+        "e1:шаблон:семейство"
+      ]
+    },
+    "e1:fastrcnn": {
+      "label": "Fast R-CNN",
+      "deck": "e1",
+      "pages": [
+        "e1-105"
+      ],
+      "groups": [
+        "e1:модель:двустадийные"
+      ]
+    },
+    "e1:fasterrcnn": {
+      "label": "Faster R-CNN",
+      "deck": "e1",
+      "pages": [
+        "e1-105"
+      ],
+      "groups": [
+        "e1:модель:двустадийные"
+      ]
+    },
+    "e1:maskrcnn": {
+      "label": "Mask R-CNN",
+      "deck": "e1",
+      "pages": [
+        "e1-105",
+        "e1-137"
+      ],
+      "groups": [
+        "e1:модель:двустадийные",
+        "e1:модель:detection"
+      ]
+    },
+    "e1:iou": {
+      "label": "IoU",
+      "deck": "e1",
+      "pages": [
+        "e1-100",
+        "e1-142"
+      ],
+      "groups": [
+        "e1:модель:метрики",
+        "e1:модель:metric",
+        "e1:модель:детекция",
+        "e1:раздел:выводы"
+      ]
+    },
+    "e1:precision": {
+      "label": "Precision",
+      "deck": "e1",
+      "pages": [
+        "e1-101",
+        "e1-102",
+        "e1-103",
+        "e1-104"
+      ],
+      "groups": [
+        "e1:модель:метрики",
+        "e1:раздел:иprecisionrecall"
+      ]
+    },
+    "e1:recall": {
+      "label": "Recall",
+      "deck": "e1",
+      "pages": [
+        "e1-101",
+        "e1-102",
+        "e1-103",
+        "e1-104"
+      ],
+      "groups": [
+        "e1:модель:метрики"
+      ]
+    },
+    "e1:map": {
+      "label": "mAP",
+      "deck": "e1",
+      "pages": [
+        "e1-104",
+        "e1-142"
+      ],
+      "groups": [
+        "e1:модель:метрики",
+        "e1:модель:metric",
+        "e1:модель:детекция",
+        "e1:модель:метрика",
+        "e1:раздел:выводы"
+      ]
+    },
+    "e1:ap": {
+      "label": "AP",
+      "deck": "e1",
+      "pages": [
+        "e1-104"
+      ],
+      "groups": [
+        "e1:модель:метрики",
+        "e1:раздел:метрикаmeanaverageprecisionmap"
+      ]
+    },
+    "e1:vgg": {
+      "label": "VGG",
+      "deck": "e1",
+      "pages": [
+        "e1-106",
+        "e1-107",
+        "e1-108",
+        "e1-109",
+        "e1-110",
+        "e1-111",
+        "e1-113",
+        "e1-114",
+        "e1-115",
+        "e1-11"
+      ],
+      "groups": [
+        "e1:модель:backbone",
+        "e1:раздел:краткаяисториякомпьютерногозрения"
+      ]
+    },
+    "e1:googlenet": {
+      "label": "GoogLeNet",
+      "deck": "e1",
+      "pages": [
+        "e1-120"
+      ],
+      "groups": [
+        "e1:модель:backbone",
+        "e1:раздел:семействоyolo",
+        "e1:суффикс:net"
+      ]
+    },
+    "e1:centernet": {
+      "label": "CenterNet",
+      "deck": "e1",
+      "pages": [
+        "e1-138"
+      ],
+      "groups": [
+        "e1:модель:detection",
+        "e1:модель:task",
+        "e1:суффикс:net"
+      ]
+    },
+    "e1:efficientdet": {
+      "label": "EfficientDet",
+      "deck": "e1",
+      "pages": [
+        "e1-139"
+      ],
+      "groups": [
+        "e1:модель:detection",
+        "e1:модель:архитектура",
+        "e1:раздел:поискархитектурыefficientdet",
+        "e1:суффикс:det"
+      ]
+    },
+    "e1:focalloss": {
+      "label": "Focal Loss",
+      "deck": "e1",
+      "pages": [
+        "e1-129"
+      ],
+      "groups": [
+        "e1:модель:loss"
+      ]
+    },
+    "e1:rpn": {
+      "label": "RPN",
+      "deck": "e1",
+      "pages": [
+        "e1-133",
+        "e1-134",
+        "e1-136"
+      ],
+      "groups": [
+        "e1:модель:architecture",
+        "e1:модель:twostage",
+        "e1:раздел:семействоrcnn"
+      ]
+    },
+    "e1:roipooling": {
+      "label": "RoI Pooling",
+      "deck": "e1",
+      "pages": [
+        "e1-134",
+        "e1-135"
+      ],
+      "groups": [
+        "e1:модель:architecture"
+      ]
+    },
+    "e1:roialign": {
+      "label": "RoI Align",
+      "deck": "e1",
+      "pages": [
+        "e1-137"
+      ],
+      "groups": [
+        "e1:модель:architecture"
+      ]
+    },
+    "e1:nonmaximumsuppression": {
+      "label": "Non-Maximum Suppression",
+      "deck": "e1",
+      "pages": [
+        "e1-117",
+        "e1-118",
+        "e1-119"
+      ],
+      "groups": [
+        "e1:модель:anchor"
+      ]
+    },
+    "e1:bifpn": {
+      "label": "BiFPN",
+      "deck": "e1",
+      "pages": [
+        "e1-139"
+      ],
+      "groups": [
+        "e1:модель:anchor",
+        "e1:модель:архитектура",
+        "e1:раздел:поискархитектурыefficientdet",
+        "e1:суффикс:fpn"
+      ]
+    },
+    "e1:objectdetection": {
+      "label": "object detection",
+      "deck": "e1",
+      "pages": [
+        "e1-139"
+      ],
+      "groups": [
+        "e1:модель:task"
+      ]
+    },
+    "e1:proposal": {
+      "label": "Proposal",
+      "deck": "e1",
+      "pages": [
+        "e1-133"
+      ],
+      "groups": [
+        "e1:модель:task"
+      ]
+    },
+    "e2:unet": {
+      "label": "U-Net",
+      "deck": "e2",
+      "pages": [
+        "e2-2",
+        "e2-13",
+        "e2-16",
+        "e2-17",
+        "e2-18",
+        "e2-19",
+        "e2-20",
+        "e2-22",
+        "e2-23"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация",
+        "e2:раздел:семействоunet",
+        "e2:шаблон:семейство"
+      ]
+    },
+    "e2:pspnet": {
+      "label": "PSPNet",
+      "deck": "e2",
+      "pages": [
+        "e2-2",
+        "e2-24"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация",
+        "e2:модель:dilatedconvolutions",
+        "e2:суффикс:net"
+      ]
+    },
+    "e2:deeplab": {
+      "label": "DeepLab",
+      "deck": "e2",
+      "pages": [
+        "e2-2",
+        "e2-28",
+        "e2-29"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация",
+        "e2:модель:dilatedconvolutions",
+        "e2:суффикс:lab"
+      ]
+    },
+    "e2:fcn": {
+      "label": "FCN",
+      "deck": "e2",
+      "pages": [
+        "e2-2"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:dilatedconvolutions": {
+      "label": "Dilated Convolutions",
+      "deck": "e2",
+      "pages": [
+        "e2-25",
+        "e2-26",
+        "e2-27",
+        "e2-28"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:maxpooling": {
+      "label": "Max pooling",
+      "deck": "e2",
+      "pages": [
+        "e2-9",
+        "e2-10",
+        "e2-11",
+        "e2-12",
+        "e2-14"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:skipconnections": {
+      "label": "Skip-connections",
+      "deck": "e2",
+      "pages": [
+        "e2-16",
+        "e2-17",
+        "e2-18"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:conv": {
+      "label": "Conv",
+      "deck": "e2",
+      "pages": [
+        "e2-14"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация",
+        "e2:шаблон:кодировщик"
+      ]
+    },
+    "e2:relu": {
+      "label": "ReLU",
+      "deck": "e2",
+      "pages": [
+        "e2-14"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:pooling": {
+      "label": "pooling",
+      "deck": "e2",
+      "pages": [
+        "e2-9",
+        "e2-10",
+        "e2-11",
+        "e2-12",
+        "e2-14"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:backbone": {
+      "label": "backbone",
+      "deck": "e2",
+      "pages": [
+        "e2-8"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:loss": {
+      "label": "Loss",
+      "deck": "e2",
+      "pages": [
+        "e2-20"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:3dunet": {
+      "label": "3D U-Net",
+      "deck": "e2",
+      "pages": [
+        "e2-23"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:unet+": {
+      "label": "U-Net+",
+      "deck": "e2",
+      "pages": [
+        "e2-23"
+      ],
+      "groups": [
+        "e2:модель:семантическаясегментация"
+      ]
+    },
+    "e2:semanticsegmentation": {
+      "label": "Semantic Segmentation",
+      "deck": "e2",
+      "pages": [
+        "e2-31"
+      ],
+      "groups": [
+        "e2:модель:segmentation"
+      ]
+    },
+    "e2:dice": {
+      "label": "Dice",
+      "deck": "e2",
+      "pages": [
+        "e2-33"
+      ],
+      "groups": [
+        "e2:модель:segmentation"
+      ]
+    },
+    "e2:epe": {
+      "label": "EPE",
+      "deck": "e2",
+      "pages": [
+        "e2-49"
+      ],
+      "groups": [
+        "e2:модель:opticalflow"
+      ]
+    },
+    "e2:mota": {
+      "label": "MOTA",
+      "deck": "e2",
+      "pages": [
+        "e2-56"
+      ],
+      "groups": [
+        "e2:модель:оценкакачестватрекинга",
+        "e2:раздел:оценкакачестватрекинга"
+      ]
+    },
+    "e2:idf1": {
+      "label": "IDF1",
+      "deck": "e2",
+      "pages": [
+        "e2-57"
+      ],
+      "groups": [
+        "e2:модель:оценкакачестватрекинга",
+        "e2:раздел:оценкакачестватрекинга"
+      ]
+    },
+    "e2:hota": {
+      "label": "HOTA",
+      "deck": "e2",
+      "pages": [
+        "e2-58"
+      ],
+      "groups": [
+        "e2:модель:оценкакачестватрекинга",
+        "e2:раздел:оценкакачестватрекинга"
+      ]
+    },
+    "e2:botsort": {
+      "label": "BoT-SORT",
+      "deck": "e2",
+      "pages": [
+        "e2-55"
+      ],
+      "groups": [
+        "e2:модель:методыtrackingbydetection",
+        "e2:раздел:методыtrackingbydetection",
+        "e2:суффикс:sort"
+      ]
+    },
+    "e2:bytetrack": {
+      "label": "BYTETrack",
+      "deck": "e2",
+      "pages": [
+        "e2-55"
+      ],
+      "groups": [
+        "e2:модель:методыtrackingbydetection",
+        "e2:суффикс:track"
+      ]
+    },
+    "e2:sort": {
+      "label": "SORT",
+      "deck": "e2",
+      "pages": [
+        "e2-52",
+        "e2-53",
+        "e2-55"
+      ],
+      "groups": [
+        "e2:модель:трекингобъектов"
+      ]
+    },
+    "e2:deepsort": {
+      "label": "DeepSORT",
+      "deck": "e2",
+      "pages": [
+        "e2-54"
+      ],
+      "groups": [
+        "e2:модель:трекингобъектов",
+        "e2:суффикс:sort"
+      ]
+    },
+    "e2:flownet": {
+      "label": "FlowNet",
+      "deck": "e2",
+      "pages": [
+        "e2-50"
+      ],
+      "groups": [
+        "e2:модель:архитектуры",
+        "e2:раздел:нейросетевыеподходы",
+        "e2:суффикс:net"
+      ]
+    },
+    "e2:maskrcnn": {
+      "label": "Mask R-CNN",
+      "deck": "e2",
+      "pages": [
+        "e2-70"
+      ],
+      "groups": [
+        "e2:модель:архитектуры"
+      ]
+    },
+    "e6:fid": {
+      "label": "FID",
+      "deck": "e6",
+      "pages": [
+        "e6-2",
+        "e6-4",
+        "e6-5"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации",
+        "e6:раздел:план",
+        "e6:шаблон:недостатки"
+      ]
+    },
+    "e6:is": {
+      "label": "IS",
+      "deck": "e6",
+      "pages": [
+        "e6-2",
+        "e6-6",
+        "e6-7"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации",
+        "e6:раздел:план",
+        "e6:раздел:недостаткиis",
+        "e6:шаблон:недостатки"
+      ]
+    },
+    "e6:psnr": {
+      "label": "PSNR",
+      "deck": "e6",
+      "pages": [
+        "e6-21"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации"
+      ]
+    },
+    "e6:ssim": {
+      "label": "SSIM",
+      "deck": "e6",
+      "pages": [
+        "e6-22"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации"
+      ]
+    },
+    "e6:erqa": {
+      "label": "ERQA",
+      "deck": "e6",
+      "pages": [
+        "e6-23"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации"
+      ]
+    },
+    "e6:mos": {
+      "label": "MOS",
+      "deck": "e6",
+      "pages": [
+        "e6-26"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации",
+        "e6:модель:оценкасоответствия",
+        "e6:раздел:предсказанияоценкасоответствиямоделилюдскимоценкам"
+      ]
+    },
+    "e6:plcc": {
+      "label": "PLCC",
+      "deck": "e6",
+      "pages": [
+        "e6-26",
+        "e6-38"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации",
+        "e6:модель:оценкасоответствия"
+      ]
+    },
+    "e6:clipscore": {
+      "label": "CLIPscore",
+      "deck": "e6",
+      "pages": [
+        "e6-28",
+        "e6-29",
+        "e6-30",
+        "e6-31"
+      ],
+      "groups": [
+        "e6:модель:оценкакачествагенерацииизображений",
+        "e6:модель:метрикигенерации",
+        "e6:модель:метрикасоответствия",
+        "e6:суффикс:pscore",
+        "e6:суффикс:score"
+      ]
+    },
+    "e6:sampnet": {
+      "label": "SAMP-Net",
+      "deck": "e6",
+      "pages": [
+        "e6-16",
+        "e6-17"
+      ],
+      "groups": [
+        "e6:модель:архитектурыоценки"
+      ]
+    },
+    "e6:resnet18": {
+      "label": "ResNet18",
+      "deck": "e6",
+      "pages": [
+        "e6-16"
+      ],
+      "groups": [
+        "e6:модель:архитектурыоценки"
+      ]
+    },
+    "e6:inceptionv3": {
+      "label": "Inception v3",
+      "deck": "e6",
+      "pages": [
+        "e6-5",
+        "e6-6"
+      ],
+      "groups": [
+        "e6:модель:архитектурыоценки"
+      ]
+    },
+    "e6:srocc": {
+      "label": "SRoCC",
+      "deck": "e6",
+      "pages": [
+        "e6-37"
+      ],
+      "groups": [
+        "e6:модель:оценкасоответствия"
+      ]
+    },
+    "e6:krocc": {
+      "label": "KRoCC",
+      "deck": "e6",
+      "pages": [
+        "e6-37"
+      ],
+      "groups": [
+        "e6:модель:оценкасоответствия"
+      ]
+    },
+    "e6:pickscore": {
+      "label": "PickScore",
+      "deck": "e6",
+      "pages": [
+        "e6-31",
+        "e6-32"
+      ],
+      "groups": [
+        "e6:модель:метрикасоответствия",
+        "e6:суффикс:score"
+      ]
+    },
+    "e6:imagereward": {
+      "label": "ImageReward",
+      "deck": "e6",
+      "pages": [
+        "e6-33",
+        "e6-34"
+      ],
+      "groups": [
+        "e6:модель:метрикасоответствия",
+        "e6:суффикс:reward",
+        "e6:раздел:imagerewardкачествоизображения"
+      ]
+    },
+    "e6:stairreward": {
+      "label": "StairReward",
+      "deck": "e6",
+      "pages": [
+        "e6-36"
+      ],
+      "groups": [
+        "e6:модель:метрикасоответствия",
+        "e6:суффикс:reward"
+      ]
+    },
+    "e6:lpips": {
+      "label": "LPIPS",
+      "deck": "e6",
+      "pages": [
+        "e6-40",
+        "e6-41"
+      ],
+      "groups": [
+        "e6:модель:метрикакачества"
+      ]
+    },
+    "e6:artfid": {
+      "label": "ArtFID",
+      "deck": "e6",
+      "pages": [
+        "e6-42"
+      ],
+      "groups": [
+        "e6:модель:метрикакачества",
+        "e6:суффикс:fid"
+      ]
+    },
+    "e6:artscore": {
+      "label": "ArtScore",
+      "deck": "e6",
+      "pages": [
+        "e6-43"
+      ],
+      "groups": [
+        "e6:модель:метрикакачества",
+        "e6:суффикс:score"
+      ]
+    },
+    "e6:maniqa": {
+      "label": "MANIQA",
+      "deck": "e6",
+      "pages": [
+        "e6-38"
+      ],
+      "groups": [
+        "e6:модель:метрикакачества"
+      ]
+    },
+    "e6:astiqad": {
+      "label": "AST-IQAD",
+      "deck": "e6",
+      "pages": [
+        "e6-44"
+      ],
+      "groups": [
+        "e6:модель:архитектура",
+        "e6:шаблон:наборданных"
+      ]
+    },
+    "e6:agiqa3k": {
+      "label": "AGIQA-3K",
+      "deck": "e6",
+      "pages": [
+        "e6-35",
+        "e6-37",
+        "e6-38"
+      ],
+      "groups": [
+        "e6:модель:архитектура"
+      ]
+    },
+    "e6:attngan": {
+      "label": "AttnGAN",
+      "deck": "e6",
+      "pages": [
+        "e6-37"
+      ],
+      "groups": [
+        "e6:модель:модель",
+        "e6:суффикс:gan"
+      ]
+    },
+    "e6:glide": {
+      "label": "GLIDE",
+      "deck": "e6",
+      "pages": [
+        "e6-37"
+      ],
+      "groups": [
+        "e6:модель:модель"
+      ]
+    },
+    "e6:dalle2": {
+      "label": "DALLE2",
+      "deck": "e6",
+      "pages": [
+        "e6-37"
+      ],
+      "groups": [
+        "e6:модель:модель"
+      ]
+    },
+    "e6:stablediffusion": {
+      "label": "StableDiffusion",
+      "deck": "e6",
+      "pages": [
+        "e6-37"
+      ],
+      "groups": [
+        "e6:модель:модель",
+        "e6:суффикс:diffusion"
+      ]
+    },
+    "e6:lidar": {
+      "label": "Lidar",
+      "deck": "e6",
+      "pages": [
+        "e6-52"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:tof": {
+      "label": "ToF",
+      "deck": "e6",
+      "pages": [
+        "e6-53"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:structuredlightcamera": {
+      "label": "Structured light camera",
+      "deck": "e6",
+      "pages": [
+        "e6-55"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:depthfromstereo": {
+      "label": "Depth from Stereo",
+      "deck": "e6",
+      "pages": [
+        "e6-56"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:monoculardepthestimation": {
+      "label": "Monocular depth estimation",
+      "deck": "e6",
+      "pages": [
+        "e6-57"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:midas": {
+      "label": "MiDaS",
+      "deck": "e6",
+      "pages": [
+        "e6-58",
+        "e6-59"
+      ],
+      "groups": [
+        "e6:модель:картаглубины",
+        "e6:раздел:поодномуизображениюпостроениекартыглубины"
+      ]
+    },
+    "e6:newcrfs": {
+      "label": "NeW CRFs",
+      "deck": "e6",
+      "pages": [
+        "e6-60"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:depthanything": {
+      "label": "DepthAnything",
+      "deck": "e6",
+      "pages": [
+        "e6-61",
+        "e6-62",
+        "e6-63"
+      ],
+      "groups": [
+        "e6:модель:картаглубины",
+        "e6:суффикс:anything"
+      ]
+    },
+    "e6:planenet": {
+      "label": "PlaneNet",
+      "deck": "e6",
+      "pages": [
+        "e6-65"
+      ],
+      "groups": [
+        "e6:модель:картаглубины",
+        "e6:суффикс:net"
+      ]
+    },
+    "e6:modnet": {
+      "label": "MODNet",
+      "deck": "e6",
+      "pages": [
+        "e6-69"
+      ],
+      "groups": [
+        "e6:модель:картаглубины",
+        "e6:суффикс:net"
+      ]
+    },
+    "e6:absoluterelativeerror": {
+      "label": "Absolute Relative Error",
+      "deck": "e6",
+      "pages": [
+        "e6-64"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:kitti": {
+      "label": "KITTI",
+      "deck": "e6",
+      "pages": [
+        "e6-64"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "e6:nyudepth": {
+      "label": "NYU-Depth",
+      "deck": "e6",
+      "pages": [
+        "e6-64"
+      ],
+      "groups": [
+        "e6:модель:картаглубины"
+      ]
+    },
+    "n1:openworm": {
+      "label": "OpenWorm",
+      "deck": "n1",
+      "pages": [
+        "n1-19"
+      ],
+      "groups": [
+        "n1:суффикс:worm"
+      ]
+    },
+    "n1:ann": {
+      "label": "ANN",
+      "deck": "n1",
+      "pages": [
+        "n1-21",
+        "n1-22",
+        "n1-23",
+        "n1-24",
+        "n1-25",
+        "n1-26",
+        "n1-27",
+        "n1-28",
+        "n1-29",
+        "n1-30",
+        "n1-31",
+        "n1-32"
+      ],
+      "groups": [
+        "n1:шаблон:история"
+      ]
+    },
+    "n1:agi": {
+      "label": "AGI",
+      "deck": "n1",
+      "pages": [
+        "n1-32"
+      ],
+      "groups": [
+        "n1:раздел:историяannиперцептрон"
+      ]
+    },
+    "n1:lu": {
+      "label": "LU",
+      "deck": "n1",
+      "pages": [
+        "n1-41"
+      ],
+      "groups": [
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:activateornot": {
+      "label": "ActivateOrNot",
+      "deck": "n1",
+      "pages": [
+        "n1-44",
+        "n1-45"
+      ],
+      "groups": [
+        "n1:раздел:функцииактивации",
+        "n1:суффикс:not"
+      ]
+    },
+    "n1:aconc": {
+      "label": "ACON-C",
+      "deck": "n1",
+      "pages": [
+        "n1-46"
+      ],
+      "groups": [
+        "n1:раздел:функцииактивации"
+      ]
+    },
+    "n1:backpropagation": {
+      "label": "Backpropagation",
+      "deck": "n1",
+      "pages": [
+        "n1-72"
+      ],
+      "groups": [
+        "n1:раздел:графвычисленийfropandbprop"
+      ]
+    },
+    "n1:sgd": {
+      "label": "SGD",
+      "deck": "n1",
+      "pages": [
+        "n1-81",
+        "n1-82",
+        "n1-87",
+        "n1-88"
+      ],
+      "groups": [
+        "n1:раздел:стохастическийградиентныйспуск"
+      ]
+    },
+    "n1:nadam": {
+      "label": "Nadam",
+      "deck": "n1",
+      "pages": [
+        "n1-101"
+      ],
+      "groups": [
+        "n1:раздел:адаптивныеметодыградиентногоспуска"
+      ]
+    },
+    "n1:iclr": {
+      "label": "ICLR",
+      "deck": "n1",
+      "pages": [
+        "n1-114"
+      ],
+      "groups": [
+        "n1:раздел:superconvergenceиamsgrad"
+      ]
+    },
+    "n3:rnn": {
+      "label": "RNN",
+      "deck": "n3",
+      "pages": [
+        "n3-9",
+        "n3-10",
+        "n3-11",
+        "n3-12",
+        "n3-16"
+      ],
+      "groups": [
+        "n3:раздел:простаяrnn",
+        "n3:шаблон:простая",
+        "n3:шаблон:двунаправленная",
+        "n3:раздел:взрывающиесяградиенты"
+      ]
+    },
+    "n3:sequencetosequence": {
+      "label": "sequence-to-sequence",
+      "deck": "n3",
+      "pages": [
+        "n3-53",
+        "n3-54",
+        "n3-55"
+      ],
+      "groups": [
+        "n3:раздел:машинныйперевод",
+        "n3:шаблон:метрикикачествадля"
+      ]
+    },
+    "n3:deepmind": {
+      "label": "DeepMind",
+      "deck": "n3",
+      "pages": [
+        "n3-68"
+      ],
+      "groups": [
+        "n3:суффикс:mind"
+      ]
+    },
+    "n3:bos": {
+      "label": "BOS",
+      "deck": "n3",
+      "pages": [
+        "n3-106"
+      ],
+      "groups": [
+        "n3:раздел:декодер"
+      ]
+    },
+    "n3:pe": {
+      "label": "pe",
+      "deck": "n3",
+      "pages": [
+        "n3-110"
+      ],
+      "groups": [
+        "n3:раздел:токенизация"
+      ]
+    },
+    "n3:bpe": {
+      "label": "BPE",
+      "deck": "n3",
+      "pages": [
+        "n3-111"
+      ],
+      "groups": [
+        "n3:раздел:токенизация"
+      ]
+    },
+    "n3:gpt2": {
+      "label": "GPT-2",
+      "deck": "n3",
+      "pages": [
+        "n3-111"
+      ],
+      "groups": [
+        "n3:раздел:токенизация"
+      ]
+    },
+    "n3:wordpiece": {
+      "label": "WordPiece",
+      "deck": "n3",
+      "pages": [
+        "n3-111"
+      ],
+      "groups": [
+        "n3:раздел:токенизация",
+        "n3:суффикс:piece"
+      ]
+    },
+    "n3:bert": {
+      "label": "BERT",
+      "deck": "n3",
+      "pages": [
+        "n3-111"
+      ],
+      "groups": [
+        "n3:раздел:токенизация"
+      ]
+    },
+    "n3:sentencepiece": {
+      "label": "SentencePiece",
+      "deck": "n3",
+      "pages": [
+        "n3-111"
+      ],
+      "groups": [
+        "n3:раздел:токенизация",
+        "n3:суффикс:piece"
+      ]
+    },
+    "n3:flops": {
+      "label": "FLOPs",
+      "deck": "n3",
+      "pages": [
+        "n3-118"
+      ],
+      "groups": [
+        "n3:раздел:результаты"
+      ]
+    },
+    "n3:layernorm": {
+      "label": "LayerNorm",
+      "deck": "n3",
+      "pages": [
+        "n3-126",
+        "n3-127"
+      ],
+      "groups": [
+        "n3:раздел:нормализацияrmsnormprelnиpostln",
+        "n3:суффикс:norm"
+      ]
+    },
+    "n3:ln": {
+      "label": "LN",
+      "deck": "n3",
+      "pages": [
+        "n3-128"
+      ],
+      "groups": [
+        "n3:раздел:нормализацияrmsnormprelnиpostln"
+      ]
+    },
+    "n3:rmsn": {
+      "label": "RMSN",
+      "deck": "n3",
+      "pages": [
+        "n3-131"
+      ],
+      "groups": [
+        "n3:раздел:нормализацияrmsnormprelnиpostln"
+      ]
+    },
+    "n3:kvкэше": {
+      "label": "KV-кэше",
+      "deck": "n3",
+      "pages": [
+        "n3-145"
+      ],
+      "groups": [
+        "n3:раздел:другиеулучшения"
+      ]
+    },
+    "e1:mit": {
+      "label": "MIT",
+      "deck": "e1",
+      "pages": [
+        "e1-9"
+      ],
+      "groups": [
+        "e1:раздел:краткаяисториякомпьютерногозрения"
+      ]
+    },
+    "e1:cnn": {
+      "label": "CNN",
+      "deck": "e1",
+      "pages": [
+        "e1-11",
+        "e1-12"
+      ],
+      "groups": [
+        "e1:раздел:краткаяисториякомпьютерногозрения"
+      ]
+    },
+    "e1:sam": {
+      "label": "SAM",
+      "deck": "e1",
+      "pages": [
+        "e1-14"
+      ],
+      "groups": [
+        "e1:раздел:краткаяисториякомпьютерногозрения"
+      ]
+    },
+    "e1:ms": {
+      "label": "MS",
+      "deck": "e1",
+      "pages": [
+        "e1-54"
+      ],
+      "groups": [
+        "e1:раздел:наборыданныхдляработысизображениямиmscoco"
+      ]
+    },
+    "e1:coco": {
+      "label": "COCO",
+      "deck": "e1",
+      "pages": [
+        "e1-54"
+      ],
+      "groups": [
+        "e1:раздел:наборыданныхдляработысизображениямиmscoco"
+      ]
+    },
+    "e1:celebahq": {
+      "label": "CelebAHQ",
+      "deck": "e1",
+      "pages": [
+        "e1-55"
+      ],
+      "groups": [
+        "e1:суффикс:ahq"
+      ]
+    },
+    "e1:celebfaces": {
+      "label": "CelebFaces",
+      "deck": "e1",
+      "pages": [
+        "e1-55"
+      ],
+      "groups": [
+        "e1:суффикс:faces"
+      ]
+    },
+    "e1:icdar": {
+      "label": "ICDAR",
+      "deck": "e1",
+      "pages": [
+        "e1-56"
+      ],
+      "groups": [
+        "e1:раздел:наборыданныхдляраспознаваниятекста"
+      ]
+    },
+    "e1:deepfashion2": {
+      "label": "DeepFashion2",
+      "deck": "e1",
+      "pages": [
+        "e1-57"
+      ],
+      "groups": [
+        "e1:раздел:наборыданныхдляработысизображениямиразное"
+      ]
+    },
+    "e1:synthtext": {
+      "label": "SynthText",
+      "deck": "e1",
+      "pages": [
+        "e1-58"
+      ],
+      "groups": [
+        "e1:раздел:синтетическиенаборыданных",
+        "e1:суффикс:text"
+      ]
+    },
+    "e1:crossentropy": {
+      "label": "Cross-Entropy",
+      "deck": "e1",
+      "pages": [
+        "e1-68"
+      ],
+      "groups": [
+        "e1:суффикс:entropy"
+      ]
+    },
+    "e1:alexnet": {
+      "label": "AlexNet",
+      "deck": "e1",
+      "pages": [
+        "e1-69"
+      ],
+      "groups": [
+        "e1:суффикс:net"
+      ]
+    },
+    "e1:gpu": {
+      "label": "GPU",
+      "deck": "e1",
+      "pages": [
+        "e1-88",
+        "e1-89"
+      ],
+      "groups": [
+        "e1:раздел:обучениеtransferlearningпереносзнанийтрансферное"
+      ]
+    },
+    "e1:dvm": {
+      "label": "DVM",
+      "deck": "e1",
+      "pages": [
+        "e1-92"
+      ],
+      "groups": [
+        "e1:раздел:лабораторная110балловдедлайн1202"
+      ]
+    },
+    "e1:prкривой": {
+      "label": "PR-кривой",
+      "deck": "e1",
+      "pages": [
+        "e1-104"
+      ],
+      "groups": [
+        "e1:раздел:метрикаmeanaverageprecisionmap"
+      ]
+    },
+    "e1:mean": {
+      "label": "mean",
+      "deck": "e1",
+      "pages": [
+        "e1-104"
+      ],
+      "groups": [
+        "e1:шаблон:метрика"
+      ]
+    },
+    "e1:precisionrecall": {
+      "label": "Precision-Recall",
+      "deck": "e1",
+      "pages": [
+        "e1-104"
+      ],
+      "groups": [
+        "e1:суффикс:recall"
+      ]
+    },
+    "e1:onestage": {
+      "label": "One-Stage",
+      "deck": "e1",
+      "pages": [
+        "e1-105"
+      ],
+      "groups": [
+        "e1:раздел:таксономия",
+        "e1:суффикс:stage"
+      ]
+    },
+    "e1:twostage": {
+      "label": "Two-Stage",
+      "deck": "e1",
+      "pages": [
+        "e1-105"
+      ],
+      "groups": [
+        "e1:суффикс:stage"
+      ]
+    },
+    "e1:nonmaximum": {
+      "label": "Non-Maximum",
+      "deck": "e1",
+      "pages": [
+        "e1-117",
+        "e1-118",
+        "e1-119"
+      ],
+      "groups": [
+        "e1:суффикс:maximum"
+      ]
+    },
+    "e1:yolov7": {
+      "label": "YOLOv7",
+      "deck": "e1",
+      "pages": [
+        "e1-121"
+      ],
+      "groups": [
+        "e1:раздел:семействоyolo"
+      ]
+    },
+    "e1:singleshot": {
+      "label": "Single-Shot",
+      "deck": "e1",
+      "pages": [
+        "e1-122",
+        "e1-123",
+        "e1-124"
+      ],
+      "groups": [
+        "e1:суффикс:shot"
+      ]
+    },
+    "e1:efficentnet": {
+      "label": "EfficentNet",
+      "deck": "e1",
+      "pages": [
+        "e1-139"
+      ],
+      "groups": [
+        "e1:раздел:поискархитектурыefficientdet",
+        "e1:суффикс:net"
+      ]
+    },
+    "e2:cnn": {
+      "label": "CNN",
+      "deck": "e2",
+      "pages": [
+        "e2-7"
+      ],
+      "groups": [
+        "e2:раздел:семантическаясегментация"
+      ]
+    },
+    "e2:resnet": {
+      "label": "ResNet",
+      "deck": "e2",
+      "pages": [
+        "e2-19"
+      ],
+      "groups": [
+        "e2:суффикс:net"
+      ]
+    },
+    "e2:cctv": {
+      "label": "CCTV",
+      "deck": "e2",
+      "pages": [
+        "e2-40"
+      ],
+      "groups": [
+        "e2:раздел:видеокамеры"
+      ]
+    },
+    "e2:gpu": {
+      "label": "GPU",
+      "deck": "e2",
+      "pages": [
+        "e2-44"
+      ],
+      "groups": [
+        "e2:раздел:ресурсы"
+      ]
+    },
+    "e2:endpointerror": {
+      "label": "End-Point-Error",
+      "deck": "e2",
+      "pages": [
+        "e2-49"
+      ],
+      "groups": [
+        "e2:суффикс:error"
+      ]
+    },
+    "e2:trackingbydetection": {
+      "label": "Tracking-by-Detection",
+      "deck": "e2",
+      "pages": [
+        "e2-55"
+      ],
+      "groups": [
+        "e2:шаблон:методы",
+        "e2:суффикс:detection"
+      ]
+    },
+    "e6:database": {
+      "label": "DataBase",
+      "deck": "e6",
+      "pages": [
+        "e6-15"
+      ],
+      "groups": [
+        "e6:суффикс:base"
+      ]
+    },
+    "e6:saliencyaugmented": {
+      "label": "Saliency-Augmented",
+      "deck": "e6",
+      "pages": [
+        "e6-16"
+      ],
+      "groups": [
+        "e6:суффикс:augmented"
+      ]
+    },
+    "e6:artemis": {
+      "label": "ArtEmis",
+      "deck": "e6",
+      "pages": [
+        "e6-18",
+        "e6-19"
+      ],
+      "groups": [
+        "e6:суффикс:emis",
+        "e6:шаблон:предсказание"
+      ]
+    },
+    "e6:stairiqa": {
+      "label": "StairIQA",
+      "deck": "e6",
+      "pages": [
+        "e6-38"
+      ],
+      "groups": [
+        "e6:суффикс:iqa"
+      ]
+    },
+    "e6:ast": {
+      "label": "AST",
+      "deck": "e6",
+      "pages": [
+        "e6-44"
+      ],
+      "groups": [
+        "e6:раздел:наборданныхastiqad"
+      ]
+    },
+    "e6:pytorch": {
+      "label": "PyTorch",
+      "deck": "e6",
+      "pages": [
+        "e6-45"
+      ],
+      "groups": [
+        "e6:раздел:библиотеки",
+        "e6:суффикс:torch"
+      ]
+    },
+    "e6:resnet": {
+      "label": "ResNet",
+      "deck": "e6",
+      "pages": [
+        "e6-58",
+        "e6-59"
+      ],
+      "groups": [
+        "e6:суффикс:net"
+      ]
+    },
+    "e6:new": {
+      "label": "NeW",
+      "deck": "e6",
+      "pages": [
+        "e6-60"
+      ],
+      "groups": [
+        "e6:раздел:поодномуизображениюпостроениекартыглубины"
+      ]
+    },
+    "e6:crfs": {
+      "label": "CRFs",
+      "deck": "e6",
+      "pages": [
+        "e6-60"
+      ],
+      "groups": [
+        "e6:раздел:поодномуизображениюпостроениекартыглубины"
+      ]
+    },
+    "e6:alpha": {
+      "label": "Alpha",
+      "deck": "e6",
+      "pages": [
+        "e6-68"
+      ],
+      "groups": [
+        "e6:шаблон:какработает"
+      ]
+    }
+  },
+  "groups": {
+    "n1:модель:функцииактивации": {
+      "label": "Функции активации",
+      "mode": "модель",
+      "deck": "n1",
+      "terms": {
+        "n1:tanh": [
+          "n1-35"
+        ],
+        "n1:step": [
+          "n1-36"
+        ],
+        "n1:relu": [
+          "n1-37",
+          "n1-38",
+          "n1-39",
+          "n1-40",
+          "n1-41"
+        ],
+        "n1:lrelu": [
+          "n1-40"
+        ],
+        "n1:elu": [
+          "n1-41"
+        ],
+        "n1:swish": [
+          "n1-42"
+        ],
+        "n1:acon": [
+          "n1-44",
+          "n1-45",
+          "n1-46"
+        ]
+      }
+    },
+    "n1:модель:архитектуры": {
+      "label": "Архитектуры",
+      "mode": "модель",
+      "deck": "n1",
+      "terms": {
+        "n1:dbn": [
+          "n1-30"
+        ]
+      }
+    },
+    "n1:модель:оптимизация": {
+      "label": "ОПТИМИЗАЦИЯ",
+      "mode": "модель",
+      "deck": "n1",
+      "terms": {
+        "n1:градиентныйспуск": [
+          "n1-48",
+          "n1-52",
+          "n1-58",
+          "n1-59",
+          "n1-60",
+          "n1-61",
+          "n1-74"
+        ],
+        "n1:frop": [
+          "n1-62",
+          "n1-63",
+          "n1-64",
+          "n1-65",
+          "n1-66",
+          "n1-67",
+          "n1-68",
+          "n1-69",
+          "n1-70",
+          "n1-71",
+          "n1-72"
+        ],
+        "n1:bprop": [
+          "n1-62",
+          "n1-63",
+          "n1-64",
+          "n1-65",
+          "n1-66",
+          "n1-67",
+          "n1-68",
+          "n1-69",
+          "n1-70",
+          "n1-71",
+          "n1-72"
+        ],
+        "n1:backprop": [
+          "n1-67",
+          "n1-68",
+          "n1-69",
+          "n1-71"
+        ],
+        "n1:forwardpropagation": [
+          "n1-66"
+        ]
+      }
+    },
+    "n1:модель:графвычислений": {
+      "label": "ГРАФ ВЫЧИСЛЕНИЙ",
+      "mode": "модель",
+      "deck": "n1",
+      "terms": {
+        "n1:fropandbprop": [
+          "n1-70",
+          "n1-71",
+          "n1-72"
+        ],
+        "n1:bprop": [
+          "n1-70",
+          "n1-71",
+          "n1-72"
+        ]
+      }
+    },
+    "n1:модель:градиентныйспуск": {
+      "label": "ГРАДИЕНТНЫЙ СПУСК",
+      "mode": "модель",
+      "deck": "n1",
+      "terms": {
+        "n1:стохастическийградиентныйспуск": [
+          "n1-79",
+          "n1-80",
+          "n1-81",
+          "n1-82",
+          "n1-83",
+          "n1-84",
+          "n1-85",
+          "n1-86",
+          "n1-87",
+          "n1-88"
+        ],
+        "n1:методмоментов": [
+          "n1-89",
+          "n1-90",
+          "n1-91",
+          "n1-92",
+          "n1-93"
+        ],
+        "n1:адаптивныеметодыградиентногоспуска": [
+          "n1-94",
+          "n1-95",
+          "n1-96",
+          "n1-97"
+        ]
+      }
+    },
+    "n1:модель:адаптивныеметодыградиентногоспуска": {
+      "label": "АДАПТИВНЫЕ МЕТОДЫ ГРАДИЕНТНОГО СПУСКА",
+      "mode": "модель",
+      "deck": "n1",
+      "terms": {
+        "n1:adagrad": [
+          "n1-95",
+          "n1-100"
+        ],
+        "n1:rmsprop": [
+          "n1-99"
+        ],
+        "n1:adadelta": [
+          "n1-99"
+        ],
+        "n1:adam": [
+          "n1-100",
+          "n1-101",
+          "n1-103",
+          "n1-104",
+          "n1-105",
+          "n1-106",
+          "n1-107",
+          "n1-108",
+          "n1-109",
+          "n1-110",
+          "n1-111",
+          "n1-112"
+        ],
+        "n1:adamw": [
+          "n1-103",
+          "n1-104",
+          "n1-105",
+          "n1-106",
+          "n1-107",
+          "n1-108",
+          "n1-109",
+          "n1-110",
+          "n1-111",
+          "n1-112"
+        ],
+        "n1:amsgrad": [
+          "n1-113",
+          "n1-114"
+        ],
+        "n1:superconvergence": [
+          "n1-113",
+          "n1-114"
+        ]
+      }
+    },
+    "n3:модель:rnn": {
+      "label": "RNN",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:lstm": [
+          "n3-2",
+          "n3-17",
+          "n3-18",
+          "n3-19",
+          "n3-20",
+          "n3-21",
+          "n3-22",
+          "n3-23",
+          "n3-24",
+          "n3-25"
+        ],
+        "n3:gru": [
+          "n3-2",
+          "n3-17",
+          "n3-26",
+          "n3-27",
+          "n3-28"
+        ],
+        "n3:внимание": [
+          "n3-1",
+          "n3-2"
+        ],
+        "n3:трансформер": [
+          "n3-1",
+          "n3-2"
+        ],
+        "n3:explodinggradients": [
+          "n3-13"
+        ],
+        "n3:vanishinggradients": [
+          "n3-13"
+        ],
+        "n3:inputgate": [
+          "n3-20",
+          "n3-21"
+        ],
+        "n3:forgetgate": [
+          "n3-20"
+        ],
+        "n3:candidatecellstate": [
+          "n3-21"
+        ],
+        "n3:peepholes": [
+          "n3-23"
+        ],
+        "n3:gatedrecurrentunits": [
+          "n3-26"
+        ],
+        "n3:longshorttermmemory": [
+          "n3-20"
+        ],
+        "n3:resnet": [
+          "n3-19"
+        ],
+        "n3:backpropagation": [
+          "n3-7"
+        ]
+      }
+    },
+    "n3:модель:recurrentvisualattention": {
+      "label": "Recurrent Visual Attention",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:lstm": [
+          "n3-24",
+          "n3-25"
+        ],
+        "n3:gru": [
+          "n3-26",
+          "n3-27",
+          "n3-28"
+        ],
+        "n3:fovealglimpses": [
+          "n3-34"
+        ],
+        "n3:attention": [
+          "n3-36",
+          "n3-37",
+          "n3-38",
+          "n3-39",
+          "n3-40",
+          "n3-41",
+          "n3-42",
+          "n3-43",
+          "n3-44",
+          "n3-45",
+          "n3-46",
+          "n3-47",
+          "n3-48",
+          "n3-49"
+        ]
+      }
+    },
+    "n3:модель:sequencetosequence": {
+      "label": "SEQUENCE-TO-SEQUENCE",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:encoderdecoder": [
+          "n3-50",
+          "n3-56",
+          "n3-57"
+        ],
+        "n3:softattention": [
+          "n3-59"
+        ],
+        "n3:recurrentvisualattention": [
+          "n3-47",
+          "n3-48",
+          "n3-49"
+        ],
+        "n3:lstm": [
+          "n3-69"
+        ],
+        "n3:attentivereader": [
+          "n3-70"
+        ],
+        "n3:impatientreader": [
+          "n3-71"
+        ]
+      }
+    },
+    "n3:модель:attention": {
+      "label": "Attention",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:softattention": [
+          "n3-77",
+          "n3-81",
+          "n3-83",
+          "n3-85"
+        ],
+        "n3:hardattention": [
+          "n3-77",
+          "n3-78",
+          "n3-80",
+          "n3-82",
+          "n3-84"
+        ]
+      }
+    },
+    "n3:модель:showattendandtell": {
+      "label": "Show, Attend, and Tell",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:selfattention": [
+          "n3-90",
+          "n3-92",
+          "n3-93",
+          "n3-94",
+          "n3-95",
+          "n3-96",
+          "n3-97"
+        ],
+        "n3:encoderdecoder": [
+          "n3-89"
+        ],
+        "n3:feedforwardlayer": [
+          "n3-90"
+        ]
+      }
+    },
+    "n3:модель:разныефункцииактивации": {
+      "label": "Разные функции активации",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:swiglu": [
+          "n3-132",
+          "n3-133"
+        ],
+        "n3:ffn": [
+          "n3-127",
+          "n3-132",
+          "n3-133"
+        ]
+      }
+    },
+    "n3:модель:архитектуры": {
+      "label": "Архитектуры",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:kvкэш": [
+          "n3-134",
+          "n3-135",
+          "n3-136",
+          "n3-137",
+          "n3-138"
+        ],
+        "n3:groupedqueryattention": [
+          "n3-134",
+          "n3-135",
+          "n3-136",
+          "n3-137",
+          "n3-138"
+        ],
+        "n3:flashattention": [
+          "n3-139",
+          "n3-140",
+          "n3-141",
+          "n3-142",
+          "n3-143"
+        ],
+        "n3:rotarypositionembeddings": [
+          "n3-121",
+          "n3-122",
+          "n3-123",
+          "n3-124",
+          "n3-125"
+        ]
+      }
+    },
+    "n3:модель:нормализация": {
+      "label": "Нормализация",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:rmsnorm": [
+          "n3-126",
+          "n3-127",
+          "n3-128",
+          "n3-129",
+          "n3-130",
+          "n3-131"
+        ],
+        "n3:preln": [
+          "n3-126",
+          "n3-127",
+          "n3-128",
+          "n3-129",
+          "n3-130",
+          "n3-131"
+        ],
+        "n3:postln": [
+          "n3-126",
+          "n3-127",
+          "n3-128",
+          "n3-129",
+          "n3-130",
+          "n3-131"
+        ]
+      }
+    },
+    "n3:модель:flashattention": {
+      "label": "FLASHATTENTION",
+      "mode": "модель",
+      "deck": "n3",
+      "terms": {
+        "n3:softmax": [
+          "n3-140"
+        ],
+        "n3:hbm": [
+          "n3-142"
+        ],
+        "n3:sram": [
+          "n3-142"
+        ],
+        "n3:rope": [
+          "n3-147"
+        ],
+        "n3:preln": [
+          "n3-147"
+        ],
+        "n3:ffn": [
+          "n3-144"
+        ],
+        "n3:inductionhead": [
+          "n3-149"
+        ]
+      }
+    },
+    "e1:модель:объектыизображения": {
+      "label": "объекты изображения",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:convolution": [
+          "e1-44",
+          "e1-45",
+          "e1-46"
+        ],
+        "e1:transposedconvolution": [
+          "e1-44"
+        ],
+        "e1:pooling": [
+          "e1-39"
+        ]
+      }
+    },
+    "e1:модель:архитектуры": {
+      "label": "архитектуры",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:v1": [
+          "e1-33"
+        ]
+      }
+    },
+    "e1:модель:методыувеличения": {
+      "label": "методы увеличения",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:maxunpooling": [
+          "e1-44"
+        ]
+      }
+    },
+    "e1:модель:метрики": {
+      "label": "метрики",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:classification": [
+          "e1-48"
+        ],
+        "e1:iou": [
+          "e1-100"
+        ],
+        "e1:precision": [
+          "e1-101",
+          "e1-102",
+          "e1-103",
+          "e1-104"
+        ],
+        "e1:recall": [
+          "e1-101",
+          "e1-102",
+          "e1-103",
+          "e1-104"
+        ],
+        "e1:map": [
+          "e1-104"
+        ],
+        "e1:ap": [
+          "e1-104"
+        ]
+      }
+    },
+    "e1:модель:classification": {
+      "label": "classification",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:detect": [
+          "e1-48"
+        ]
+      }
+    },
+    "e1:модель:mnist": {
+      "label": "MNIST",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:imagenet": [
+          "e1-53",
+          "e1-69"
+        ],
+        "e1:mscoco": [
+          "e1-54"
+        ],
+        "e1:celeba": [
+          "e1-55"
+        ]
+      }
+    },
+    "e1:модель:alexnet": {
+      "label": "AlexNet",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:vgg16": [
+          "e1-70"
+        ],
+        "e1:vgg19": [
+          "e1-70"
+        ],
+        "e1:resnet": [
+          "e1-73"
+        ]
+      }
+    },
+    "e1:модель:crossentropyloss": {
+      "label": "cross-entropy loss",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:relu": [
+          "e1-69"
+        ],
+        "e1:skipconnection": [
+          "e1-73"
+        ]
+      }
+    },
+    "e1:модель:crossentropy": {
+      "label": "cross-entropy",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:mnist": [
+          "e1-52"
+        ],
+        "e1:imagenet": [
+          "e1-53",
+          "e1-69"
+        ],
+        "e1:mscoco": [
+          "e1-54"
+        ]
+      }
+    },
+    "e1:модель:cnn": {
+      "label": "CNN",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:vgg16": [
+          "e1-70"
+        ],
+        "e1:vgg19": [
+          "e1-70"
+        ],
+        "e1:resnet": [
+          "e1-73"
+        ],
+        "e1:inception": [
+          "e1-77",
+          "e1-78"
+        ],
+        "e1:mobilenet": [
+          "e1-79",
+          "e1-80"
+        ],
+        "e1:efficientnet": [
+          "e1-81"
+        ],
+        "e1:vit": [
+          "e1-82"
+        ],
+        "e1:swintransformer": [
+          "e1-83"
+        ],
+        "e1:inceptionv14": [
+          "e1-78"
+        ],
+        "e1:depthwiseseparableconvolution": [
+          "e1-79",
+          "e1-80"
+        ],
+        "e1:backbone": [
+          "e1-87"
+        ],
+        "e1:transferlearning": [
+          "e1-88",
+          "e1-89"
+        ],
+        "e1:yolo": [
+          "e1-95"
+        ],
+        "e1:ssd": [
+          "e1-95"
+        ],
+        "e1:retinanet": [
+          "e1-95"
+        ],
+        "e1:pointwiseconvolution": [
+          "e1-74"
+        ],
+        "e1:maxpool": [
+          "e1-78"
+        ],
+        "e1:skipconnection": [
+          "e1-73"
+        ],
+        "e1:residualblock": [
+          "e1-73"
+        ],
+        "e1:convolution": [
+          "e1-74",
+          "e1-79",
+          "e1-80"
+        ],
+        "e1:network": [
+          "e1-77"
+        ],
+        "e1:imagenet": [
+          "e1-84",
+          "e1-85",
+          "e1-86"
+        ],
+        "e1:transformer": [
+          "e1-82",
+          "e1-83"
+        ],
+        "e1:visiontransformer": [
+          "e1-82"
+        ]
+      }
+    },
+    "e1:модель:одностадийные": {
+      "label": "Одностадийные",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:yolo": [
+          "e1-95",
+          "e1-105",
+          "e1-106",
+          "e1-107",
+          "e1-108",
+          "e1-109",
+          "e1-110",
+          "e1-111",
+          "e1-113",
+          "e1-114",
+          "e1-115",
+          "e1-120"
+        ],
+        "e1:ssd": [
+          "e1-95",
+          "e1-105"
+        ],
+        "e1:retinanet": [
+          "e1-95",
+          "e1-105"
+        ]
+      }
+    },
+    "e1:модель:двустадийные": {
+      "label": "Двустадийные",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:rcnn": [
+          "e1-105"
+        ],
+        "e1:fastrcnn": [
+          "e1-105"
+        ],
+        "e1:fasterrcnn": [
+          "e1-105"
+        ],
+        "e1:maskrcnn": [
+          "e1-105"
+        ]
+      }
+    },
+    "e1:модель:backbone": {
+      "label": "Backbone",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:resnet": [
+          "e1-106",
+          "e1-107",
+          "e1-108",
+          "e1-109",
+          "e1-110",
+          "e1-111",
+          "e1-113",
+          "e1-114",
+          "e1-115"
+        ],
+        "e1:vgg": [
+          "e1-106",
+          "e1-107",
+          "e1-108",
+          "e1-109",
+          "e1-110",
+          "e1-111",
+          "e1-113",
+          "e1-114",
+          "e1-115"
+        ],
+        "e1:mobilenet": [
+          "e1-106",
+          "e1-107",
+          "e1-108",
+          "e1-109",
+          "e1-110",
+          "e1-111",
+          "e1-113",
+          "e1-114",
+          "e1-115"
+        ],
+        "e1:googlenet": [
+          "e1-120"
+        ]
+      }
+    },
+    "e1:модель:detection": {
+      "label": "Detection",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:yolo": [
+          "e1-120",
+          "e1-121",
+          "e1-133",
+          "e1-136"
+        ],
+        "e1:ssd": [
+          "e1-122",
+          "e1-123",
+          "e1-124",
+          "e1-125",
+          "e1-126"
+        ],
+        "e1:retinanet": [
+          "e1-125",
+          "e1-126"
+        ],
+        "e1:maskrcnn": [
+          "e1-137"
+        ],
+        "e1:centernet": [
+          "e1-138"
+        ],
+        "e1:efficientdet": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:модель:loss": {
+      "label": "Loss",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:focalloss": [
+          "e1-129"
+        ]
+      }
+    },
+    "e1:модель:metric": {
+      "label": "Metric",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:map": [
+          "e1-142"
+        ],
+        "e1:iou": [
+          "e1-142"
+        ]
+      }
+    },
+    "e1:модель:architecture": {
+      "label": "Architecture",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:rpn": [
+          "e1-133",
+          "e1-134",
+          "e1-136"
+        ],
+        "e1:roipooling": [
+          "e1-134",
+          "e1-135"
+        ],
+        "e1:roialign": [
+          "e1-137"
+        ]
+      }
+    },
+    "e1:модель:anchor": {
+      "label": "Anchor",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:nonmaximumsuppression": [
+          "e1-117",
+          "e1-118",
+          "e1-119"
+        ],
+        "e1:bifpn": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:модель:singlestage": {
+      "label": "Single-stage",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:yolo": [
+          "e1-120",
+          "e1-121",
+          "e1-133",
+          "e1-136"
+        ],
+        "e1:ssd": [
+          "e1-122",
+          "e1-123",
+          "e1-124",
+          "e1-125",
+          "e1-126"
+        ],
+        "e1:retinanet": [
+          "e1-125",
+          "e1-126"
+        ]
+      }
+    },
+    "e1:модель:twostage": {
+      "label": "Two-stage",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:rcnn": [
+          "e1-136",
+          "e1-137"
+        ],
+        "e1:rpn": [
+          "e1-133",
+          "e1-134",
+          "e1-136"
+        ]
+      }
+    },
+    "e1:модель:task": {
+      "label": "Task",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:objectdetection": [
+          "e1-139"
+        ],
+        "e1:proposal": [
+          "e1-133"
+        ],
+        "e1:centernet": [
+          "e1-138"
+        ]
+      }
+    },
+    "e1:модель:детекция": {
+      "label": "Детекция",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:iou": [
+          "e1-142"
+        ],
+        "e1:map": [
+          "e1-142"
+        ]
+      }
+    },
+    "e1:модель:архитектура": {
+      "label": "Архитектура",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:efficientdet": [
+          "e1-139"
+        ],
+        "e1:bifpn": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:модель:метрика": {
+      "label": "Метрика",
+      "mode": "модель",
+      "deck": "e1",
+      "terms": {
+        "e1:map": [
+          "e1-142"
+        ]
+      }
+    },
+    "e2:модель:семантическаясегментация": {
+      "label": "Семантическая сегментация",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:unet": [
+          "e2-2",
+          "e2-13",
+          "e2-16",
+          "e2-17",
+          "e2-18",
+          "e2-19",
+          "e2-20",
+          "e2-22",
+          "e2-23"
+        ],
+        "e2:pspnet": [
+          "e2-2",
+          "e2-24"
+        ],
+        "e2:deeplab": [
+          "e2-2",
+          "e2-28"
+        ],
+        "e2:fcn": [
+          "e2-2"
+        ],
+        "e2:dilatedconvolutions": [
+          "e2-25",
+          "e2-26",
+          "e2-27",
+          "e2-28"
+        ],
+        "e2:maxpooling": [
+          "e2-9",
+          "e2-10",
+          "e2-11",
+          "e2-12",
+          "e2-14"
+        ],
+        "e2:skipconnections": [
+          "e2-16",
+          "e2-17",
+          "e2-18"
+        ],
+        "e2:conv": [
+          "e2-14"
+        ],
+        "e2:relu": [
+          "e2-14"
+        ],
+        "e2:pooling": [
+          "e2-9",
+          "e2-10",
+          "e2-11",
+          "e2-12",
+          "e2-14"
+        ],
+        "e2:backbone": [
+          "e2-8"
+        ],
+        "e2:loss": [
+          "e2-20"
+        ],
+        "e2:3dunet": [
+          "e2-23"
+        ],
+        "e2:unet+": [
+          "e2-23"
+        ]
+      }
+    },
+    "e2:модель:segmentation": {
+      "label": "Segmentation",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:semanticsegmentation": [
+          "e2-31"
+        ],
+        "e2:dice": [
+          "e2-33"
+        ]
+      }
+    },
+    "e2:модель:dilatedconvolutions": {
+      "label": "Dilated Convolutions",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:deeplab": [
+          "e2-28",
+          "e2-29"
+        ],
+        "e2:pspnet": [
+          "e2-24"
+        ]
+      }
+    },
+    "e2:модель:opticalflow": {
+      "label": "Optical Flow",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:epe": [
+          "e2-49"
+        ]
+      }
+    },
+    "e2:модель:оценкакачестватрекинга": {
+      "label": "Оценка качества трекинга",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:mota": [
+          "e2-56"
+        ],
+        "e2:idf1": [
+          "e2-57"
+        ],
+        "e2:hota": [
+          "e2-58"
+        ]
+      }
+    },
+    "e2:модель:методыtrackingbydetection": {
+      "label": "Методы Tracking-by-Detection",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:botsort": [
+          "e2-55"
+        ],
+        "e2:bytetrack": [
+          "e2-55"
+        ]
+      }
+    },
+    "e2:модель:трекингобъектов": {
+      "label": "Трекинг объектов",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:sort": [
+          "e2-52",
+          "e2-53",
+          "e2-55"
+        ],
+        "e2:deepsort": [
+          "e2-54"
+        ]
+      }
+    },
+    "e2:модель:архитектуры": {
+      "label": "Архитектуры",
+      "mode": "модель",
+      "deck": "e2",
+      "terms": {
+        "e2:flownet": [
+          "e2-50"
+        ],
+        "e2:maskrcnn": [
+          "e2-70"
+        ]
+      }
+    },
+    "e6:модель:оценкакачествагенерацииизображений": {
+      "label": "Оценка качества генерации изображений",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:fid": [
+          "e6-2",
+          "e6-4",
+          "e6-5"
+        ],
+        "e6:is": [
+          "e6-2",
+          "e6-6",
+          "e6-7"
+        ],
+        "e6:psnr": [
+          "e6-21"
+        ],
+        "e6:ssim": [
+          "e6-22"
+        ],
+        "e6:erqa": [
+          "e6-23"
+        ],
+        "e6:mos": [
+          "e6-26"
+        ],
+        "e6:plcc": [
+          "e6-26"
+        ],
+        "e6:clipscore": [
+          "e6-28"
+        ]
+      }
+    },
+    "e6:модель:метрикигенерации": {
+      "label": "Метрики генерации",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:fid": [
+          "e6-2",
+          "e6-4",
+          "e6-5"
+        ],
+        "e6:is": [
+          "e6-2",
+          "e6-6",
+          "e6-7"
+        ],
+        "e6:psnr": [
+          "e6-21"
+        ],
+        "e6:ssim": [
+          "e6-22"
+        ],
+        "e6:erqa": [
+          "e6-23"
+        ],
+        "e6:clipscore": [
+          "e6-28"
+        ],
+        "e6:mos": [
+          "e6-26"
+        ],
+        "e6:plcc": [
+          "e6-26"
+        ]
+      }
+    },
+    "e6:модель:архитектурыоценки": {
+      "label": "Архитектуры оценки",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:sampnet": [
+          "e6-16",
+          "e6-17"
+        ],
+        "e6:resnet18": [
+          "e6-16"
+        ],
+        "e6:inceptionv3": [
+          "e6-5",
+          "e6-6"
+        ]
+      }
+    },
+    "e6:модель:оценкасоответствия": {
+      "label": "оценка соответствия",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:mos": [
+          "e6-26"
+        ],
+        "e6:plcc": [
+          "e6-26",
+          "e6-38"
+        ],
+        "e6:srocc": [
+          "e6-37"
+        ],
+        "e6:krocc": [
+          "e6-37"
+        ]
+      }
+    },
+    "e6:модель:метрикасоответствия": {
+      "label": "метрика соответствия",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:clipscore": [
+          "e6-28",
+          "e6-29",
+          "e6-30",
+          "e6-31"
+        ],
+        "e6:pickscore": [
+          "e6-31",
+          "e6-32"
+        ],
+        "e6:imagereward": [
+          "e6-33",
+          "e6-34"
+        ],
+        "e6:stairreward": [
+          "e6-36"
+        ]
+      }
+    },
+    "e6:модель:метрикакачества": {
+      "label": "метрика качества",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:lpips": [
+          "e6-40",
+          "e6-41"
+        ],
+        "e6:artfid": [
+          "e6-42"
+        ],
+        "e6:artscore": [
+          "e6-43"
+        ],
+        "e6:maniqa": [
+          "e6-38"
+        ]
+      }
+    },
+    "e6:модель:архитектура": {
+      "label": "архитектура",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:astiqad": [
+          "e6-44"
+        ],
+        "e6:agiqa3k": [
+          "e6-35",
+          "e6-37",
+          "e6-38"
+        ]
+      }
+    },
+    "e6:модель:модель": {
+      "label": "модель",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:attngan": [
+          "e6-37"
+        ],
+        "e6:glide": [
+          "e6-37"
+        ],
+        "e6:dalle2": [
+          "e6-37"
+        ],
+        "e6:stablediffusion": [
+          "e6-37"
+        ]
+      }
+    },
+    "e6:модель:картаглубины": {
+      "label": "Карта глубины",
+      "mode": "модель",
+      "deck": "e6",
+      "terms": {
+        "e6:lidar": [
+          "e6-52"
+        ],
+        "e6:tof": [
+          "e6-53"
+        ],
+        "e6:structuredlightcamera": [
+          "e6-55"
+        ],
+        "e6:depthfromstereo": [
+          "e6-56"
+        ],
+        "e6:monoculardepthestimation": [
+          "e6-57"
+        ],
+        "e6:midas": [
+          "e6-58",
+          "e6-59"
+        ],
+        "e6:newcrfs": [
+          "e6-60"
+        ],
+        "e6:depthanything": [
+          "e6-61",
+          "e6-62",
+          "e6-63"
+        ],
+        "e6:planenet": [
+          "e6-65"
+        ],
+        "e6:modnet": [
+          "e6-69"
+        ],
+        "e6:absoluterelativeerror": [
+          "e6-64"
+        ],
+        "e6:kitti": [
+          "e6-64"
+        ],
+        "e6:nyudepth": [
+          "e6-64"
+        ]
+      }
+    },
+    "n1:суффикс:worm": {
+      "label": "Worm",
+      "mode": "суффикс",
+      "deck": "n1",
+      "terms": {
+        "n1:openworm": [
+          "n1-19"
+        ]
+      }
+    },
+    "n1:шаблон:история": {
+      "label": "ИСТОРИЯ",
+      "mode": "шаблон",
+      "deck": "n1",
+      "terms": {
+        "n1:ann": [
+          "n1-21",
+          "n1-22",
+          "n1-23",
+          "n1-24",
+          "n1-25",
+          "n1-26",
+          "n1-27",
+          "n1-28",
+          "n1-29",
+          "n1-30",
+          "n1-31",
+          "n1-32"
+        ]
+      }
+    },
+    "n1:раздел:историяannиперцептрон": {
+      "label": "ИСТОРИЯ ANN И ПЕРЦЕПТРОН",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:dbn": [
+          "n1-30"
+        ],
+        "n1:agi": [
+          "n1-32"
+        ]
+      }
+    },
+    "n1:раздел:функцииактивации": {
+      "label": "ФУНКЦИИ АКТИВАЦИИ",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:tanh": [
+          "n1-35"
+        ],
+        "n1:step": [
+          "n1-36"
+        ],
+        "n1:relu": [
+          "n1-37",
+          "n1-38",
+          "n1-39",
+          "n1-40"
+        ],
+        "n1:lrelu": [
+          "n1-40"
+        ],
+        "n1:lu": [
+          "n1-41"
+        ],
+        "n1:elu": [
+          "n1-41"
+        ],
+        "n1:swish": [
+          "n1-42"
+        ],
+        "n1:activateornot": [
+          "n1-44",
+          "n1-45"
+        ],
+        "n1:acon": [
+          "n1-44",
+          "n1-45"
+        ],
+        "n1:aconc": [
+          "n1-46"
+        ]
+      }
+    },
+    "n1:суффикс:not": {
+      "label": "Not",
+      "mode": "суффикс",
+      "deck": "n1",
+      "terms": {
+        "n1:activateornot": [
+          "n1-44",
+          "n1-45"
+        ]
+      }
+    },
+    "n1:раздел:графвычисленийfropandbprop": {
+      "label": "ГРАФ ВЫЧИСЛЕНИЙ, FROP AND BPROP",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:backprop": [
+          "n1-68"
+        ],
+        "n1:backpropagation": [
+          "n1-72"
+        ]
+      }
+    },
+    "n1:раздел:стохастическийградиентныйспуск": {
+      "label": "СТОХАСТИЧЕСКИЙ ГРАДИЕНТНЫЙ СПУСК",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:sgd": [
+          "n1-81",
+          "n1-82",
+          "n1-87",
+          "n1-88"
+        ]
+      }
+    },
+    "n1:раздел:адаптивныеметодыградиентногоспуска": {
+      "label": "АДАПТИВНЫЕ МЕТОДЫ ГРАДИЕНТНОГО СПУСКА",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:adagrad": [
+          "n1-95"
+        ],
+        "n1:rmsprop": [
+          "n1-99"
+        ],
+        "n1:adam": [
+          "n1-100"
+        ],
+        "n1:nadam": [
+          "n1-101"
+        ]
+      }
+    },
+    "n1:суффикс:sprop": {
+      "label": "Sprop",
+      "mode": "суффикс",
+      "deck": "n1",
+      "terms": {
+        "n1:rmsprop": [
+          "n1-99"
+        ]
+      }
+    },
+    "n1:раздел:adamadamwидругиеживотные": {
+      "label": "ADAM, ADAMW И ДРУГИЕ ЖИВОТНЫЕ",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:adam": [
+          "n1-110"
+        ]
+      }
+    },
+    "n1:раздел:superconvergenceиamsgrad": {
+      "label": "SUPER-CONVERGENCE И AMSGRAD",
+      "mode": "раздел",
+      "deck": "n1",
+      "terms": {
+        "n1:superconvergence": [
+          "n1-113"
+        ],
+        "n1:amsgrad": [
+          "n1-114"
+        ],
+        "n1:iclr": [
+          "n1-114"
+        ]
+      }
+    },
+    "n1:суффикс:convergence": {
+      "label": "Convergence",
+      "mode": "суффикс",
+      "deck": "n1",
+      "terms": {
+        "n1:superconvergence": [
+          "n1-113"
+        ]
+      }
+    },
+    "n3:раздел:сегодня": {
+      "label": "СЕГОДНЯ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:lstm": [
+          "n3-2"
+        ],
+        "n3:gru": [
+          "n3-2"
+        ]
+      }
+    },
+    "n3:раздел:простаяrnn": {
+      "label": "ПРОСТАЯ RNN",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:rnn": [
+          "n3-9"
+        ]
+      }
+    },
+    "n3:шаблон:простая": {
+      "label": "ПРОСТАЯ",
+      "mode": "шаблон",
+      "deck": "n3",
+      "terms": {
+        "n3:rnn": [
+          "n3-9",
+          "n3-10"
+        ]
+      }
+    },
+    "n3:шаблон:двунаправленная": {
+      "label": "ДВУНАПРАВЛЕННАЯ",
+      "mode": "шаблон",
+      "deck": "n3",
+      "terms": {
+        "n3:rnn": [
+          "n3-11",
+          "n3-12"
+        ]
+      }
+    },
+    "n3:раздел:взрывающиесяградиенты": {
+      "label": "ВЗРЫВАЮЩИЕСЯ ГРАДИЕНТЫ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:rnn": [
+          "n3-16"
+        ]
+      }
+    },
+    "n3:суффикс:net": {
+      "label": "Net",
+      "mode": "суффикс",
+      "deck": "n3",
+      "terms": {
+        "n3:resnet": [
+          "n3-19"
+        ]
+      }
+    },
+    "n3:раздел:машинныйперевод": {
+      "label": "МАШИННЫЙ ПЕРЕВОД",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:sequencetosequence": [
+          "n3-53"
+        ]
+      }
+    },
+    "n3:шаблон:метрикикачествадля": {
+      "label": "МЕТРИКИ КАЧЕСТВА ДЛЯ",
+      "mode": "шаблон",
+      "deck": "n3",
+      "terms": {
+        "n3:sequencetosequence": [
+          "n3-54",
+          "n3-55"
+        ]
+      }
+    },
+    "n3:раздел:encoderdecoderархитектуры": {
+      "label": "ENCODER-DECODER АРХИТЕКТУРЫ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:encoderdecoder": [
+          "n3-56"
+        ]
+      }
+    },
+    "n3:суффикс:mind": {
+      "label": "Mind",
+      "mode": "суффикс",
+      "deck": "n3",
+      "terms": {
+        "n3:deepmind": [
+          "n3-68"
+        ]
+      }
+    },
+    "n3:раздел:двавидасмешиваниятокеныиканалы": {
+      "label": "ДВА ВИДА СМЕШИВАНИЯ: ТОКЕНЫ И КАНАЛЫ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:ffn": [
+          "n3-102"
+        ]
+      }
+    },
+    "n3:раздел:декодер": {
+      "label": "ДЕКОДЕР",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:bos": [
+          "n3-106"
+        ]
+      }
+    },
+    "n3:раздел:токенизация": {
+      "label": "ТОКЕНИЗАЦИЯ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:pe": [
+          "n3-110"
+        ],
+        "n3:bpe": [
+          "n3-111"
+        ],
+        "n3:gpt2": [
+          "n3-111"
+        ],
+        "n3:wordpiece": [
+          "n3-111"
+        ],
+        "n3:bert": [
+          "n3-111"
+        ],
+        "n3:sentencepiece": [
+          "n3-111"
+        ]
+      }
+    },
+    "n3:суффикс:piece": {
+      "label": "Piece",
+      "mode": "суффикс",
+      "deck": "n3",
+      "terms": {
+        "n3:wordpiece": [
+          "n3-111"
+        ],
+        "n3:sentencepiece": [
+          "n3-111"
+        ]
+      }
+    },
+    "n3:раздел:результаты": {
+      "label": "РЕЗУЛЬТАТЫ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:flops": [
+          "n3-118"
+        ]
+      }
+    },
+    "n3:раздел:нормализацияrmsnormprelnиpostln": {
+      "label": "НОРМАЛИЗАЦИЯ: RMSNORM, PRE-LN И POST-LN",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:layernorm": [
+          "n3-126",
+          "n3-127"
+        ],
+        "n3:rmsnorm": [
+          "n3-126",
+          "n3-127"
+        ],
+        "n3:ffn": [
+          "n3-127"
+        ],
+        "n3:postln": [
+          "n3-128"
+        ],
+        "n3:ln": [
+          "n3-128"
+        ],
+        "n3:preln": [
+          "n3-130"
+        ],
+        "n3:rmsn": [
+          "n3-131"
+        ]
+      }
+    },
+    "n3:суффикс:norm": {
+      "label": "Norm",
+      "mode": "суффикс",
+      "deck": "n3",
+      "terms": {
+        "n3:layernorm": [
+          "n3-126",
+          "n3-127"
+        ],
+        "n3:rmsnorm": [
+          "n3-126",
+          "n3-127"
+        ]
+      }
+    },
+    "n3:суффикс:glu": {
+      "label": "GLU",
+      "mode": "суффикс",
+      "deck": "n3",
+      "terms": {
+        "n3:swiglu": [
+          "n3-132",
+          "n3-133"
+        ]
+      }
+    },
+    "n3:раздел:другиеулучшения": {
+      "label": "ДРУГИЕ УЛУЧШЕНИЯ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:ffn": [
+          "n3-144"
+        ],
+        "n3:kvкэше": [
+          "n3-145"
+        ]
+      }
+    },
+    "n3:раздел:рецептвделеэксперимент": {
+      "label": "РЕЦЕПТ В ДЕЛЕ: ЭКСПЕРИМЕНТ",
+      "mode": "раздел",
+      "deck": "n3",
+      "terms": {
+        "n3:preln": [
+          "n3-147"
+        ],
+        "n3:rope": [
+          "n3-147"
+        ]
+      }
+    },
+    "e1:раздел:краткаяисториякомпьютерногозрения": {
+      "label": "Краткая история компьютерного зрения",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:mit": [
+          "e1-9"
+        ],
+        "e1:cnn": [
+          "e1-11",
+          "e1-12"
+        ],
+        "e1:vgg": [
+          "e1-11"
+        ],
+        "e1:resnet": [
+          "e1-11"
+        ],
+        "e1:vit": [
+          "e1-12"
+        ],
+        "e1:sam": [
+          "e1-14"
+        ]
+      }
+    },
+    "e1:суффикс:net": {
+      "label": "Net",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:resnet": [
+          "e1-11",
+          "e1-73",
+          "e1-106",
+          "e1-107",
+          "e1-108",
+          "e1-109",
+          "e1-110",
+          "e1-111",
+          "e1-113",
+          "e1-114",
+          "e1-115"
+        ],
+        "e1:imagenet": [
+          "e1-32",
+          "e1-84",
+          "e1-85",
+          "e1-86"
+        ],
+        "e1:alexnet": [
+          "e1-69"
+        ],
+        "e1:mobilenet": [
+          "e1-79",
+          "e1-80",
+          "e1-106",
+          "e1-107",
+          "e1-108",
+          "e1-109",
+          "e1-110",
+          "e1-111",
+          "e1-113",
+          "e1-114",
+          "e1-115"
+        ],
+        "e1:efficientnet": [
+          "e1-81"
+        ],
+        "e1:retinanet": [
+          "e1-95",
+          "e1-105",
+          "e1-125",
+          "e1-126"
+        ],
+        "e1:googlenet": [
+          "e1-120"
+        ],
+        "e1:centernet": [
+          "e1-138"
+        ],
+        "e1:efficentnet": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:раздел:наборыданныхдляработысизображениямиклассификация": {
+      "label": "Наборы данных для работы с изображениями. Классификация",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:mnist": [
+          "e1-52"
+        ]
+      }
+    },
+    "e1:раздел:наборыданныхдляработысизображениямиimagenet": {
+      "label": "Наборы данных для работы с изображениями. Imagenet",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:imagenet": [
+          "e1-53"
+        ]
+      }
+    },
+    "e1:раздел:наборыданныхдляработысизображениямиmscoco": {
+      "label": "Наборы данных для работы с изображениями. MS COCO",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:ms": [
+          "e1-54"
+        ],
+        "e1:coco": [
+          "e1-54"
+        ]
+      }
+    },
+    "e1:суффикс:ahq": {
+      "label": "AHQ",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:celebahq": [
+          "e1-55"
+        ]
+      }
+    },
+    "e1:суффикс:faces": {
+      "label": "Faces",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:celebfaces": [
+          "e1-55"
+        ]
+      }
+    },
+    "e1:раздел:наборыданныхдляраспознаваниятекста": {
+      "label": "Наборы данных для распознавания текста",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:icdar": [
+          "e1-56"
+        ]
+      }
+    },
+    "e1:раздел:наборыданныхдляработысизображениямиразное": {
+      "label": "Наборы данных для работы с изображениями. Разное",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:deepfashion2": [
+          "e1-57"
+        ]
+      }
+    },
+    "e1:раздел:синтетическиенаборыданных": {
+      "label": "Синтетические наборы данных",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:synthtext": [
+          "e1-58"
+        ]
+      }
+    },
+    "e1:суффикс:text": {
+      "label": "Text",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:synthtext": [
+          "e1-58"
+        ]
+      }
+    },
+    "e1:суффикс:entropy": {
+      "label": "Entropy",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:crossentropy": [
+          "e1-68"
+        ]
+      }
+    },
+    "e1:шаблон:семействосетей": {
+      "label": "Семейство сетей",
+      "mode": "шаблон",
+      "deck": "e1",
+      "terms": {
+        "e1:resnet": [
+          "e1-73"
+        ],
+        "e1:inception": [
+          "e1-78"
+        ],
+        "e1:mobilenet": [
+          "e1-79",
+          "e1-80"
+        ]
+      }
+    },
+    "e1:раздел:семействосетейinception": {
+      "label": "Семейство сетей Inception",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:inception": [
+          "e1-78"
+        ]
+      }
+    },
+    "e1:шаблон:семейство": {
+      "label": "Семейство",
+      "mode": "шаблон",
+      "deck": "e1",
+      "terms": {
+        "e1:efficientnet": [
+          "e1-81"
+        ],
+        "e1:yolo": [
+          "e1-120",
+          "e1-121"
+        ],
+        "e1:rcnn": [
+          "e1-136"
+        ]
+      }
+    },
+    "e1:раздел:обучениеtransferlearningпереносзнанийтрансферное": {
+      "label": "обучение, Transfer Learning) Перенос знаний (Трансферное",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:gpu": [
+          "e1-88",
+          "e1-89"
+        ]
+      }
+    },
+    "e1:раздел:лабораторная110балловдедлайн1202": {
+      "label": "Лабораторная 1 (10 баллов), дедлайн 12.02",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:dvm": [
+          "e1-92"
+        ]
+      }
+    },
+    "e1:раздел:иprecisionrecall": {
+      "label": "и Precision Recall",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:precision": [
+          "e1-101",
+          "e1-102",
+          "e1-103"
+        ]
+      }
+    },
+    "e1:раздел:метрикаmeanaverageprecisionmap": {
+      "label": "Метрика mean Average Precision (mAP)",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:ap": [
+          "e1-104"
+        ],
+        "e1:prкривой": [
+          "e1-104"
+        ]
+      }
+    },
+    "e1:шаблон:метрика": {
+      "label": "Метрика",
+      "mode": "шаблон",
+      "deck": "e1",
+      "terms": {
+        "e1:mean": [
+          "e1-104"
+        ]
+      }
+    },
+    "e1:суффикс:recall": {
+      "label": "Recall",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:precisionrecall": [
+          "e1-104"
+        ]
+      }
+    },
+    "e1:раздел:таксономия": {
+      "label": "Таксономия",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:onestage": [
+          "e1-105"
+        ],
+        "e1:yolo": [
+          "e1-105"
+        ],
+        "e1:ssd": [
+          "e1-105"
+        ],
+        "e1:retinanet": [
+          "e1-105"
+        ]
+      }
+    },
+    "e1:список:e1105": {
+      "label": "e1-105",
+      "mode": "список",
+      "deck": "e1",
+      "terms": {
+        "e1:yolo": [
+          "e1-105"
+        ],
+        "e1:ssd": [
+          "e1-105"
+        ],
+        "e1:retinanet": [
+          "e1-105"
+        ]
+      }
+    },
+    "e1:суффикс:stage": {
+      "label": "Stage",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:onestage": [
+          "e1-105"
+        ],
+        "e1:twostage": [
+          "e1-105"
+        ]
+      }
+    },
+    "e1:суффикс:maximum": {
+      "label": "Maximum",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:nonmaximum": [
+          "e1-117",
+          "e1-118",
+          "e1-119"
+        ]
+      }
+    },
+    "e1:раздел:семействоyolo": {
+      "label": "Семейство YOLO",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:yolo": [
+          "e1-120"
+        ],
+        "e1:googlenet": [
+          "e1-120"
+        ],
+        "e1:yolov7": [
+          "e1-121"
+        ]
+      }
+    },
+    "e1:суффикс:shot": {
+      "label": "Shot",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:singleshot": [
+          "e1-122",
+          "e1-123",
+          "e1-124"
+        ]
+      }
+    },
+    "e1:раздел:семействоrcnn": {
+      "label": "Семейство R-CNN",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:rpn": [
+          "e1-136"
+        ],
+        "e1:yolo": [
+          "e1-136"
+        ]
+      }
+    },
+    "e1:раздел:поискархитектурыefficientdet": {
+      "label": "Поиск архитектуры: EfficientDet",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:efficentnet": [
+          "e1-139"
+        ],
+        "e1:bifpn": [
+          "e1-139"
+        ],
+        "e1:efficientdet": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:суффикс:det": {
+      "label": "Det",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:efficientdet": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:суффикс:fpn": {
+      "label": "FPN",
+      "mode": "суффикс",
+      "deck": "e1",
+      "terms": {
+        "e1:bifpn": [
+          "e1-139"
+        ]
+      }
+    },
+    "e1:раздел:выводы": {
+      "label": "Выводы",
+      "mode": "раздел",
+      "deck": "e1",
+      "terms": {
+        "e1:iou": [
+          "e1-142"
+        ],
+        "e1:map": [
+          "e1-142"
+        ]
+      }
+    },
+    "e2:суффикс:net": {
+      "label": "Net",
+      "mode": "суффикс",
+      "deck": "e2",
+      "terms": {
+        "e2:pspnet": [
+          "e2-2",
+          "e2-24"
+        ],
+        "e2:resnet": [
+          "e2-19"
+        ],
+        "e2:flownet": [
+          "e2-50"
+        ]
+      }
+    },
+    "e2:суффикс:lab": {
+      "label": "Lab",
+      "mode": "суффикс",
+      "deck": "e2",
+      "terms": {
+        "e2:deeplab": [
+          "e2-2",
+          "e2-28",
+          "e2-29"
+        ]
+      }
+    },
+    "e2:раздел:семантическаясегментация": {
+      "label": "Семантическая сегментация",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:cnn": [
+          "e2-7"
+        ]
+      }
+    },
+    "e2:шаблон:кодировщик": {
+      "label": "Кодировщик",
+      "mode": "шаблон",
+      "deck": "e2",
+      "terms": {
+        "e2:conv": [
+          "e2-14"
+        ]
+      }
+    },
+    "e2:раздел:семействоunet": {
+      "label": "Семейство U-Net",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:unet": [
+          "e2-23"
+        ]
+      }
+    },
+    "e2:шаблон:семейство": {
+      "label": "Семейство",
+      "mode": "шаблон",
+      "deck": "e2",
+      "terms": {
+        "e2:unet": [
+          "e2-23"
+        ]
+      }
+    },
+    "e2:раздел:видеокамеры": {
+      "label": "Видеокамеры",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:cctv": [
+          "e2-40"
+        ]
+      }
+    },
+    "e2:раздел:ресурсы": {
+      "label": "Ресурсы",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:gpu": [
+          "e2-44"
+        ]
+      }
+    },
+    "e2:суффикс:error": {
+      "label": "Error",
+      "mode": "суффикс",
+      "deck": "e2",
+      "terms": {
+        "e2:endpointerror": [
+          "e2-49"
+        ]
+      }
+    },
+    "e2:раздел:нейросетевыеподходы": {
+      "label": "Нейросетевые подходы",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:flownet": [
+          "e2-50"
+        ]
+      }
+    },
+    "e2:суффикс:sort": {
+      "label": "SORT",
+      "mode": "суффикс",
+      "deck": "e2",
+      "terms": {
+        "e2:deepsort": [
+          "e2-54"
+        ],
+        "e2:botsort": [
+          "e2-55"
+        ]
+      }
+    },
+    "e2:раздел:методыtrackingbydetection": {
+      "label": "Методы Tracking-by-Detection",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:botsort": [
+          "e2-55"
+        ]
+      }
+    },
+    "e2:шаблон:методы": {
+      "label": "Методы",
+      "mode": "шаблон",
+      "deck": "e2",
+      "terms": {
+        "e2:trackingbydetection": [
+          "e2-55"
+        ]
+      }
+    },
+    "e2:суффикс:detection": {
+      "label": "Detection",
+      "mode": "суффикс",
+      "deck": "e2",
+      "terms": {
+        "e2:trackingbydetection": [
+          "e2-55"
+        ]
+      }
+    },
+    "e2:суффикс:track": {
+      "label": "Track",
+      "mode": "суффикс",
+      "deck": "e2",
+      "terms": {
+        "e2:bytetrack": [
+          "e2-55"
+        ]
+      }
+    },
+    "e2:раздел:оценкакачестватрекинга": {
+      "label": "Оценка качества трекинга",
+      "mode": "раздел",
+      "deck": "e2",
+      "terms": {
+        "e2:mota": [
+          "e2-56"
+        ],
+        "e2:idf1": [
+          "e2-57"
+        ],
+        "e2:hota": [
+          "e2-58"
+        ]
+      }
+    },
+    "e6:раздел:план": {
+      "label": "План",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:fid": [
+          "e6-2"
+        ],
+        "e6:is": [
+          "e6-2"
+        ]
+      }
+    },
+    "e6:шаблон:недостатки": {
+      "label": "Недостатки",
+      "mode": "шаблон",
+      "deck": "e6",
+      "terms": {
+        "e6:fid": [
+          "e6-5"
+        ],
+        "e6:is": [
+          "e6-7"
+        ]
+      }
+    },
+    "e6:раздел:недостаткиis": {
+      "label": "Недостатки IS",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:is": [
+          "e6-7"
+        ]
+      }
+    },
+    "e6:суффикс:base": {
+      "label": "Base",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:database": [
+          "e6-15"
+        ]
+      }
+    },
+    "e6:суффикс:augmented": {
+      "label": "Augmented",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:saliencyaugmented": [
+          "e6-16"
+        ]
+      }
+    },
+    "e6:суффикс:emis": {
+      "label": "Emis",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:artemis": [
+          "e6-18",
+          "e6-19"
+        ]
+      }
+    },
+    "e6:шаблон:предсказание": {
+      "label": "предсказание",
+      "mode": "шаблон",
+      "deck": "e6",
+      "terms": {
+        "e6:artemis": [
+          "e6-19"
+        ]
+      }
+    },
+    "e6:раздел:предсказанияоценкасоответствиямоделилюдскимоценкам": {
+      "label": "предсказания Оценка соответствия модели людским оценкам",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:mos": [
+          "e6-26"
+        ]
+      }
+    },
+    "e6:суффикс:pscore": {
+      "label": "Pscore",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:clipscore": [
+          "e6-28",
+          "e6-29",
+          "e6-30"
+        ]
+      }
+    },
+    "e6:суффикс:score": {
+      "label": "Score",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:clipscore": [
+          "e6-29",
+          "e6-31"
+        ],
+        "e6:pickscore": [
+          "e6-31",
+          "e6-32"
+        ],
+        "e6:artscore": [
+          "e6-43"
+        ]
+      }
+    },
+    "e6:суффикс:reward": {
+      "label": "Reward",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:imagereward": [
+          "e6-33",
+          "e6-34"
+        ],
+        "e6:stairreward": [
+          "e6-36"
+        ]
+      }
+    },
+    "e6:раздел:imagerewardкачествоизображения": {
+      "label": "ImageReward Качество изображения",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:imagereward": [
+          "e6-34"
+        ]
+      }
+    },
+    "e6:суффикс:gan": {
+      "label": "GAN",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:attngan": [
+          "e6-37"
+        ]
+      }
+    },
+    "e6:суффикс:diffusion": {
+      "label": "Diffusion",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:stablediffusion": [
+          "e6-37"
+        ]
+      }
+    },
+    "e6:суффикс:iqa": {
+      "label": "IQA",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:stairiqa": [
+          "e6-38"
+        ]
+      }
+    },
+    "e6:суффикс:fid": {
+      "label": "FID",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:artfid": [
+          "e6-42"
+        ]
+      }
+    },
+    "e6:раздел:наборданныхastiqad": {
+      "label": "Набор данных AST-IQAD",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:ast": [
+          "e6-44"
+        ]
+      }
+    },
+    "e6:шаблон:наборданных": {
+      "label": "Набор данных",
+      "mode": "шаблон",
+      "deck": "e6",
+      "terms": {
+        "e6:astiqad": [
+          "e6-44"
+        ]
+      }
+    },
+    "e6:раздел:библиотеки": {
+      "label": "Библиотеки",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:pytorch": [
+          "e6-45"
+        ]
+      }
+    },
+    "e6:суффикс:torch": {
+      "label": "Torch",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:pytorch": [
+          "e6-45"
+        ]
+      }
+    },
+    "e6:раздел:поодномуизображениюпостроениекартыглубины": {
+      "label": "по одному изображению Построение карты глубины",
+      "mode": "раздел",
+      "deck": "e6",
+      "terms": {
+        "e6:midas": [
+          "e6-58",
+          "e6-59"
+        ],
+        "e6:new": [
+          "e6-60"
+        ],
+        "e6:crfs": [
+          "e6-60"
+        ]
+      }
+    },
+    "e6:суффикс:net": {
+      "label": "Net",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:resnet": [
+          "e6-58",
+          "e6-59"
+        ],
+        "e6:planenet": [
+          "e6-65"
+        ],
+        "e6:modnet": [
+          "e6-69"
+        ]
+      }
+    },
+    "e6:суффикс:anything": {
+      "label": "Anything",
+      "mode": "суффикс",
+      "deck": "e6",
+      "terms": {
+        "e6:depthanything": [
+          "e6-61",
+          "e6-62",
+          "e6-63"
+        ]
+      }
+    },
+    "e6:шаблон:какработает": {
+      "label": "Как работает",
+      "mode": "шаблон",
+      "deck": "e6",
+      "terms": {
+        "e6:alpha": [
+          "e6-68"
+        ]
+      }
+    }
+  },
+  "rejected": [
+    {
+      "window": "n1-24",
+      "term": "—",
+      "category": "Оптимизаторы"
+    },
+    {
+      "window": "n1-24",
+      "term": "—",
+      "category": "Метрики"
+    },
+    {
+      "window": "n1-24",
+      "term": "Backprop",
+      "category": "Одиночные"
+    },
+    {
+      "window": "n1-47",
+      "term": "СТОХАСТИЧНЫЙ ГРАДИЕНТНЫЙ СПУСК",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "ВАНИЛЬНЫЙ ГРАДИЕНТНЫЙ СПУСК",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "PERCEPTRON",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "NEURAL NETWORK",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "GRADIENT DESCENT",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "OPTIMIZER",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "LAYER",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n1-47",
+      "term": "SLIDES",
+      "category": "ОПТИМИЗАЦИЯ"
+    },
+    {
+      "window": "n3-1",
+      "term": "bidirectional RNN",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-1",
+      "term": "output gate",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-1",
+      "term": "hidden state",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-1",
+      "term": "sequence",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-1",
+      "term": "time series",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-1",
+      "term": "speech",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-1",
+      "term": "music",
+      "category": "RNN"
+    },
+    {
+      "window": "n3-47",
+      "term": "SHOW, ATTEND, AND TELL",
+      "category": "SEQUENCE-TO-SEQUENCE"
+    },
+    {
+      "window": "n3-116",
+      "term": "термин",
+      "category": "Категория"
+    },
+    {
+      "window": "n3-116",
+      "term": "термин",
+      "category": "Категория"
+    },
+    {
+      "window": "n3-116",
+      "term": "термин",
+      "category": "Категория"
+    },
+    {
+      "window": "n3-116",
+      "term": "—",
+      "category": "Оптимизаторы"
+    },
+    {
+      "window": "n3-116",
+      "term": "—",
+      "category": "Метрики"
+    },
+    {
+      "window": "n3-116",
+      "term": "LOPs",
+      "category": "Одиночные"
+    },
+    {
+      "window": "n3-139",
+      "term": "block",
+      "category": "FLASHATTENTION"
+    },
+    {
+      "window": "n3-139",
+      "term": "parallel attention",
+      "category": "FLASHATTENTION"
+    },
+    {
+      "window": "n3-139",
+      "term": "local attention",
+      "category": "FLASHATTENTION"
+    },
+    {
+      "window": "n3-139",
+      "term": "global attention",
+      "category": "FLASHATTENTION"
+    },
+    {
+      "window": "n3-139",
+      "term": "associative memory",
+      "category": "FLASHATTENTION"
+    },
+    {
+      "window": "e1-24",
+      "term": "термин",
+      "category": "категория"
+    },
+    {
+      "window": "e1-24",
+      "term": "термин",
+      "category": "категория"
+    },
+    {
+      "window": "e1-24",
+      "term": "термин",
+      "category": "категория"
+    },
+    {
+      "window": "e1-24",
+      "term": "CNN",
+      "category": "архитектуры"
+    },
+    {
+      "window": "e1-24",
+      "term": "3D convolution",
+      "category": "архитектуры"
+    },
+    {
+      "window": "e1-24",
+      "term": "nearest neighbor",
+      "category": "методы увеличения"
+    },
+    {
+      "window": "e1-24",
+      "term": "bilinear",
+      "category": "методы увеличения"
+    },
+    {
+      "window": "e1-24",
+      "term": "detection",
+      "category": "метрики"
+    },
+    {
+      "window": "e1-24",
+      "term": "accuracy",
+      "category": "метрики"
+    },
+    {
+      "window": "e1-24",
+      "term": "—",
+      "category": "оптимизаторы"
+    },
+    {
+      "window": "e1-24",
+      "term": "—",
+      "category": "оптимизаторы"
+    },
+    {
+      "window": "e1-24",
+      "term": "—",
+      "category": "оптимизаторы"
+    },
+    {
+      "window": "e1-24",
+      "term": "—",
+      "category": "функции активации"
+    },
+    {
+      "window": "e1-24",
+      "term": "—",
+      "category": "функции активации"
+    },
+    {
+      "window": "e1-24",
+      "term": "—",
+      "category": "функции активации"
+    },
+    {
+      "window": "e1-47",
+      "term": "segmentation",
+      "category": "classification"
+    },
+    {
+      "window": "e1-47",
+      "term": "generation",
+      "category": "classification"
+    },
+    {
+      "window": "e1-47",
+      "term": "CelebAH",
+      "category": "MNIST"
+    },
+    {
+      "window": "e1-47",
+      "term": "1x1 convolution",
+      "category": "cross-entropy loss"
+    },
+    {
+      "window": "e1-70",
+      "term": "Classification",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Detection",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Segmentation",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "1x1 convolution",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Learning rate",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Optimization",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Loss function",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Accuracy",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Precision",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Recall",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "F1-score",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Gradient descent",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Adam",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "SGD",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Mobile",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Lightweight",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Detection",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Classification",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Segmentation",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Loss",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Metric",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Optimization",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Activation",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "ReLU",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Sigmoid",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Tanh",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Softmax",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Gradient",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-70",
+      "term": "Adam",
+      "category": "CNN"
+    },
+    {
+      "window": "e1-93",
+      "term": "BCE",
+      "category": "Одиночные"
+    },
+    {
+      "window": "e1-93",
+      "term": "NMS",
+      "category": "Одиночные"
+    },
+    {
+      "window": "e1-116",
+      "term": "None",
+      "category": "Optimizer"
+    },
+    {
+      "window": "e1-116",
+      "term": "Anchor",
+      "category": "Task"
+    },
+    {
+      "window": "e1-139",
+      "term": "SGD",
+      "category": "Оптимизатор"
+    },
+    {
+      "window": "e1-139",
+      "term": "Adam",
+      "category": "Оптимизатор"
+    },
+    {
+      "window": "e1-139",
+      "term": "EfficientNet",
+      "category": "Архитектура"
+    },
+    {
+      "window": "e2-1",
+      "term": "Cross-entropy",
+      "category": "Семантическая сегментация"
+    },
+    {
+      "window": "e2-24",
+      "term": "Panoptic Segmentation",
+      "category": "Segmentation"
+    },
+    {
+      "window": "e2-24",
+      "term": "Lucas-Kanade",
+      "category": "Optical Flow"
+    },
+    {
+      "window": "e2-24",
+      "term": "Correlation",
+      "category": "Optical Flow"
+    },
+    {
+      "window": "e2-47",
+      "term": "—",
+      "category": "Функции активации"
+    },
+    {
+      "window": "e2-47",
+      "term": "—",
+      "category": "Оптимизаторы"
+    },
+    {
+      "window": "e6-1",
+      "term": "—",
+      "category": "Функции активации"
+    },
+    {
+      "window": "e6-1",
+      "term": "—",
+      "category": "Оптимизаторы"
+    },
+    {
+      "window": "e6-1",
+      "term": "—",
+      "category": "Архитектуры оценки"
+    }
+  ]
+}

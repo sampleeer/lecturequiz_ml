@@ -1,0 +1,682 @@
+[
+  {
+    "id": "n3-94",
+    "text": "Multi-head attention"
+  },
+  {
+    "id": "e2-24",
+    "text": "DeepLab"
+  },
+  {
+    "id": "e1-73",
+    "text": "AlexNet"
+  },
+  {
+    "id": "e6-22",
+    "text": "FID"
+  },
+  {
+    "id": "n1-68",
+    "text": "backprop"
+  },
+  {
+    "id": "e6-33",
+    "text": "Text2ImageScore"
+  },
+  {
+    "id": "n3-20",
+    "text": "Elman RNN"
+  },
+  {
+    "id": "n1-68",
+    "text": "Stochastic optimization"
+  },
+  {
+    "id": "e6-69",
+    "text": "Depth from Stereo"
+  },
+  {
+    "id": "e1-79",
+    "text": "VGG"
+  },
+  {
+    "id": "e2-24",
+    "text": "ResNet"
+  },
+  {
+    "id": "n3-20",
+    "text": "Attentive Reader"
+  },
+  {
+    "id": "e1-137",
+    "text": "Deformable RoI Pooling"
+  },
+  {
+    "id": "e6-69",
+    "text": "ResNet"
+  },
+  {
+    "id": "e2-24",
+    "text": "SegNet"
+  },
+  {
+    "id": "n1-37",
+    "text": "Softmax"
+  },
+  {
+    "id": "e6-69",
+    "text": "DepthAnything"
+  },
+  {
+    "id": "n1-101",
+    "text": "Momentum"
+  },
+  {
+    "id": "n1-90",
+    "text": "Nesterov"
+  },
+  {
+    "id": "e2-54",
+    "text": "ClusterSORT"
+  },
+  {
+    "id": "e6-28",
+    "text": "ArtScore"
+  },
+  {
+    "id": "e6-69",
+    "text": "PlaneNet"
+  },
+  {
+    "id": "e1-79",
+    "text": "DenseNet"
+  },
+  {
+    "id": "e2-13",
+    "text": "Conv"
+  },
+  {
+    "id": "n3-134",
+    "text": "Positional KV Buffer"
+  },
+  {
+    "id": "n3-134",
+    "text": "ROTARY POSITION EMBEDDINGS"
+  },
+  {
+    "id": "e1-73",
+    "text": "MobileNet"
+  },
+  {
+    "id": "e1-79",
+    "text": "VisionTransformer"
+  },
+  {
+    "id": "n3-134",
+    "text": "Кэш логитов"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdaGrad"
+  },
+  {
+    "id": "e6-33",
+    "text": "StairReward"
+  },
+  {
+    "id": "n3-134",
+    "text": "Кэш запросов"
+  },
+  {
+    "id": "n1-95",
+    "text": "RMSProp"
+  },
+  {
+    "id": "e1-79",
+    "text": "ResNet"
+  },
+  {
+    "id": "n1-95",
+    "text": "RMSprop"
+  },
+  {
+    "id": "n1-68",
+    "text": "Adam optimization"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "e6-28",
+    "text": "FID"
+  },
+  {
+    "id": "e2-54",
+    "text": "OnlineSORT"
+  },
+  {
+    "id": "e6-69",
+    "text": "PortraMat"
+  },
+  {
+    "id": "n1-26",
+    "text": "AND"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adamax"
+  },
+  {
+    "id": "e2-24",
+    "text": "FlowNet"
+  },
+  {
+    "id": "n1-95",
+    "text": "Adam"
+  },
+  {
+    "id": "n3-134",
+    "text": "Self-Attention Cache"
+  },
+  {
+    "id": "e1-79",
+    "text": "Inception"
+  },
+  {
+    "id": "e1-73",
+    "text": "SKNet"
+  },
+  {
+    "id": "n3-20",
+    "text": "GRU"
+  },
+  {
+    "id": "e2-58",
+    "text": "MOTA"
+  },
+  {
+    "id": "n1-26",
+    "text": "NAND"
+  },
+  {
+    "id": "e6-69",
+    "text": "Absolute Relative Error"
+  },
+  {
+    "id": "e1-137",
+    "text": "PSRoI Pooling"
+  },
+  {
+    "id": "e6-28",
+    "text": "InceptionScore"
+  },
+  {
+    "id": "e6-69",
+    "text": "TrimatNet"
+  },
+  {
+    "id": "n1-68",
+    "text": "Метод конечных разностей"
+  },
+  {
+    "id": "n1-37",
+    "text": "LReLU"
+  },
+  {
+    "id": "e2-54",
+    "text": "BoT-SORT"
+  },
+  {
+    "id": "e6-22",
+    "text": "SISIM"
+  },
+  {
+    "id": "n3-94",
+    "text": "Cross-attention"
+  },
+  {
+    "id": "n1-90",
+    "text": "AdaGrad"
+  },
+  {
+    "id": "n1-37",
+    "text": "Tanh"
+  },
+  {
+    "id": "e6-33",
+    "text": "DiffusionScore"
+  },
+  {
+    "id": "e6-22",
+    "text": "SSIMD"
+  },
+  {
+    "id": "n1-90",
+    "text": "SGD"
+  },
+  {
+    "id": "e1-79",
+    "text": "AlexNet"
+  },
+  {
+    "id": "e6-28",
+    "text": "IScore"
+  },
+  {
+    "id": "e2-58",
+    "text": "DET"
+  },
+  {
+    "id": "e1-73",
+    "text": "VGG"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "e2-13",
+    "text": "V-Net"
+  },
+  {
+    "id": "e1-73",
+    "text": "CNN"
+  },
+  {
+    "id": "e1-73",
+    "text": "DenseNet"
+  },
+  {
+    "id": "e6-33",
+    "text": "CLIPscore"
+  },
+  {
+    "id": "e1-79",
+    "text": "GoogLeNet"
+  },
+  {
+    "id": "n3-134",
+    "text": "Query-Value Cache"
+  },
+  {
+    "id": "n3-94",
+    "text": "Additive attention"
+  },
+  {
+    "id": "e6-69",
+    "text": "DeepMat"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Pooling"
+  },
+  {
+    "id": "n1-68",
+    "text": "Forward-mode autodiff"
+  },
+  {
+    "id": "e1-79",
+    "text": "SqueezeNet"
+  },
+  {
+    "id": "n3-94",
+    "text": "Feed-forward attention"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdamSaruya"
+  },
+  {
+    "id": "n1-37",
+    "text": "ACON"
+  },
+  {
+    "id": "n1-37",
+    "text": "ACON-C"
+  },
+  {
+    "id": "n1-95",
+    "text": "Momentum"
+  },
+  {
+    "id": "n1-95",
+    "text": "ADAMW"
+  },
+  {
+    "id": "n3-134",
+    "text": "Grouped-Query Attention"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adagrad"
+  },
+  {
+    "id": "n1-26",
+    "text": "NOR"
+  },
+  {
+    "id": "n1-37",
+    "text": "Leaky ReLU"
+  },
+  {
+    "id": "e2-24",
+    "text": "3D U-Net"
+  },
+  {
+    "id": "e6-22",
+    "text": "SSIN"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adam"
+  },
+  {
+    "id": "e6-69",
+    "text": "MattingNet"
+  },
+  {
+    "id": "e1-73",
+    "text": "Inception"
+  },
+  {
+    "id": "e1-73",
+    "text": "VGG16"
+  },
+  {
+    "id": "e1-137",
+    "text": "FPN"
+  },
+  {
+    "id": "e6-33",
+    "text": "CLIPScore"
+  },
+  {
+    "id": "e6-28",
+    "text": "ERQA"
+  },
+  {
+    "id": "e2-54",
+    "text": "FusionSORT"
+  },
+  {
+    "id": "e2-13",
+    "text": "VGG"
+  },
+  {
+    "id": "n1-68",
+    "text": "Метод комплексного шага"
+  },
+  {
+    "id": "n1-37",
+    "text": "Softplus"
+  },
+  {
+    "id": "n1-26",
+    "text": "OR"
+  },
+  {
+    "id": "n3-94",
+    "text": "feedforward layer"
+  },
+  {
+    "id": "n3-134",
+    "text": "Sequential-KV-Cache"
+  },
+  {
+    "id": "e1-79",
+    "text": "EfficientNet"
+  },
+  {
+    "id": "e1-73",
+    "text": "EfficientNet"
+  },
+  {
+    "id": "n3-20",
+    "text": "RNN"
+  },
+  {
+    "id": "n1-101",
+    "text": "Ftrl"
+  },
+  {
+    "id": "e2-54",
+    "text": "TrackSORT"
+  },
+  {
+    "id": "e2-58",
+    "text": "IDF1"
+  },
+  {
+    "id": "n1-90",
+    "text": "Adagrad"
+  },
+  {
+    "id": "e1-73",
+    "text": "SENet"
+  },
+  {
+    "id": "n3-20",
+    "text": "Stacked RNN"
+  },
+  {
+    "id": "e2-24",
+    "text": "FPN"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Crop"
+  },
+  {
+    "id": "e2-13",
+    "text": "3D U-Net"
+  },
+  {
+    "id": "e2-13",
+    "text": "ResNet"
+  },
+  {
+    "id": "n1-26",
+    "text": "XNOR"
+  },
+  {
+    "id": "n3-134",
+    "text": "Value-Key Buffer"
+  },
+  {
+    "id": "e2-54",
+    "text": "SORT"
+  },
+  {
+    "id": "n3-134",
+    "text": "GROUPED-QUERY ATTENTION"
+  },
+  {
+    "id": "n3-94",
+    "text": "ENCODER-DECODER"
+  },
+  {
+    "id": "n1-37",
+    "text": "ActivateOrNot"
+  },
+  {
+    "id": "n1-68",
+    "text": "data backward"
+  },
+  {
+    "id": "e2-24",
+    "text": "PSPN"
+  },
+  {
+    "id": "n1-26",
+    "text": "XOR with noise"
+  },
+  {
+    "id": "e2-13",
+    "text": "DenseNet"
+  },
+  {
+    "id": "n3-94",
+    "text": "Temporal attention"
+  },
+  {
+    "id": "n1-101",
+    "text": "RMSprop"
+  },
+  {
+    "id": "n1-95",
+    "text": "Nadam"
+  },
+  {
+    "id": "n1-90",
+    "text": "RMSprop"
+  },
+  {
+    "id": "e2-54",
+    "text": "VisionSORT"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Pool"
+  },
+  {
+    "id": "e6-33",
+    "text": "PickScore"
+  },
+  {
+    "id": "n1-37",
+    "text": "Sigmoid"
+  },
+  {
+    "id": "n3-134",
+    "text": "Кэш весов"
+  },
+  {
+    "id": "n1-68",
+    "text": "Weight initialization"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdamSimpson"
+  },
+  {
+    "id": "n1-68",
+    "text": "Gradient descent"
+  },
+  {
+    "id": "e6-22",
+    "text": "ERQA"
+  },
+  {
+    "id": "e6-33",
+    "text": "PromptReward"
+  },
+  {
+    "id": "e6-28",
+    "text": "IS"
+  },
+  {
+    "id": "n3-20",
+    "text": "ATTENTION"
+  },
+  {
+    "id": "n1-37",
+    "text": "ELU"
+  },
+  {
+    "id": "e2-58",
+    "text": "MOTP"
+  },
+  {
+    "id": "e1-137",
+    "text": "RPN"
+  },
+  {
+    "id": "e1-73",
+    "text": "ResNeXt"
+  },
+  {
+    "id": "e6-28",
+    "text": "PickScore"
+  },
+  {
+    "id": "e6-33",
+    "text": "TextualInversion"
+  },
+  {
+    "id": "n3-20",
+    "text": "BiRNN"
+  },
+  {
+    "id": "e6-22",
+    "text": "SIIM"
+  },
+  {
+    "id": "e2-24",
+    "text": "backbone"
+  },
+  {
+    "id": "e1-137",
+    "text": "Feature Map"
+  },
+  {
+    "id": "n1-90",
+    "text": "Adam"
+  },
+  {
+    "id": "e1-73",
+    "text": "VGG19"
+  },
+  {
+    "id": "e6-33",
+    "text": "LatentScore"
+  },
+  {
+    "id": "n1-90",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "n3-134",
+    "text": "FLASHATTENTION"
+  },
+  {
+    "id": "e2-24",
+    "text": "U-Net"
+  },
+  {
+    "id": "n3-20",
+    "text": "Elman"
+  },
+  {
+    "id": "e2-58",
+    "text": "IDF"
+  },
+  {
+    "id": "n3-20",
+    "text": "Jordan RNN"
+  },
+  {
+    "id": "e6-28",
+    "text": "FIDScore"
+  },
+  {
+    "id": "n1-37",
+    "text": "GELU"
+  },
+  {
+    "id": "n1-95",
+    "text": "Adadelta"
+  },
+  {
+    "id": "e6-22",
+    "text": "CLIPscore"
+  },
+  {
+    "id": "e2-13",
+    "text": "backbone"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaMax"
+  }
+]

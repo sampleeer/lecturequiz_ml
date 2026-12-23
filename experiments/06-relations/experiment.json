@@ -1,0 +1,15 @@
+{
+  "directory": "pipeline/distractors/auto_graph/typed",
+  "entry_points": [
+    "relations.py",
+    "guard.py",
+    "evaluate_typed.py"
+  ],
+  "outputs": [
+    "run/summary.json",
+    "run/stats.json"
+  ],
+  "commands": [
+    "replay.py"
+  ]
+}

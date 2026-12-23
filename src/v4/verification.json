@@ -1,0 +1,7268 @@
+[
+  {
+    "id": "r7-3",
+    "origin": "before",
+    "rank": 5,
+    "top": "r7-20",
+    "context": [
+      "r7-3",
+      "r7-5",
+      "r7-11",
+      "r7-14"
+    ],
+    "span": "для одновременного восстановления функции подкрепления и стратегии",
+    "exact": false
+  },
+  {
+    "id": "r7-5",
+    "origin": "before",
+    "rank": 2,
+    "top": "r7-20",
+    "context": [
+      "r7-3",
+      "r7-5",
+      "r7-11",
+      "r7-14"
+    ],
+    "span": "функция подкрепления",
+    "exact": true
+  },
+  {
+    "id": "r7-11",
+    "origin": "before",
+    "rank": 1,
+    "top": "r7-11",
+    "context": [
+      "r7-5",
+      "r7-11",
+      "r7-14",
+      "r7-18"
+    ],
+    "span": "функция которую мы пытаемся найти",
+    "exact": false
+  },
+  {
+    "id": "r7-14",
+    "origin": "before",
+    "rank": 1,
+    "top": "r7-14",
+    "context": [
+      "r7-11",
+      "r7-14",
+      "r7-18",
+      "r7-19"
+    ],
+    "span": "World Models",
+    "exact": false
+  },
+  {
+    "id": "r7-18",
+    "origin": "before",
+    "rank": 1,
+    "top": "r7-18",
+    "context": [
+      "r7-14",
+      "r7-18",
+      "r7-19",
+      "r7-20"
+    ],
+    "span": "латентном",
+    "exact": true
+  },
+  {
+    "id": "r7-19",
+    "origin": "before",
+    "rank": 1,
+    "top": "r7-19",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "абстрактное представление среды",
+    "exact": false
+  },
+  {
+    "id": "r7-20",
+    "origin": "before",
+    "rank": 1,
+    "top": "r7-20",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "Спланированная последовательность",
+    "exact": false
+  },
+  {
+    "id": "r7-22",
+    "origin": "before",
+    "rank": 1,
+    "top": "r7-22",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "Спланированная последовательность",
+    "exact": false
+  },
+  {
+    "id": "r8-5",
+    "origin": "before",
+    "rank": 1,
+    "top": "r8-5",
+    "context": [
+      "r8-5",
+      "r8-6",
+      "r8-8",
+      "r8-9"
+    ],
+    "span": "аппроксимирующая экспертную оценку\nсреда возвращает вознаграждение",
+    "exact": false
+  },
+  {
+    "id": "r8-6",
+    "origin": "before",
+    "rank": 1,
+    "top": "r8-6",
+    "context": [
+      "r8-5",
+      "r8-6",
+      "r8-8",
+      "r8-9"
+    ],
+    "span": "использовать обучение с подкреплением",
+    "exact": false
+  },
+  {
+    "id": "r8-8",
+    "origin": "before",
+    "rank": 1,
+    "top": "r8-8",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "с учителем π SFT",
+    "exact": false
+  },
+  {
+    "id": "r8-9",
+    "origin": "before",
+    "rank": 1,
+    "top": "r8-9",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "15к",
+    "exact": true
+  },
+  {
+    "id": "r8-10",
+    "origin": "before",
+    "rank": 1,
+    "top": "r8-10",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "rθ (x, y )",
+    "exact": false
+  },
+  {
+    "id": "r7-3",
+    "origin": "after",
+    "rank": 2,
+    "top": "r7-20",
+    "context": [
+      "r7-3",
+      "r7-5",
+      "r7-11",
+      "r7-14"
+    ],
+    "span": "Агент, Agent: Обучаемая система\nфункция которую мы пытаемся найти (функция подкрепления",
+    "exact": false
+  },
+  {
+    "id": "r7-5",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-5",
+    "context": [
+      "r7-3",
+      "r7-5",
+      "r7-11",
+      "r7-14"
+    ],
+    "span": "функция подкрепления",
+    "exact": true
+  },
+  {
+    "id": "r7-11",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-11",
+    "context": [
+      "r7-5",
+      "r7-11",
+      "r7-14",
+      "r7-18"
+    ],
+    "span": "дистанцию Вассерштейна",
+    "exact": false
+  },
+  {
+    "id": "r7-14",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-14",
+    "context": [
+      "r7-11",
+      "r7-14",
+      "r7-18",
+      "r7-19"
+    ],
+    "span": "дистанцию Вассерштейна\nWorld Models",
+    "exact": false
+  },
+  {
+    "id": "r7-18",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-18",
+    "context": [
+      "r7-14",
+      "r7-18",
+      "r7-19",
+      "r7-20"
+    ],
+    "span": "латентном пространстве агента\nпринимающей на вход текущее состояние",
+    "exact": false
+  },
+  {
+    "id": "r7-19",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-19",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "абстрактное представление среды",
+    "exact": false
+  },
+  {
+    "id": "r7-20",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-20",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "Обучение реккурентной модели",
+    "exact": false
+  },
+  {
+    "id": "r7-22",
+    "origin": "after",
+    "rank": 1,
+    "top": "r7-22",
+    "context": [
+      "r7-18",
+      "r7-19",
+      "r7-20",
+      "r7-22"
+    ],
+    "span": "Спланированная последовательность",
+    "exact": false
+  },
+  {
+    "id": "r8-5",
+    "origin": "after",
+    "rank": 2,
+    "top": "r8-10",
+    "context": [
+      "r8-5",
+      "r8-6",
+      "r8-8",
+      "r8-9"
+    ],
+    "span": "15к тренировочных и 1.5к валидационных примеров",
+    "exact": false
+  },
+  {
+    "id": "r8-6",
+    "origin": "after",
+    "rank": 1,
+    "top": "r8-6",
+    "context": [
+      "r8-5",
+      "r8-6",
+      "r8-8",
+      "r8-9"
+    ],
+    "span": "rθ (x, y )",
+    "exact": false
+  },
+  {
+    "id": "r8-8",
+    "origin": "after",
+    "rank": 1,
+    "top": "r8-8",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "GPT",
+    "exact": false
+  },
+  {
+    "id": "r8-9",
+    "origin": "after",
+    "rank": 1,
+    "top": "r8-9",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "15к тренировочных и 1.5к валидационных примеров",
+    "exact": false
+  },
+  {
+    "id": "r8-10",
+    "origin": "after",
+    "rank": 1,
+    "top": "r8-10",
+    "context": [
+      "r8-6",
+      "r8-8",
+      "r8-9",
+      "r8-10"
+    ],
+    "span": "сопаставления",
+    "exact": false
+  },
+  {
+    "id": "e3-27-1",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "e3-96-1",
+    "context": [
+      "e3-26-1",
+      "e3-27-1",
+      "e3-27-2",
+      "e3-28-1"
+    ],
+    "span": "классификатор Inception",
+    "exact": false
+  },
+  {
+    "id": "e3-28-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-28-1",
+    "context": [
+      "e3-27-2",
+      "e3-28-1",
+      "e3-28-2",
+      "e3-32-1"
+    ],
+    "span": "Inception v3",
+    "exact": false
+  },
+  {
+    "id": "e5-57-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e5-24-1",
+    "context": [
+      "e5-56-2",
+      "e5-57-1",
+      "e5-57-2",
+      "e5-59-1"
+    ],
+    "span": "стандартные Transformer blocks",
+    "exact": false
+  },
+  {
+    "id": "e5-64-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e5-24-1",
+    "context": [
+      "e5-61-2",
+      "e5-64-1",
+      "e5-65-1",
+      "e5-65-2"
+    ],
+    "span": "Qwen-Image и Flux",
+    "exact": false
+  },
+  {
+    "id": "e3-26-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-26-1",
+    "context": [
+      "e3-25-2",
+      "e3-26-1",
+      "e3-27-1",
+      "e3-27-2"
+    ],
+    "span": "CIFAR-10",
+    "exact": false
+  },
+  {
+    "id": "n2-98-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n2-8-1",
+    "context": [
+      "n2-96-1",
+      "n2-97-1",
+      "n2-98-1",
+      "n2-117-1"
+    ],
+    "span": "Inception v4",
+    "exact": false
+  },
+  {
+    "id": "e2-23-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-23-1",
+    "context": [
+      "e2-19-2",
+      "e2-23-1",
+      "e2-23-2",
+      "e2-27-1"
+    ],
+    "span": "U-Net++",
+    "exact": true
+  },
+  {
+    "id": "e2-23-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-23-2",
+    "context": [
+      "e2-23-1",
+      "e2-23-2",
+      "e2-27-1",
+      "e2-28-1"
+    ],
+    "span": "U-Net++",
+    "exact": true
+  },
+  {
+    "id": "e2-33-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-33-1",
+    "context": [
+      "e2-29-1",
+      "e2-33-1",
+      "e2-33-2",
+      "e2-40-1"
+    ],
+    "span": "U-Net",
+    "exact": true
+  },
+  {
+    "id": "e3-25-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-25-1",
+    "context": [
+      "e3-24-1",
+      "e3-25-1",
+      "e3-25-2",
+      "e3-26-1"
+    ],
+    "span": "Inception v3",
+    "exact": false
+  },
+  {
+    "id": "e4-40-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-40-1",
+    "context": [
+      "e4-39-1",
+      "e4-40-1",
+      "e4-40-2",
+      "e4-45-2"
+    ],
+    "span": "U-Net",
+    "exact": true
+  },
+  {
+    "id": "e7-69-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-69-1",
+    "context": [
+      "e7-65-2",
+      "e7-69-1",
+      "e7-72-1",
+      "e7-72-2"
+    ],
+    "span": "фичей",
+    "exact": false
+  },
+  {
+    "id": "e5-56-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-56-1",
+    "context": [
+      "e5-53-1",
+      "e5-56-1",
+      "e5-56-2",
+      "e5-57-1"
+    ],
+    "span": "Vision Transformer",
+    "exact": false
+  },
+  {
+    "id": "e5-31-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-31-1",
+    "context": [
+      "e5-30-2",
+      "e5-31-1",
+      "e5-31-2",
+      "e5-32-1"
+    ],
+    "span": "StableDiffusion",
+    "exact": true
+  },
+  {
+    "id": "n4-93-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-93-1",
+    "context": [
+      "n4-90-2",
+      "n4-93-1",
+      "n4-93-2",
+      "n4-95-1"
+    ],
+    "span": "Claude Code",
+    "exact": false
+  },
+  {
+    "id": "e4-10-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-10-1",
+    "context": [
+      "e4-9-2",
+      "e4-10-1",
+      "e4-11-1",
+      "e4-14-1"
+    ],
+    "span": "ResNet",
+    "exact": true
+  },
+  {
+    "id": "n4-74-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-74-1",
+    "context": [
+      "n4-70-2",
+      "n4-74-1",
+      "n4-74-2",
+      "n4-77-1"
+    ],
+    "span": "DeepSeek-R1",
+    "exact": true
+  },
+  {
+    "id": "n4-101-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-104-1",
+    "context": [
+      "n4-95-1",
+      "n4-101-1",
+      "n4-101-2",
+      "n4-104-1"
+    ],
+    "span": "модель предлагает изменение рецепта",
+    "exact": false
+  },
+  {
+    "id": "n4-105-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-105-1",
+    "context": [
+      "n4-104-2",
+      "n4-105-1",
+      "n4-105-2",
+      "n4-107-1"
+    ],
+    "span": "Anthropic",
+    "exact": true
+  },
+  {
+    "id": "n4-135-1",
+    "origin": "teacher",
+    "rank": 30,
+    "top": "n4-66-1",
+    "context": [
+      "n4-116-1",
+      "n4-116-2",
+      "n4-117-1",
+      "n4-135-1"
+    ],
+    "span": "OpenAI",
+    "exact": true
+  },
+  {
+    "id": "e1-10-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-10-1",
+    "context": [
+      "e1-9-2",
+      "e1-10-1",
+      "e1-10-2",
+      "e1-11-2"
+    ],
+    "span": "9\nImageNet",
+    "exact": false
+  },
+  {
+    "id": "e1-84-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-84-1",
+    "context": [
+      "e1-83-2",
+      "e1-84-1",
+      "e1-87-1",
+      "e1-87-2"
+    ],
+    "span": "CV\nАрхитектуры CNN для классификации изображений Классификация на ImageNet",
+    "exact": false
+  },
+  {
+    "id": "e3-56-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-56-1",
+    "context": [
+      "e3-51-1",
+      "e3-56-1",
+      "e3-56-2",
+      "e3-57-1"
+    ],
+    "span": "на ImageNet",
+    "exact": false
+  },
+  {
+    "id": "n2-79-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-79-1",
+    "context": [
+      "n2-74-1",
+      "n2-79-1",
+      "n2-81-1",
+      "n2-81-2"
+    ],
+    "span": "Современные CNN",
+    "exact": false
+  },
+  {
+    "id": "e1-12-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-90-1",
+    "context": [
+      "e1-11-2",
+      "e1-12-2",
+      "e1-13-2",
+      "e1-14-2"
+    ],
+    "span": "чистый transformer может конкурировать и выигрывать у CNN",
+    "exact": false
+  },
+  {
+    "id": "e1-81-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-90-1",
+    "context": [
+      "e1-70-1",
+      "e1-81-1",
+      "e1-83-1",
+      "e1-83-2"
+    ],
+    "span": "CNN",
+    "exact": true
+  },
+  {
+    "id": "n3-25-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n3-28-1",
+    "context": [
+      "n3-22-1",
+      "n3-25-1",
+      "n3-27-1",
+      "n3-27-2"
+    ],
+    "span": "LSTM",
+    "exact": true
+  },
+  {
+    "id": "n3-27-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n3-6-1",
+    "context": [
+      "n3-25-1",
+      "n3-27-1",
+      "n3-27-2",
+      "n3-28-1"
+    ],
+    "span": ".\nМеньше матриц (6, а не 8 или 11 с замочными скважинами",
+    "exact": false
+  },
+  {
+    "id": "e5-32-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-32-1",
+    "context": [
+      "e5-31-2",
+      "e5-32-1",
+      "e5-32-2",
+      "e5-33-1"
+    ],
+    "span": "Модель CLIP",
+    "exact": false
+  },
+  {
+    "id": "e7-72-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-72-1",
+    "context": [
+      "e7-69-1",
+      "e7-72-1",
+      "e7-72-2",
+      "e7-78-1"
+    ],
+    "span": "из CLIP",
+    "exact": false
+  },
+  {
+    "id": "n3-123-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-123-1",
+    "context": [
+      "n3-121-1",
+      "n3-123-1",
+      "n3-124-1",
+      "n3-124-2"
+    ],
+    "span": "RoPE",
+    "exact": true
+  },
+  {
+    "id": "n3-147-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-147-1",
+    "context": [
+      "n3-146-1",
+      "n3-147-1",
+      "n3-147-2",
+      "n3-148-1"
+    ],
+    "span": "RoPE",
+    "exact": true
+  },
+  {
+    "id": "n1-30-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-30-2",
+    "context": [
+      "n1-29-2",
+      "n1-30-2",
+      "n1-32-1",
+      "n1-34-1"
+    ],
+    "span": "Компьютеры стали мощнее, появились способы передать вычисления на GPU",
+    "exact": false
+  },
+  {
+    "id": "n3-139-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-139-1",
+    "context": [
+      "n3-138-2",
+      "n3-139-1",
+      "n3-139-2",
+      "n3-142-1"
+    ],
+    "span": "маленькая быстрая SRAM на кристалле",
+    "exact": false
+  },
+  {
+    "id": "e1-88-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-88-1",
+    "context": [
+      "e1-87-2",
+      "e1-88-1",
+      "e1-88-2",
+      "e1-90-1"
+    ],
+    "span": "недели",
+    "exact": false
+  },
+  {
+    "id": "e1-143-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-143-1",
+    "context": [
+      "e1-142-1",
+      "e1-142-2",
+      "e1-143-1",
+      "e1-143-2"
+    ],
+    "span": "IoU, Precision, Recall, mAP",
+    "exact": false
+  },
+  {
+    "id": "e2-33-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-33-2",
+    "context": [
+      "e2-33-1",
+      "e2-33-2",
+      "e2-40-1",
+      "e2-40-2"
+    ],
+    "span": "с помощью IoU",
+    "exact": false
+  },
+  {
+    "id": "e2-52-1",
+    "origin": "teacher",
+    "rank": 20,
+    "top": "e2-33-2",
+    "context": [
+      "e2-51-2",
+      "e2-52-1",
+      "e2-52-2",
+      "e2-53-1"
+    ],
+    "span": "фильтра Калмана",
+    "exact": false
+  },
+  {
+    "id": "e2-55-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-55-1",
+    "context": [
+      "e2-54-1",
+      "e2-55-1",
+      "e2-55-2",
+      "e2-57-1"
+    ],
+    "span": "фильтра Калмана на основе IoU или косинусного сходства",
+    "exact": false
+  },
+  {
+    "id": "e7-22-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-33-2",
+    "context": [
+      "e7-21-1",
+      "e7-22-1",
+      "e7-24-1",
+      "e7-25-1"
+    ],
+    "span": "одноканальное изображение с метками классов вместо цветов",
+    "exact": false
+  },
+  {
+    "id": "n3-104-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n3-103-1",
+    "context": [
+      "n3-103-2",
+      "n3-104-1",
+      "n3-104-2",
+      "n3-105-1"
+    ],
+    "span": "attention",
+    "exact": false
+  },
+  {
+    "id": "e1-14-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-14-2",
+    "context": [
+      "e1-13-2",
+      "e1-14-2",
+      "e1-15-1",
+      "e1-16-1"
+    ],
+    "span": "VisionLanguage Models",
+    "exact": false
+  },
+  {
+    "id": "e1-52-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-52-1",
+    "context": [
+      "e1-49-2",
+      "e1-52-1",
+      "e1-52-2",
+      "e1-53-1"
+    ],
+    "span": "MNIST-Fashion",
+    "exact": true
+  },
+  {
+    "id": "e1-52-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-52-2",
+    "context": [
+      "e1-52-1",
+      "e1-52-2",
+      "e1-53-1",
+      "e1-53-2"
+    ],
+    "span": "CIFAR-10",
+    "exact": true
+  },
+  {
+    "id": "e1-104-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-104-1",
+    "context": [
+      "e1-96-1",
+      "e1-104-1",
+      "e1-116-1",
+      "e1-120-1"
+    ],
+    "span": "Кривая Precision-Recall",
+    "exact": false
+  },
+  {
+    "id": "e1-120-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-120-1",
+    "context": [
+      "e1-116-1",
+      "e1-120-1",
+      "e1-120-2",
+      "e1-121-1"
+    ],
+    "span": "DenseNet",
+    "exact": true
+  },
+  {
+    "id": "e1-120-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-120-1",
+    "context": [
+      "e1-120-1",
+      "e1-120-2",
+      "e1-121-1",
+      "e1-125-1"
+    ],
+    "span": "EfficientRep Backbone и шея Rep-PAN",
+    "exact": false
+  },
+  {
+    "id": "e2-17-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-17-1",
+    "context": [
+      "e2-13-1",
+      "e2-17-1",
+      "e2-19-1",
+      "e2-19-2"
+    ],
+    "span": "U-Net Перенос знаний",
+    "exact": false
+  },
+  {
+    "id": "e3-24-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-24-1",
+    "context": [
+      "e3-23-1",
+      "e3-24-1",
+      "e3-25-1",
+      "e3-25-2"
+    ],
+    "span": "CIFAR-10, FFHQ",
+    "exact": false
+  },
+  {
+    "id": "e5-5-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-5-1",
+    "context": [
+      "e5-3-1",
+      "e5-5-1",
+      "e5-5-2",
+      "e5-7-1"
+    ],
+    "span": "Используется\nCUB",
+    "exact": false
+  },
+  {
+    "id": "e5-31-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-31-2",
+    "context": [
+      "e5-31-1",
+      "e5-31-2",
+      "e5-32-1",
+      "e5-32-2"
+    ],
+    "span": "эротический контент со StableDiffusion",
+    "exact": false
+  },
+  {
+    "id": "n3-125-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-125-1",
+    "context": [
+      "n3-124-2",
+      "n3-125-1",
+      "n3-126-1",
+      "n3-128-1"
+    ],
+    "span": "Llama 2",
+    "exact": false
+  },
+  {
+    "id": "n3-145-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-145-1",
+    "context": [
+      "n3-144-2",
+      "n3-145-1",
+      "n3-145-2",
+      "n3-146-1"
+    ],
+    "span": "в Command A и Llama 4",
+    "exact": false
+  },
+  {
+    "id": "e2-52-2",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e2-51-1",
+    "context": [
+      "e2-52-1",
+      "e2-52-2",
+      "e2-53-1",
+      "e2-54-1"
+    ],
+    "span": "Детекция",
+    "exact": false
+  },
+  {
+    "id": "e3-47-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e3-48-1",
+    "context": [
+      "e3-44-2",
+      "e3-47-1",
+      "e3-48-1",
+      "e3-51-1"
+    ],
+    "span": "StyleGAN2",
+    "exact": true
+  },
+  {
+    "id": "e3-48-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-48-1",
+    "context": [
+      "e3-47-1",
+      "e3-48-1",
+      "e3-51-1",
+      "e3-56-1"
+    ],
+    "span": "StyleGAN2",
+    "exact": true
+  },
+  {
+    "id": "n4-101-2",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n4-40-1",
+    "context": [
+      "n4-101-1",
+      "n4-101-2",
+      "n4-104-1",
+      "n4-104-2"
+    ],
+    "span": "Google",
+    "exact": true
+  },
+  {
+    "id": "e3-102-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-102-1",
+    "context": [
+      "e3-99-2",
+      "e3-102-1",
+      "e3-103-1",
+      "e3-103-2"
+    ],
+    "span": "VQ-VAE",
+    "exact": true
+  },
+  {
+    "id": "e4-25-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-25-1",
+    "context": [
+      "e4-21-2",
+      "e4-25-1",
+      "e4-25-2",
+      "e4-26-1"
+    ],
+    "span": "в VQ-VAE",
+    "exact": false
+  },
+  {
+    "id": "e5-36-2",
+    "origin": "teacher",
+    "rank": 25,
+    "top": "e5-24-1",
+    "context": [
+      "e5-34-2",
+      "e5-36-2",
+      "e5-37-1",
+      "e5-38-1"
+    ],
+    "span": "ViT/ResNet",
+    "exact": false
+  },
+  {
+    "id": "e5-59-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-59-1",
+    "context": [
+      "e5-57-2",
+      "e5-59-1",
+      "e5-59-2",
+      "e5-61-1"
+    ],
+    "span": "Google DeepMind",
+    "exact": false
+  },
+  {
+    "id": "n1-106-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-88-1",
+    "context": [
+      "n1-104-2",
+      "n1-106-1",
+      "n1-106-2",
+      "n1-110-1"
+    ],
+    "span": "Keskar, Socher, Dec 2017",
+    "exact": false
+  },
+  {
+    "id": "n1-68-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-68-1",
+    "context": [
+      "n1-60-1",
+      "n1-68-1",
+      "n1-68-2",
+      "n1-71-1"
+    ],
+    "span": "Библиотеки pyTorch, TensorFlow, theano",
+    "exact": false
+  },
+  {
+    "id": "n3-54-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-54-1",
+    "context": [
+      "n3-53-2",
+      "n3-54-1",
+      "n3-54-2",
+      "n3-57-1"
+    ],
+    "span": "TER",
+    "exact": false
+  },
+  {
+    "id": "n3-138-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-138-1",
+    "context": [
+      "n3-136-2",
+      "n3-138-1",
+      "n3-138-2",
+      "n3-139-1"
+    ],
+    "span": "Multi-head latent attention",
+    "exact": false
+  },
+  {
+    "id": "n4-25-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-16-2",
+    "context": [
+      "n4-25-1",
+      "n4-25-2",
+      "n4-26-1",
+      "n4-26-2"
+    ],
+    "span": "GPT",
+    "exact": true
+  },
+  {
+    "id": "e1-142-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-142-1",
+    "context": [
+      "e1-141-2",
+      "e1-142-1",
+      "e1-142-2",
+      "e1-143-1"
+    ],
+    "span": "с помощью NonMaximum Suppression",
+    "exact": false
+  },
+  {
+    "id": "e2-19-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-19-2",
+    "context": [
+      "e2-19-1",
+      "e2-19-2",
+      "e2-23-1",
+      "e2-23-2"
+    ],
+    "span": "Fine-tuning",
+    "exact": true
+  },
+  {
+    "id": "e3-28-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-28-2",
+    "context": [
+      "e3-28-1",
+      "e3-28-2",
+      "e3-32-1",
+      "e3-32-2"
+    ],
+    "span": "FID",
+    "exact": true
+  },
+  {
+    "id": "e4-3-1",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e4-31-2",
+    "context": [
+      "e4-3-1",
+      "e4-4-2",
+      "e4-8-1",
+      "e4-9-2"
+    ],
+    "span": "Генерация пикселей изображения",
+    "exact": false
+  },
+  {
+    "id": "e4-16-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-16-1",
+    "context": [
+      "e4-15-1",
+      "e4-16-1",
+      "e4-16-2",
+      "e4-19-2"
+    ],
+    "span": "продвинутую авторегрессионную",
+    "exact": false
+  },
+  {
+    "id": "e5-61-1",
+    "origin": "teacher",
+    "rank": 46,
+    "top": "e5-24-1",
+    "context": [
+      "e5-59-2",
+      "e5-61-1",
+      "e5-61-2",
+      "e5-64-1"
+    ],
+    "span": "FID, alignment, художественное качество, коммерческая система",
+    "exact": false
+  },
+  {
+    "id": "n1-98-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-98-1",
+    "context": [
+      "n1-97-2",
+      "n1-98-1",
+      "n1-100-1",
+      "n1-103-1"
+    ],
+    "span": "от градиента",
+    "exact": false
+  },
+  {
+    "id": "n4-52-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-52-1",
+    "context": [
+      "n4-47-2",
+      "n4-52-1",
+      "n4-59-1",
+      "n4-61-1"
+    ],
+    "span": "вырастает NanoGPT Speedrun",
+    "exact": false
+  },
+  {
+    "id": "n4-116-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-116-1",
+    "context": [
+      "n4-115-2",
+      "n4-116-1",
+      "n4-116-2",
+      "n4-117-1"
+    ],
+    "span": "Ядро Lean",
+    "exact": false
+  },
+  {
+    "id": "e1-54-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-54-1",
+    "context": [
+      "e1-53-2",
+      "e1-54-1",
+      "e1-54-2",
+      "e1-55-2"
+    ],
+    "span": "Imagenet",
+    "exact": false
+  },
+  {
+    "id": "e1-87-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-87-1",
+    "context": [
+      "e1-84-1",
+      "e1-87-1",
+      "e1-87-2",
+      "e1-88-1"
+    ],
+    "span": "одна из классических сетей без конечных слоев",
+    "exact": false
+  },
+  {
+    "id": "e5-5-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-5-2",
+    "context": [
+      "e5-5-1",
+      "e5-5-2",
+      "e5-7-1",
+      "e5-7-2"
+    ],
+    "span": "MS COCO",
+    "exact": false
+  },
+  {
+    "id": "e5-24-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-24-1",
+    "context": [
+      "e5-22-1",
+      "e5-24-1",
+      "e5-24-2",
+      "e5-27-2"
+    ],
+    "span": "COCO",
+    "exact": true
+  },
+  {
+    "id": "e7-78-1",
+    "origin": "teacher",
+    "rank": 16,
+    "top": "e7-6-1",
+    "context": [
+      "e7-72-2",
+      "e7-78-1",
+      "e7-78-2",
+      "e7-79-1"
+    ],
+    "span": "диффузионных",
+    "exact": false
+  },
+  {
+    "id": "e7-33-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-33-1",
+    "context": [
+      "e7-32-1",
+      "e7-33-1",
+      "e7-33-2",
+      "e7-37-1"
+    ],
+    "span": "SPADE",
+    "exact": true
+  },
+  {
+    "id": "e3-91-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-91-1",
+    "context": [
+      "e3-90-1",
+      "e3-91-1",
+      "e3-91-2",
+      "e3-93-1"
+    ],
+    "span": "КЛ-дивергенция",
+    "exact": false
+  },
+  {
+    "id": "e3-96-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-96-1",
+    "context": [
+      "e3-95-2",
+      "e3-96-1",
+      "e3-96-2",
+      "e3-99-1"
+    ],
+    "span": "Генерация изображений – VAE",
+    "exact": false
+  },
+  {
+    "id": "e3-96-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-96-2",
+    "context": [
+      "e3-96-1",
+      "e3-96-2",
+      "e3-99-1",
+      "e3-99-2"
+    ],
+    "span": "Анализ данных – VAE",
+    "exact": false
+  },
+  {
+    "id": "e3-103-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-103-1",
+    "context": [
+      "e3-99-2",
+      "e3-102-1",
+      "e3-103-1",
+      "e3-103-2"
+    ],
+    "span": "в VAE",
+    "exact": false
+  },
+  {
+    "id": "e4-14-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-14-1",
+    "context": [
+      "e4-11-1",
+      "e4-14-1",
+      "e4-15-1",
+      "e4-16-1"
+    ],
+    "span": "модуль квантизации",
+    "exact": false
+  },
+  {
+    "id": "n4-16-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-16-1",
+    "context": [
+      "n4-15-1",
+      "n4-16-1",
+      "n4-16-2",
+      "n4-20-1"
+    ],
+    "span": "Perplexity",
+    "exact": true
+  },
+  {
+    "id": "n4-24-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-24-1",
+    "context": [
+      "n4-21-2",
+      "n4-24-1",
+      "n4-24-2",
+      "n4-25-1"
+    ],
+    "span": "на BookCorpus",
+    "exact": false
+  },
+  {
+    "id": "e4-60-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-60-1",
+    "context": [
+      "e4-59-2",
+      "e4-60-1",
+      "e4-60-2",
+      "e4-62-1"
+    ],
+    "span": "DreamBooth",
+    "exact": true
+  },
+  {
+    "id": "n2-83-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n2-8-1",
+    "context": [
+      "n2-81-2",
+      "n2-83-1",
+      "n2-85-1",
+      "n2-86-1"
+    ],
+    "span": "CNN",
+    "exact": true
+  },
+  {
+    "id": "e1-25-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-25-1",
+    "context": [
+      "e1-23-1",
+      "e1-25-1",
+      "e1-25-2",
+      "e1-27-1"
+    ],
+    "span": "маленькая CNN",
+    "exact": false
+  },
+  {
+    "id": "n2-25-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-25-1",
+    "context": [
+      "n2-23-1",
+      "n2-25-1",
+      "n2-25-2",
+      "n2-29-1"
+    ],
+    "span": "RBM",
+    "exact": true
+  },
+  {
+    "id": "n2-97-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-97-1",
+    "context": [
+      "n2-96-1",
+      "n2-97-1",
+      "n2-98-1",
+      "n2-117-1"
+    ],
+    "span": "Inception v4",
+    "exact": false
+  },
+  {
+    "id": "n3-34-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-34-1",
+    "context": [
+      "n3-32-1",
+      "n3-34-1",
+      "n3-34-2",
+      "n3-48-1"
+    ],
+    "span": "RBM",
+    "exact": true
+  },
+  {
+    "id": "n3-131-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-131-1",
+    "context": [
+      "n3-129-2",
+      "n3-131-1",
+      "n3-132-1",
+      "n3-132-2"
+    ],
+    "span": "RMSNorm и до, и после, Peri-LN",
+    "exact": false
+  },
+  {
+    "id": "e2-40-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-40-1",
+    "context": [
+      "e2-33-2",
+      "e2-40-1",
+      "e2-40-2",
+      "e2-41-1"
+    ],
+    "span": "Rolling Shutter",
+    "exact": false
+  },
+  {
+    "id": "e2-40-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-40-2",
+    "context": [
+      "e2-40-1",
+      "e2-40-2",
+      "e2-41-1",
+      "e2-41-2"
+    ],
+    "span": "Линейные камеры (line scan)",
+    "exact": false
+  },
+  {
+    "id": "e4-59-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-59-1",
+    "context": [
+      "e4-58-1",
+      "e4-59-1",
+      "e4-59-2",
+      "e4-60-1"
+    ],
+    "span": "диффузионной",
+    "exact": false
+  },
+  {
+    "id": "e5-18-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-18-1",
+    "context": [
+      "e5-15-2",
+      "e5-18-1",
+      "e5-20-1",
+      "e5-21-1"
+    ],
+    "span": "контрастивное обучение между изображением и текстом",
+    "exact": false
+  },
+  {
+    "id": "e5-38-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-38-1",
+    "context": [
+      "e5-37-1",
+      "e5-38-1",
+      "e5-38-2",
+      "e5-39-1"
+    ],
+    "span": "CLIP",
+    "exact": true
+  },
+  {
+    "id": "n4-26-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-26-1",
+    "context": [
+      "n4-25-2",
+      "n4-26-1",
+      "n4-26-2",
+      "n4-27-1"
+    ],
+    "span": "supervised fine-tuning (SFT)",
+    "exact": false
+  },
+  {
+    "id": "n4-47-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-47-1",
+    "context": [
+      "n4-42-2",
+      "n4-47-1",
+      "n4-47-2",
+      "n4-52-1"
+    ],
+    "span": "финальную ошибку",
+    "exact": false
+  },
+  {
+    "id": "e4-25-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-25-2",
+    "context": [
+      "e4-25-1",
+      "e4-25-2",
+      "e4-26-1",
+      "e4-31-1"
+    ],
+    "span": "MAGVIT-v2",
+    "exact": true
+  },
+  {
+    "id": "e7-72-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-72-2",
+    "context": [
+      "e7-72-1",
+      "e7-72-2",
+      "e7-78-1",
+      "e7-78-2"
+    ],
+    "span": "IPAdapter",
+    "exact": true
+  },
+  {
+    "id": "n3-124-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-124-2",
+    "context": [
+      "n3-124-1",
+      "n3-124-2",
+      "n3-125-1",
+      "n3-126-1"
+    ],
+    "span": "обычный RoPE",
+    "exact": false
+  },
+  {
+    "id": "n3-149-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n3-112-1",
+    "context": [
+      "n3-147-2",
+      "n3-148-1",
+      "n3-149-1",
+      "n3-149-2"
+    ],
+    "span": "RoPE",
+    "exact": true
+  },
+  {
+    "id": "n1-21-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-24-1",
+    "context": [
+      "n1-20-2",
+      "n1-21-1",
+      "n1-21-2",
+      "n1-24-1"
+    ],
+    "span": "Rosenblatt, 1958: перцептрон (один искусственный нейрон",
+    "exact": false
+  },
+  {
+    "id": "n1-24-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-24-1",
+    "context": [
+      "n1-21-2",
+      "n1-24-1",
+      "n1-28-1",
+      "n1-29-2"
+    ],
+    "span": "Rosenblatt, 1958",
+    "exact": false
+  },
+  {
+    "id": "e5-53-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e5-24-1",
+    "context": [
+      "e5-49-2",
+      "e5-53-1",
+      "e5-56-1",
+      "e5-56-2"
+    ],
+    "span": "Midjourney",
+    "exact": true
+  },
+  {
+    "id": "e5-61-2",
+    "origin": "teacher",
+    "rank": 52,
+    "top": "e5-24-1",
+    "context": [
+      "e5-61-1",
+      "e5-61-2",
+      "e5-64-1",
+      "e5-65-1"
+    ],
+    "span": "text2img",
+    "exact": false
+  },
+  {
+    "id": "n1-71-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-71-1",
+    "context": [
+      "n1-68-2",
+      "n1-71-1",
+      "n1-72-1",
+      "n1-76-1"
+    ],
+    "span": "на GPU",
+    "exact": false
+  },
+  {
+    "id": "n1-80-1",
+    "origin": "teacher",
+    "rank": 15,
+    "top": "n1-20-2",
+    "context": [
+      "n1-76-1",
+      "n1-80-1",
+      "n1-80-2",
+      "n1-86-1"
+    ],
+    "span": "Монте-Карло",
+    "exact": false
+  },
+  {
+    "id": "n1-88-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-88-1",
+    "context": [
+      "n1-87-1",
+      "n1-88-1",
+      "n1-88-2",
+      "n1-90-1"
+    ],
+    "span": "SGD",
+    "exact": true
+  },
+  {
+    "id": "n2-85-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-85-1",
+    "context": [
+      "n2-83-1",
+      "n2-85-1",
+      "n2-86-1",
+      "n2-88-1"
+    ],
+    "span": "GPU",
+    "exact": true
+  },
+  {
+    "id": "n3-143-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-143-1",
+    "context": [
+      "n3-142-1",
+      "n3-143-1",
+      "n3-143-2",
+      "n3-144-1"
+    ],
+    "span": "GPU",
+    "exact": true
+  },
+  {
+    "id": "e1-142-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-143-1",
+    "context": [
+      "e1-142-1",
+      "e1-142-2",
+      "e1-143-1",
+      "e1-143-2"
+    ],
+    "span": "IoU, Precision, Recall, mAP",
+    "exact": false
+  },
+  {
+    "id": "n4-77-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-77-1",
+    "context": [
+      "n4-74-2",
+      "n4-77-1",
+      "n4-79-1",
+      "n4-79-2"
+    ],
+    "span": "клиппингом",
+    "exact": false
+  },
+  {
+    "id": "e1-18-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-18-2",
+    "context": [
+      "e1-17-2",
+      "e1-18-2",
+      "e1-19-1",
+      "e1-20-1"
+    ],
+    "span": "Intelligent Transportation System",
+    "exact": false
+  },
+  {
+    "id": "e2-49-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-49-1",
+    "context": [
+      "e2-47-2",
+      "e2-49-1",
+      "e2-50-1",
+      "e2-51-1"
+    ],
+    "span": "Евклидово",
+    "exact": false
+  },
+  {
+    "id": "e2-58-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-58-1",
+    "context": [
+      "e2-57-1",
+      "e2-58-1",
+      "e2-58-2",
+      "e2-59-1"
+    ],
+    "span": "HOTA",
+    "exact": false
+  },
+  {
+    "id": "e3-93-1",
+    "origin": "teacher",
+    "rank": 33,
+    "top": "e3-2-1",
+    "context": [
+      "e3-91-2",
+      "e3-93-1",
+      "e3-93-2",
+      "e3-95-1"
+    ],
+    "span": "количество лишних бит информации",
+    "exact": false
+  },
+  {
+    "id": "e5-30-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-30-1",
+    "context": [
+      "e5-27-2",
+      "e5-30-1",
+      "e5-30-2",
+      "e5-31-1"
+    ],
+    "span": "YFCC100M",
+    "exact": true
+  },
+  {
+    "id": "e5-38-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e5-65-1",
+    "context": [
+      "e5-38-1",
+      "e5-38-2",
+      "e5-39-1",
+      "e5-42-1"
+    ],
+    "span": "StyleGAN",
+    "exact": true
+  },
+  {
+    "id": "e7-9-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-9-1",
+    "context": [
+      "e7-8-1",
+      "e7-9-1",
+      "e7-13-1",
+      "e7-14-1"
+    ],
+    "span": "сверточный входной слой",
+    "exact": false
+  },
+  {
+    "id": "e7-100-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-100-1",
+    "context": [
+      "e7-99-2",
+      "e7-100-1",
+      "e7-100-2",
+      "e7-101-1"
+    ],
+    "span": "Зеркальный / Specular",
+    "exact": false
+  },
+  {
+    "id": "n3-126-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-126-1",
+    "context": [
+      "n3-125-1",
+      "n3-126-1",
+      "n3-128-1",
+      "n3-129-2"
+    ],
+    "span": "LayerNorm",
+    "exact": true
+  },
+  {
+    "id": "e1-56-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-56-1",
+    "context": [
+      "e1-55-2",
+      "e1-56-1",
+      "e1-56-2",
+      "e1-57-1"
+    ],
+    "span": "ICDAR",
+    "exact": true
+  },
+  {
+    "id": "e4-45-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-45-2",
+    "context": [
+      "e4-40-2",
+      "e4-45-2",
+      "e4-46-1",
+      "e4-48-1"
+    ],
+    "span": "в GLIDE",
+    "exact": false
+  },
+  {
+    "id": "e5-10-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-10-1",
+    "context": [
+      "e5-8-1",
+      "e5-10-1",
+      "e5-10-2",
+      "e5-12-1"
+    ],
+    "span": "DAMSM",
+    "exact": true
+  },
+  {
+    "id": "e3-103-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-103-2",
+    "context": [
+      "e3-99-2",
+      "e3-102-1",
+      "e3-103-1",
+      "e3-103-2"
+    ],
+    "span": "VQ-VAE",
+    "exact": true
+  },
+  {
+    "id": "n1-100-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-100-1",
+    "context": [
+      "n1-98-1",
+      "n1-100-1",
+      "n1-103-1",
+      "n1-104-1"
+    ],
+    "span": "Adam",
+    "exact": true
+  },
+  {
+    "id": "n1-110-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-110-1",
+    "context": [
+      "n1-106-2",
+      "n1-110-1",
+      "n1-114-1",
+      "n1-114-2"
+    ],
+    "span": "меньше затухают",
+    "exact": false
+  },
+  {
+    "id": "n3-91-1",
+    "origin": "teacher",
+    "rank": 7,
+    "top": "n3-101-1",
+    "context": [
+      "n3-90-1",
+      "n3-91-1",
+      "n3-93-1",
+      "n3-93-2"
+    ],
+    "span": "feedforward layer",
+    "exact": false
+  },
+  {
+    "id": "e1-136-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-136-1",
+    "context": [
+      "e1-135-1",
+      "e1-136-1",
+      "e1-137-1",
+      "e1-138-1"
+    ],
+    "span": "операция RoI пулинга (округления)",
+    "exact": false
+  },
+  {
+    "id": "e2-70-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-70-1",
+    "context": [
+      "e2-67-1",
+      "e2-69-1",
+      "e2-69-2",
+      "e2-70-1"
+    ],
+    "span": "Russian road signs",
+    "exact": false
+  },
+  {
+    "id": "e3-2-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-2-1",
+    "context": [
+      "e3-2-1",
+      "e3-5-1",
+      "e3-5-2",
+      "e3-6-1"
+    ],
+    "span": "Архитектура и процесс обучения генеративно-состязательных сетей",
+    "exact": false
+  },
+  {
+    "id": "e4-16-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e4-31-2",
+    "context": [
+      "e4-16-1",
+      "e4-16-2",
+      "e4-19-2",
+      "e4-21-2"
+    ],
+    "span": "GPT",
+    "exact": true
+  },
+  {
+    "id": "e5-8-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e5-7-1",
+    "context": [
+      "e5-7-2",
+      "e5-8-1",
+      "e5-10-1",
+      "e5-10-2"
+    ],
+    "span": "GAN-INT-CLS – дискриминатор",
+    "exact": false
+  },
+  {
+    "id": "e7-33-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-33-2",
+    "context": [
+      "e7-33-1",
+      "e7-33-2",
+      "e7-37-1",
+      "e7-39-1"
+    ],
+    "span": "mIoU и FID",
+    "exact": false
+  },
+  {
+    "id": "n1-96-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-96-1",
+    "context": [
+      "n1-94-1",
+      "n1-96-1",
+      "n1-96-2",
+      "n1-97-1"
+    ],
+    "span": "Adadelta",
+    "exact": true
+  },
+  {
+    "id": "n4-66-2",
+    "origin": "teacher",
+    "rank": 30,
+    "top": "n4-105-1",
+    "context": [
+      "n4-66-1",
+      "n4-66-2",
+      "n4-69-1",
+      "n4-70-2"
+    ],
+    "span": "на AIME",
+    "exact": false
+  },
+  {
+    "id": "e1-25-2",
+    "origin": "teacher",
+    "rank": 11,
+    "top": "e1-21-2",
+    "context": [
+      "e1-25-1",
+      "e1-25-2",
+      "e1-27-1",
+      "e1-29-1"
+    ],
+    "span": "ORB + RANSAC",
+    "exact": false
+  },
+  {
+    "id": "e7-6-1",
+    "origin": "teacher",
+    "rank": 12,
+    "top": "e7-15-1",
+    "context": [
+      "e7-5-2",
+      "e7-6-1",
+      "e7-7-1",
+      "e7-8-1"
+    ],
+    "span": "Условная генеративно-состязательная сеть",
+    "exact": false
+  },
+  {
+    "id": "e7-24-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-24-1",
+    "context": [
+      "e7-22-1",
+      "e7-24-1",
+      "e7-25-1",
+      "e7-27-2"
+    ],
+    "span": "SPADE",
+    "exact": true
+  },
+  {
+    "id": "n2-54-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-54-1",
+    "context": [
+      "n2-47-1",
+      "n2-54-1",
+      "n2-59-1",
+      "n2-59-2"
+    ],
+    "span": "Weight standardization – усредним веса, а не активации",
+    "exact": false
+  },
+  {
+    "id": "e1-121-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-121-1",
+    "context": [
+      "e1-120-2",
+      "e1-121-1",
+      "e1-125-1",
+      "e1-129-1"
+    ],
+    "span": "YOLOv8",
+    "exact": true
+  },
+  {
+    "id": "e5-30-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-30-2",
+    "context": [
+      "e5-30-1",
+      "e5-30-2",
+      "e5-31-1",
+      "e5-31-2"
+    ],
+    "span": "Flickr id",
+    "exact": false
+  },
+  {
+    "id": "n1-29-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-29-2",
+    "context": [
+      "n1-28-1",
+      "n1-29-2",
+      "n1-30-2",
+      "n1-32-1"
+    ],
+    "span": "HMM",
+    "exact": true
+  },
+  {
+    "id": "n2-21-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-21-1",
+    "context": [
+      "n2-19-2",
+      "n2-21-1",
+      "n2-22-1",
+      "n2-23-1"
+    ],
+    "span": "Из RBM",
+    "exact": false
+  },
+  {
+    "id": "n3-19-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-19-1",
+    "context": [
+      "n3-18-1",
+      "n3-19-1",
+      "n3-22-1",
+      "n3-25-1"
+    ],
+    "span": "constant error carousel",
+    "exact": false
+  },
+  {
+    "id": "n3-128-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-128-1",
+    "context": [
+      "n3-126-1",
+      "n3-128-1",
+      "n3-129-2",
+      "n3-131-1"
+    ],
+    "span": "В Post-LN",
+    "exact": false
+  },
+  {
+    "id": "e2-42-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-42-1",
+    "context": [
+      "e2-41-2",
+      "e2-42-1",
+      "e2-42-2",
+      "e2-43-1"
+    ],
+    "span": "кадры в секунду, frames per second, FPS",
+    "exact": false
+  },
+  {
+    "id": "n3-143-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-143-2",
+    "context": [
+      "n3-143-1",
+      "n3-143-2",
+      "n3-144-1",
+      "n3-144-2"
+    ],
+    "span": "FlashAttention",
+    "exact": true
+  },
+  {
+    "id": "n3-145-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-145-2",
+    "context": [
+      "n3-145-1",
+      "n3-145-2",
+      "n3-146-1",
+      "n3-147-1"
+    ],
+    "span": "Gemma 3",
+    "exact": false
+  },
+  {
+    "id": "e5-57-2",
+    "origin": "teacher",
+    "rank": 8,
+    "top": "e5-30-1",
+    "context": [
+      "e5-57-1",
+      "e5-57-2",
+      "e5-59-1",
+      "e5-59-2"
+    ],
+    "span": "FLOPs",
+    "exact": true
+  },
+  {
+    "id": "n1-106-2",
+    "origin": "teacher",
+    "rank": 43,
+    "top": "n1-86-1",
+    "context": [
+      "n1-106-1",
+      "n1-106-2",
+      "n1-110-1",
+      "n1-114-1"
+    ],
+    "span": "SGD",
+    "exact": true
+  },
+  {
+    "id": "e1-134-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e1-135-1",
+    "context": [
+      "e1-133-1",
+      "e1-134-1",
+      "e1-134-2",
+      "e1-135-1"
+    ],
+    "span": "предсказанные RPN баундинг боксы",
+    "exact": false
+  },
+  {
+    "id": "n1-41-1",
+    "origin": "teacher",
+    "rank": 14,
+    "top": "n1-20-2",
+    "context": [
+      "n1-34-1",
+      "n1-41-1",
+      "n1-47-1",
+      "n1-48-1"
+    ],
+    "span": "ReLU",
+    "exact": true
+  },
+  {
+    "id": "n1-68-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-68-2",
+    "context": [
+      "n1-68-1",
+      "n1-68-2",
+      "n1-71-1",
+      "n1-72-1"
+    ],
+    "span": "Backprop",
+    "exact": true
+  },
+  {
+    "id": "n3-93-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-93-1",
+    "context": [
+      "n3-91-1",
+      "n3-93-1",
+      "n3-93-2",
+      "n3-94-1"
+    ],
+    "span": "латентное",
+    "exact": false
+  },
+  {
+    "id": "n3-112-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n3-136-1",
+    "context": [
+      "n3-111-1",
+      "n3-112-1",
+      "n3-112-2",
+      "n3-115-1"
+    ],
+    "span": "Токенизатор",
+    "exact": false
+  },
+  {
+    "id": "n3-136-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-136-1",
+    "context": [
+      "n3-134-1",
+      "n3-136-1",
+      "n3-136-2",
+      "n3-138-1"
+    ],
+    "span": "2 ГБ",
+    "exact": false
+  },
+  {
+    "id": "n4-8-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-25-1",
+    "context": [
+      "n4-7-1",
+      "n4-8-1",
+      "n4-9-1",
+      "n4-14-1"
+    ],
+    "span": "для классификации, поиска и получения контекстных эмбеддингов",
+    "exact": false
+  },
+  {
+    "id": "n4-16-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-16-2",
+    "context": [
+      "n4-16-1",
+      "n4-16-2",
+      "n4-20-1",
+      "n4-21-1"
+    ],
+    "span": "изменить распределение всех последующих\nобучен на огромном датасете",
+    "exact": false
+  },
+  {
+    "id": "n4-31-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-31-2",
+    "context": [
+      "n4-27-1",
+      "n4-31-2",
+      "n4-33-1",
+      "n4-37-1"
+    ],
+    "span": "В шахматах, го и распознавании речи",
+    "exact": false
+  },
+  {
+    "id": "n4-33-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-33-1",
+    "context": [
+      "n4-31-2",
+      "n4-33-1",
+      "n4-37-1",
+      "n4-37-2"
+    ],
+    "span": "FLOP за доллар",
+    "exact": false
+  },
+  {
+    "id": "e1-13-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-13-2",
+    "context": [
+      "e1-12-2",
+      "e1-13-2",
+      "e1-14-2",
+      "e1-15-1"
+    ],
+    "span": "Vision Transformer",
+    "exact": false
+  },
+  {
+    "id": "e1-61-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-61-1",
+    "context": [
+      "e1-60-1",
+      "e1-61-1",
+      "e1-61-2",
+      "e1-62-2"
+    ],
+    "span": "автоматически распознавать и классифицировать объекты",
+    "exact": false
+  },
+  {
+    "id": "e1-68-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-68-1",
+    "context": [
+      "e1-67-2",
+      "e1-68-1",
+      "e1-70-1",
+      "e1-81-1"
+    ],
+    "span": "классификации",
+    "exact": true
+  },
+  {
+    "id": "e1-143-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-143-2",
+    "context": [
+      "e1-142-1",
+      "e1-142-2",
+      "e1-143-1",
+      "e1-143-2"
+    ],
+    "span": "последовательность длиной до 20 символов",
+    "exact": false
+  },
+  {
+    "id": "e2-42-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-42-2",
+    "context": [
+      "e2-42-1",
+      "e2-42-2",
+      "e2-43-1",
+      "e2-43-2"
+    ],
+    "span": "Нахождение",
+    "exact": false
+  },
+  {
+    "id": "e2-43-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-43-1",
+    "context": [
+      "e2-42-2",
+      "e2-43-1",
+      "e2-43-2",
+      "e2-46-1"
+    ],
+    "span": "Использовать mixed precision",
+    "exact": false
+  },
+  {
+    "id": "e2-60-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-60-1",
+    "context": [
+      "e2-59-1",
+      "e2-60-1",
+      "e2-60-2",
+      "e2-61-1"
+    ],
+    "span": "автономное вождение",
+    "exact": false
+  },
+  {
+    "id": "e3-40-1",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "e3-96-1",
+    "context": [
+      "e3-33-1",
+      "e3-40-1",
+      "e3-41-1",
+      "e3-42-1"
+    ],
+    "span": "латентому",
+    "exact": false
+  },
+  {
+    "id": "e3-51-1",
+    "origin": "teacher",
+    "rank": 33,
+    "top": "e3-96-1",
+    "context": [
+      "e3-48-1",
+      "e3-51-1",
+      "e3-56-1",
+      "e3-56-2"
+    ],
+    "span": "информация о классах",
+    "exact": false
+  },
+  {
+    "id": "e3-68-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-68-2",
+    "context": [
+      "e3-66-1",
+      "e3-68-2",
+      "e3-71-1",
+      "e3-76-1"
+    ],
+    "span": "распутанное латентное пространство",
+    "exact": false
+  },
+  {
+    "id": "e3-88-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-88-1",
+    "context": [
+      "e3-87-2",
+      "e3-88-1",
+      "e3-88-2",
+      "e3-90-1"
+    ],
+    "span": "Вариационное приближение",
+    "exact": false
+  },
+  {
+    "id": "e3-90-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-90-1",
+    "context": [
+      "e3-88-2",
+      "e3-90-1",
+      "e3-91-1",
+      "e3-91-2"
+    ],
+    "span": "было близко к стандартному нормальному",
+    "exact": false
+  },
+  {
+    "id": "e3-99-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-99-1",
+    "context": [
+      "e3-96-2",
+      "e3-99-1",
+      "e3-99-2",
+      "e3-102-1"
+    ],
+    "span": "в соответствии с условием",
+    "exact": false
+  },
+  {
+    "id": "e5-7-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e5-65-1",
+    "context": [
+      "e5-5-2",
+      "e5-7-1",
+      "e5-7-2",
+      "e5-8-1"
+    ],
+    "span": "Дискриминатор",
+    "exact": true
+  },
+  {
+    "id": "e5-15-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e5-20-1",
+    "context": [
+      "e5-14-2",
+      "e5-15-1",
+      "e5-15-2",
+      "e5-18-1"
+    ],
+    "span": "соответствие текста и изображения",
+    "exact": false
+  },
+  {
+    "id": "e5-39-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-39-1",
+    "context": [
+      "e5-38-2",
+      "e5-39-1",
+      "e5-42-1",
+      "e5-43-1"
+    ],
+    "span": "скрытого пространства",
+    "exact": false
+  },
+  {
+    "id": "e7-15-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-15-1",
+    "context": [
+      "e7-14-1",
+      "e7-15-1",
+      "e7-17-1",
+      "e7-21-1"
+    ],
+    "span": "дискриминатор",
+    "exact": true
+  },
+  {
+    "id": "n3-120-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n3-112-1",
+    "context": [
+      "n3-115-1",
+      "n3-120-1",
+      "n3-121-1",
+      "n3-123-1"
+    ],
+    "span": "LLaMA, Mistral, PaLM",
+    "exact": false
+  },
+  {
+    "id": "e1-56-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-56-2",
+    "context": [
+      "e1-56-1",
+      "e1-56-2",
+      "e1-57-1",
+      "e1-59-1"
+    ],
+    "span": "ICDAR 2003-2019",
+    "exact": false
+  },
+  {
+    "id": "e5-43-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-43-1",
+    "context": [
+      "e5-42-1",
+      "e5-43-1",
+      "e5-44-1",
+      "e5-49-1"
+    ],
+    "span": "GLIDE",
+    "exact": true
+  },
+  {
+    "id": "n2-71-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-71-1",
+    "context": [
+      "n2-66-2",
+      "n2-71-1",
+      "n2-73-2",
+      "n2-74-1"
+    ],
+    "span": "полносвязной сетью",
+    "exact": false
+  },
+  {
+    "id": "n1-28-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-28-1",
+    "context": [
+      "n1-24-1",
+      "n1-28-1",
+      "n1-29-2",
+      "n1-30-2"
+    ],
+    "span": "многоуровневые ANN",
+    "exact": false
+  },
+  {
+    "id": "n2-61-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-61-1",
+    "context": [
+      "n2-60-2",
+      "n2-61-1",
+      "n2-61-2",
+      "n2-65-1"
+    ],
+    "span": "латеральное коленчатое тело",
+    "exact": false
+  },
+  {
+    "id": "n4-47-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-47-2",
+    "context": [
+      "n4-47-1",
+      "n4-47-2",
+      "n4-52-1",
+      "n4-59-1"
+    ],
+    "span": "от архитектуры, данных, оптимизатора и диапазона",
+    "exact": false
+  },
+  {
+    "id": "n4-93-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-93-2",
+    "context": [
+      "n4-93-1",
+      "n4-93-2",
+      "n4-95-1",
+      "n4-101-1"
+    ],
+    "span": "эталонный GCC",
+    "exact": false
+  },
+  {
+    "id": "e1-49-1",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "e1-142-2",
+    "context": [
+      "e1-48-1",
+      "e1-49-1",
+      "e1-49-2",
+      "e1-52-1"
+    ],
+    "span": "глубокие алгоритмы",
+    "exact": false
+  },
+  {
+    "id": "e1-61-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-61-2",
+    "context": [
+      "e1-61-1",
+      "e1-61-2",
+      "e1-62-2",
+      "e1-64-1"
+    ],
+    "span": "NLP",
+    "exact": true
+  },
+  {
+    "id": "e1-92-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-92-1",
+    "context": [
+      "e1-91-2",
+      "e1-92-1",
+      "e1-92-2",
+      "e1-96-1"
+    ],
+    "span": "DVM",
+    "exact": true
+  },
+  {
+    "id": "e1-125-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-125-1",
+    "context": [
+      "e1-121-1",
+      "e1-125-1",
+      "e1-129-1",
+      "e1-133-1"
+    ],
+    "span": "В SSD",
+    "exact": false
+  },
+  {
+    "id": "e1-141-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-141-1",
+    "context": [
+      "e1-138-1",
+      "e1-141-1",
+      "e1-141-2",
+      "e1-142-1"
+    ],
+    "span": "маски, выявление определенных людей",
+    "exact": false
+  },
+  {
+    "id": "e2-57-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-57-1",
+    "context": [
+      "e2-55-2",
+      "e2-57-1",
+      "e2-58-1",
+      "e2-58-2"
+    ],
+    "span": "HOTA",
+    "exact": false
+  },
+  {
+    "id": "e3-5-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-5-1",
+    "context": [
+      "e3-2-1",
+      "e3-5-1",
+      "e3-5-2",
+      "e3-6-1"
+    ],
+    "span": "из одного домена в другой",
+    "exact": false
+  },
+  {
+    "id": "e4-26-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-26-1",
+    "context": [
+      "e4-25-2",
+      "e4-26-1",
+      "e4-31-1",
+      "e4-31-2"
+    ],
+    "span": "MaskGIT",
+    "exact": true
+  },
+  {
+    "id": "e7-17-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-17-1",
+    "context": [
+      "e7-15-1",
+      "e7-17-1",
+      "e7-21-1",
+      "e7-22-1"
+    ],
+    "span": "глобального и локального генераторов",
+    "exact": false
+  },
+  {
+    "id": "e7-94-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-94-1",
+    "context": [
+      "e7-90-2",
+      "e7-94-1",
+      "e7-94-2",
+      "e7-95-1"
+    ],
+    "span": "LabelMe",
+    "exact": true
+  },
+  {
+    "id": "n2-8-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-8-1",
+    "context": [
+      "n2-5-2",
+      "n2-8-1",
+      "n2-11-1",
+      "n2-13-1"
+    ],
+    "span": "«среднюю» активацию от разных архитектур",
+    "exact": false
+  },
+  {
+    "id": "n2-81-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-81-2",
+    "context": [
+      "n2-81-1",
+      "n2-81-2",
+      "n2-83-1",
+      "n2-85-1"
+    ],
+    "span": "С картинками",
+    "exact": false
+  },
+  {
+    "id": "n4-107-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-107-1",
+    "context": [
+      "n4-105-2",
+      "n4-107-1",
+      "n4-111-1",
+      "n4-113-1"
+    ],
+    "span": "вычислений на обучение",
+    "exact": false
+  },
+  {
+    "id": "e2-41-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-41-1",
+    "context": [
+      "e2-40-2",
+      "e2-41-1",
+      "e2-41-2",
+      "e2-42-1"
+    ],
+    "span": "высокое разрешение",
+    "exact": false
+  },
+  {
+    "id": "e2-53-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-53-1",
+    "context": [
+      "e2-52-2",
+      "e2-53-1",
+      "e2-54-1",
+      "e2-55-1"
+    ],
+    "span": "Вычисление",
+    "exact": true
+  },
+  {
+    "id": "e3-66-1",
+    "origin": "teacher",
+    "rank": 37,
+    "top": "e3-96-1",
+    "context": [
+      "e3-65-2",
+      "e3-66-1",
+      "e3-68-2",
+      "e3-71-1"
+    ],
+    "span": "разрешение удваивается",
+    "exact": false
+  },
+  {
+    "id": "e4-11-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e4-31-2",
+    "context": [
+      "e4-10-1",
+      "e4-11-1",
+      "e4-14-1",
+      "e4-15-1"
+    ],
+    "span": "увеличивается их количество",
+    "exact": false
+  },
+  {
+    "id": "e4-31-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-31-1",
+    "context": [
+      "e4-26-1",
+      "e4-31-1",
+      "e4-31-2",
+      "e4-39-1"
+    ],
+    "span": "Диффузия",
+    "exact": false
+  },
+  {
+    "id": "e5-7-2",
+    "origin": "teacher",
+    "rank": 13,
+    "top": "e5-65-1",
+    "context": [
+      "e5-7-1",
+      "e5-7-2",
+      "e5-8-1",
+      "e5-10-1"
+    ],
+    "span": "в общее пространство",
+    "exact": false
+  },
+  {
+    "id": "e5-37-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-37-1",
+    "context": [
+      "e5-36-2",
+      "e5-37-1",
+      "e5-38-1",
+      "e5-38-2"
+    ],
+    "span": "1024х1024",
+    "exact": false
+  },
+  {
+    "id": "e5-65-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-65-1",
+    "context": [
+      "e5-64-1",
+      "e5-65-1",
+      "e5-65-2",
+      "e5-66-1"
+    ],
+    "span": "фотографии себя в разном окружении",
+    "exact": false
+  },
+  {
+    "id": "e7-13-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-13-1",
+    "context": [
+      "e7-9-1",
+      "e7-13-1",
+      "e7-14-1",
+      "e7-15-1"
+    ],
+    "span": "2048х1024) и повышает фотореализм",
+    "exact": false
+  },
+  {
+    "id": "e7-14-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-14-1",
+    "context": [
+      "e7-13-1",
+      "e7-14-1",
+      "e7-15-1",
+      "e7-17-1"
+    ],
+    "span": "сверточный входной слой",
+    "exact": false
+  },
+  {
+    "id": "e7-65-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-65-1",
+    "context": [
+      "e7-63-1",
+      "e7-65-1",
+      "e7-65-2",
+      "e7-69-1"
+    ],
+    "span": "ModRes",
+    "exact": true
+  },
+  {
+    "id": "e7-85-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-85-2",
+    "context": [
+      "e7-85-1",
+      "e7-85-2",
+      "e7-90-2",
+      "e7-94-1"
+    ],
+    "span": "получить и обработать низкоуровневые признаки изображения",
+    "exact": false
+  },
+  {
+    "id": "e7-103-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-103-1",
+    "context": [
+      "e7-101-1",
+      "e7-102-2",
+      "e7-103-1",
+      "e7-103-2"
+    ],
+    "span": "объект на фотографию",
+    "exact": false
+  },
+  {
+    "id": "n3-103-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-103-1",
+    "context": [
+      "n3-102-2",
+      "n3-103-1",
+      "n3-103-2",
+      "n3-104-1"
+    ],
+    "span": "маскированное самовнимание",
+    "exact": false
+  },
+  {
+    "id": "n4-14-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-16-2",
+    "context": [
+      "n4-9-1",
+      "n4-14-1",
+      "n4-14-2",
+      "n4-15-1"
+    ],
+    "span": "полезные представления",
+    "exact": false
+  },
+  {
+    "id": "n4-70-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-70-2",
+    "context": [
+      "n4-69-1",
+      "n4-70-2",
+      "n4-74-1",
+      "n4-74-2"
+    ],
+    "span": "При проверке доказательства можно отметить первое неверное равенство",
+    "exact": false
+  },
+  {
+    "id": "n4-113-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-113-1",
+    "context": [
+      "n4-111-1",
+      "n4-113-1",
+      "n4-113-2",
+      "n4-114-2"
+    ],
+    "span": "тесты, симуляции и формальные доказательства",
+    "exact": false
+  },
+  {
+    "id": "e4-48-1",
+    "origin": "teacher",
+    "rank": 8,
+    "top": "e4-31-2",
+    "context": [
+      "e4-46-1",
+      "e4-48-1",
+      "e4-49-1",
+      "e4-50-1"
+    ],
+    "span": "с внутренними представлениями",
+    "exact": false
+  },
+  {
+    "id": "e1-22-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-22-2",
+    "context": [
+      "e1-21-2",
+      "e1-22-2",
+      "e1-23-1",
+      "e1-25-1"
+    ],
+    "span": "сравнить расстояния между первым и вторым ближайшим соседом).\n⚫ b, d",
+    "exact": false
+  },
+  {
+    "id": "e1-141-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-22-2",
+    "context": [
+      "e1-141-1",
+      "e1-141-2",
+      "e1-142-1",
+      "e1-142-2"
+    ],
+    "span": "подсчет, попадание в область",
+    "exact": false
+  },
+  {
+    "id": "e7-99-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-99-1",
+    "context": [
+      "e7-97-1",
+      "e7-99-1",
+      "e7-99-2",
+      "e7-100-1"
+    ],
+    "span": "сложная функция геометрии сцены",
+    "exact": false
+  },
+  {
+    "id": "n1-59-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-59-1",
+    "context": [
+      "n1-57-1",
+      "n1-59-1",
+      "n1-60-1",
+      "n1-68-1"
+    ],
+    "span": "в нужном направлении",
+    "exact": false
+  },
+  {
+    "id": "n1-97-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-98-1",
+    "context": [
+      "n1-96-2",
+      "n1-97-1",
+      "n1-97-2",
+      "n1-98-1"
+    ],
+    "span": "в Adagrad",
+    "exact": false
+  },
+  {
+    "id": "n2-25-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n2-8-1",
+    "context": [
+      "n2-25-1",
+      "n2-25-2",
+      "n2-29-1",
+      "n2-34-1"
+    ],
+    "span": "RBM",
+    "exact": true
+  },
+  {
+    "id": "n3-95-1",
+    "origin": "teacher",
+    "rank": 7,
+    "top": "n3-112-1",
+    "context": [
+      "n3-94-1",
+      "n3-95-1",
+      "n3-96-1",
+      "n3-98-1"
+    ],
+    "span": ".\nЗатем мы выполняем поиск",
+    "exact": false
+  },
+  {
+    "id": "n4-4-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-4-2",
+    "context": [
+      "n4-4-1",
+      "n4-4-2",
+      "n4-5-1",
+      "n4-6-1"
+    ],
+    "span": "из обоих направлений и предыдущих слоёв",
+    "exact": false
+  },
+  {
+    "id": "e1-138-1",
+    "origin": "teacher",
+    "rank": 11,
+    "top": "e1-143-1",
+    "context": [
+      "e1-137-1",
+      "e1-138-1",
+      "e1-141-1",
+      "e1-141-2"
+    ],
+    "span": "RoI Align",
+    "exact": false
+  },
+  {
+    "id": "e3-32-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-32-1",
+    "context": [
+      "e3-28-2",
+      "e3-32-1",
+      "e3-32-2",
+      "e3-33-1"
+    ],
+    "span": "вероятность, что изображение принадлежит к определенному классу",
+    "exact": false
+  },
+  {
+    "id": "e7-4-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-4-1",
+    "context": [
+      "e7-3-1",
+      "e7-4-1",
+      "e7-5-1",
+      "e7-5-2"
+    ],
+    "span": "Нейронный перенос стиля",
+    "exact": false
+  },
+  {
+    "id": "e7-51-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-51-1",
+    "context": [
+      "e7-49-2",
+      "e7-51-1",
+      "e7-51-2",
+      "e7-55-1"
+    ],
+    "span": "CIN",
+    "exact": true
+  },
+  {
+    "id": "n1-15-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-15-1",
+    "context": [
+      "n1-14-1",
+      "n1-15-1",
+      "n1-15-2",
+      "n1-17-1"
+    ],
+    "span": "Системы обработки неструктурированной информации",
+    "exact": false
+  },
+  {
+    "id": "n1-87-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-87-1",
+    "context": [
+      "n1-86-1",
+      "n1-87-1",
+      "n1-88-1",
+      "n1-88-2"
+    ],
+    "span": "оценка чего-то вроде дисперсии стохастического градиента",
+    "exact": false
+  },
+  {
+    "id": "n2-15-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n2-8-1",
+    "context": [
+      "n2-13-2",
+      "n2-15-1",
+      "n2-16-1",
+      "n2-17-1"
+    ],
+    "span": "один бит вместо float",
+    "exact": false
+  },
+  {
+    "id": "n2-61-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n2-8-1",
+    "context": [
+      "n2-61-1",
+      "n2-61-2",
+      "n2-65-1",
+      "n2-65-2"
+    ],
+    "span": "от V1 до V4-V6",
+    "exact": false
+  },
+  {
+    "id": "n3-13-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-13-2",
+    "context": [
+      "n3-13-1",
+      "n3-13-2",
+      "n3-14-1",
+      "n3-16-1"
+    ],
+    "span": "ограничить общую норму",
+    "exact": false
+  },
+  {
+    "id": "n3-28-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-28-1",
+    "context": [
+      "n3-27-2",
+      "n3-28-1",
+      "n3-30-1",
+      "n3-32-1"
+    ],
+    "span": "Józefowicz, Zaremba, Sutskever",
+    "exact": false
+  },
+  {
+    "id": "n3-132-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-132-2",
+    "context": [
+      "n3-132-1",
+      "n3-132-2",
+      "n3-134-1",
+      "n3-136-1"
+    ],
+    "span": "со Swish",
+    "exact": false
+  },
+  {
+    "id": "n4-104-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-104-1",
+    "context": [
+      "n4-101-2",
+      "n4-104-1",
+      "n4-104-2",
+      "n4-105-1"
+    ],
+    "span": "модель предлагает изменение рецепта, запускает эксперимент и сравнивает результаты",
+    "exact": false
+  },
+  {
+    "id": "e1-49-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-49-2",
+    "context": [
+      "e1-49-1",
+      "e1-49-2",
+      "e1-52-1",
+      "e1-52-2"
+    ],
+    "span": "в обработке и генерации изображений",
+    "exact": false
+  },
+  {
+    "id": "e3-27-2",
+    "origin": "teacher",
+    "rank": 14,
+    "top": "e3-79-1",
+    "context": [
+      "e3-27-1",
+      "e3-27-2",
+      "e3-28-1",
+      "e3-28-2"
+    ],
+    "span": "нейросети Inception v3.\nЧем меньше FID",
+    "exact": false
+  },
+  {
+    "id": "e3-41-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-41-1",
+    "context": [
+      "e3-40-1",
+      "e3-41-1",
+      "e3-42-1",
+      "e3-43-1"
+    ],
+    "span": "Коллапс мод",
+    "exact": false
+  },
+  {
+    "id": "e3-65-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-65-2",
+    "context": [
+      "e3-64-1",
+      "e3-65-2",
+      "e3-66-1",
+      "e3-68-2"
+    ],
+    "span": "в генератор",
+    "exact": false
+  },
+  {
+    "id": "e3-99-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-99-2",
+    "context": [
+      "e3-99-1",
+      "e3-99-2",
+      "e3-102-1",
+      "e3-103-1"
+    ],
+    "span": "VQ-VAE",
+    "exact": false
+  },
+  {
+    "id": "e4-21-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-21-2",
+    "context": [
+      "e4-19-2",
+      "e4-21-2",
+      "e4-25-1",
+      "e4-25-2"
+    ],
+    "span": "Квантизация в VQ-VAE",
+    "exact": false
+  },
+  {
+    "id": "e4-31-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-31-2",
+    "context": [
+      "e4-31-1",
+      "e4-31-2",
+      "e4-39-1",
+      "e4-40-1"
+    ],
+    "span": "репрезентативную выборку данных",
+    "exact": false
+  },
+  {
+    "id": "e5-66-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-66-1",
+    "context": [
+      "e5-65-1",
+      "e5-65-2",
+      "e5-66-1",
+      "e5-66-2"
+    ],
+    "span": "на 10 различных картинках с пейзажем, городом, человеком, толпой людей",
+    "exact": false
+  },
+  {
+    "id": "e7-79-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-79-1",
+    "context": [
+      "e7-78-2",
+      "e7-79-1",
+      "e7-83-1",
+      "e7-84-1"
+    ],
+    "span": "в Colab",
+    "exact": false
+  },
+  {
+    "id": "n3-147-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-147-2",
+    "context": [
+      "n3-147-1",
+      "n3-147-2",
+      "n3-148-1",
+      "n3-149-1"
+    ],
+    "span": "RoPE замедляет: задаче нужны абсолютные позиции",
+    "exact": false
+  },
+  {
+    "id": "e1-30-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-30-1",
+    "context": [
+      "e1-29-1",
+      "e1-30-1",
+      "e1-35-1",
+      "e1-37-1"
+    ],
+    "span": "ширина, высота и глубина",
+    "exact": false
+  },
+  {
+    "id": "n3-105-1",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "n3-125-1",
+    "context": [
+      "n3-104-2",
+      "n3-105-1",
+      "n3-105-2",
+      "n3-106-1"
+    ],
+    "span": "запросов 𝑇",
+    "exact": false
+  },
+  {
+    "id": "e5-12-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-12-1",
+    "context": [
+      "e5-10-2",
+      "e5-12-1",
+      "e5-14-1",
+      "e5-14-2"
+    ],
+    "span": "улучшение не поможет",
+    "exact": false
+  },
+  {
+    "id": "n1-76-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-96-2",
+    "context": [
+      "n1-72-1",
+      "n1-76-1",
+      "n1-80-1",
+      "n1-80-2"
+    ],
+    "span": "стохастический градиентный спуск",
+    "exact": false
+  },
+  {
+    "id": "n1-97-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-97-2",
+    "context": [
+      "n1-97-1",
+      "n1-97-2",
+      "n1-98-1",
+      "n1-100-1"
+    ],
+    "span": "привести в соответствие",
+    "exact": false
+  },
+  {
+    "id": "n3-48-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n3-28-1",
+    "context": [
+      "n3-48-1",
+      "n3-48-2",
+      "n3-51-1",
+      "n3-53-1"
+    ],
+    "span": "sequence-to-sequence",
+    "exact": false
+  },
+  {
+    "id": "n3-96-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-96-1",
+    "context": [
+      "n3-95-1",
+      "n3-96-1",
+      "n3-98-1",
+      "n3-98-2"
+    ],
+    "span": "насыщается",
+    "exact": false
+  },
+  {
+    "id": "n4-15-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-15-1",
+    "context": [
+      "n4-14-2",
+      "n4-15-1",
+      "n4-16-1",
+      "n4-16-2"
+    ],
+    "span": "в контекст",
+    "exact": false
+  },
+  {
+    "id": "n4-79-1",
+    "origin": "teacher",
+    "rank": 8,
+    "top": "n4-66-1",
+    "context": [
+      "n4-77-1",
+      "n4-79-1",
+      "n4-79-2",
+      "n4-82-1"
+    ],
+    "span": "В финальном",
+    "exact": false
+  },
+  {
+    "id": "e1-17-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-17-1",
+    "context": [
+      "e1-16-1",
+      "e1-17-1",
+      "e1-17-2",
+      "e1-18-2"
+    ],
+    "span": "производственных процессов",
+    "exact": false
+  },
+  {
+    "id": "e1-40-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-40-1",
+    "context": [
+      "e1-37-1",
+      "e1-40-1",
+      "e1-40-2",
+      "e1-41-1"
+    ],
+    "span": "Общие параметры",
+    "exact": false
+  },
+  {
+    "id": "e1-91-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-91-2",
+    "context": [
+      "e1-90-2",
+      "e1-91-2",
+      "e1-92-1",
+      "e1-92-2"
+    ],
+    "span": "классическую классификацию",
+    "exact": false
+  },
+  {
+    "id": "e2-28-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-28-1",
+    "context": [
+      "e2-27-1",
+      "e2-28-1",
+      "e2-29-1",
+      "e2-33-1"
+    ],
+    "span": "информацию об объектах разных размеров",
+    "exact": false
+  },
+  {
+    "id": "e2-51-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-51-1",
+    "context": [
+      "e2-50-1",
+      "e2-51-1",
+      "e2-51-2",
+      "e2-52-1"
+    ],
+    "span": "Отслеживание объектов",
+    "exact": false
+  },
+  {
+    "id": "e2-51-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-51-2",
+    "context": [
+      "e2-51-1",
+      "e2-51-2",
+      "e2-52-1",
+      "e2-52-2"
+    ],
+    "span": "баундинг боксов и уникальных индексов объектов",
+    "exact": false
+  },
+  {
+    "id": "e3-23-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-23-1",
+    "context": [
+      "e3-22-1",
+      "e3-23-1",
+      "e3-24-1",
+      "e3-25-1"
+    ],
+    "span": "ные классификаторы",
+    "exact": false
+  },
+  {
+    "id": "e3-76-1",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e3-2-1",
+    "context": [
+      "e3-71-1",
+      "e3-76-1",
+      "e3-76-2",
+      "e3-79-1"
+    ],
+    "span": "Убрали aliasing",
+    "exact": false
+  },
+  {
+    "id": "e4-60-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-60-2",
+    "context": [
+      "e4-60-1",
+      "e4-60-2",
+      "e4-62-1",
+      "e4-62-2"
+    ],
+    "span": "Сети",
+    "exact": false
+  },
+  {
+    "id": "e5-10-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-10-2",
+    "context": [
+      "e5-10-1",
+      "e5-10-2",
+      "e5-12-1",
+      "e5-14-1"
+    ],
+    "span": "внимания",
+    "exact": true
+  },
+  {
+    "id": "e5-22-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-22-1",
+    "context": [
+      "e5-21-1",
+      "e5-22-1",
+      "e5-24-1",
+      "e5-24-2"
+    ],
+    "span": "для генерации изображений по тексту",
+    "exact": false
+  },
+  {
+    "id": "e5-49-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-49-1",
+    "context": [
+      "e5-44-1",
+      "e5-49-1",
+      "e5-49-2",
+      "e5-53-1"
+    ],
+    "span": "UNet",
+    "exact": true
+  },
+  {
+    "id": "e5-56-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-56-2",
+    "context": [
+      "e5-56-1",
+      "e5-56-2",
+      "e5-57-1",
+      "e5-57-2"
+    ],
+    "span": "стандартные Transformer blocks",
+    "exact": false
+  },
+  {
+    "id": "e7-78-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-78-2",
+    "context": [
+      "e7-78-1",
+      "e7-78-2",
+      "e7-79-1",
+      "e7-83-1"
+    ],
+    "span": "не гарантирует сохранение краев изображения контента",
+    "exact": false
+  },
+  {
+    "id": "n3-105-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-105-2",
+    "context": [
+      "n3-105-1",
+      "n3-105-2",
+      "n3-106-1",
+      "n3-106-2"
+    ],
+    "span": "запросами",
+    "exact": true
+  },
+  {
+    "id": "n1-114-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-20-1",
+    "context": [
+      "n1-106-2",
+      "n1-110-1",
+      "n1-114-1",
+      "n1-114-2"
+    ],
+    "span": "экспоненциальное среднее в Adam/RMSprop",
+    "exact": false
+  },
+  {
+    "id": "n1-114-2",
+    "origin": "teacher",
+    "rank": 32,
+    "top": "n1-86-1",
+    "context": [
+      "n1-106-2",
+      "n1-110-1",
+      "n1-114-1",
+      "n1-114-2"
+    ],
+    "span": "SGD",
+    "exact": false
+  },
+  {
+    "id": "n2-19-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-19-2",
+    "context": [
+      "n2-19-1",
+      "n2-19-2",
+      "n2-21-1",
+      "n2-22-1"
+    ],
+    "span": "fine-tuning",
+    "exact": false
+  },
+  {
+    "id": "n2-47-1",
+    "origin": "teacher",
+    "rank": 40,
+    "top": "n2-8-1",
+    "context": [
+      "n2-46-2",
+      "n2-47-1",
+      "n2-54-1",
+      "n2-59-1"
+    ],
+    "span": "Weight standardization",
+    "exact": false
+  },
+  {
+    "id": "n4-14-2",
+    "origin": "teacher",
+    "rank": 11,
+    "top": "n4-79-1",
+    "context": [
+      "n4-14-1",
+      "n4-14-2",
+      "n4-15-1",
+      "n4-16-1"
+    ],
+    "span": "генерировать новый текст 7\nПосле предобучения",
+    "exact": false
+  },
+  {
+    "id": "n4-84-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-84-1",
+    "context": [
+      "n4-82-1",
+      "n4-84-1",
+      "n4-84-2",
+      "n4-86-1"
+    ],
+    "span": "вызовов инструментов",
+    "exact": false
+  },
+  {
+    "id": "n4-86-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-86-1",
+    "context": [
+      "n4-84-2",
+      "n4-86-1",
+      "n4-86-2",
+      "n4-87-1"
+    ],
+    "span": "откуда в таблице эксперимента взялся один странный столбец — можно открыть файл",
+    "exact": false
+  },
+  {
+    "id": "e4-40-2",
+    "origin": "teacher",
+    "rank": 9,
+    "top": "e4-31-2",
+    "context": [
+      "e4-40-1",
+      "e4-40-2",
+      "e4-45-2",
+      "e4-46-1"
+    ],
+    "span": "адаптивную нормализацию по группам",
+    "exact": false
+  },
+  {
+    "id": "e4-49-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e4-31-2",
+    "context": [
+      "e4-48-1",
+      "e4-49-1",
+      "e4-50-1",
+      "e4-58-1"
+    ],
+    "span": "эмбеддинга",
+    "exact": false
+  },
+  {
+    "id": "e4-59-2",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e4-31-2",
+    "context": [
+      "e4-59-1",
+      "e4-59-2",
+      "e4-60-1",
+      "e4-60-2"
+    ],
+    "span": "предсказание шума",
+    "exact": false
+  },
+  {
+    "id": "e5-14-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-14-1",
+    "context": [
+      "e5-12-1",
+      "e5-14-1",
+      "e5-14-2",
+      "e5-15-1"
+    ],
+    "span": "Редактирование",
+    "exact": true
+  },
+  {
+    "id": "e5-59-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-59-2",
+    "context": [
+      "e5-59-1",
+      "e5-59-2",
+      "e5-61-1",
+      "e5-61-2"
+    ],
+    "span": "с character consistency",
+    "exact": false
+  },
+  {
+    "id": "e7-8-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-8-1",
+    "context": [
+      "e7-7-1",
+      "e7-8-1",
+      "e7-9-1",
+      "e7-13-1"
+    ],
+    "span": "матрицу предсказаний по одному",
+    "exact": false
+  },
+  {
+    "id": "n1-21-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-21-2",
+    "context": [
+      "n1-21-1",
+      "n1-21-2",
+      "n1-24-1",
+      "n1-28-1"
+    ],
+    "span": "нейроны",
+    "exact": true
+  },
+  {
+    "id": "n2-11-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-11-1",
+    "context": [
+      "n2-8-1",
+      "n2-11-1",
+      "n2-13-1",
+      "n2-13-2"
+    ],
+    "span": "нейроны",
+    "exact": true
+  },
+  {
+    "id": "n2-38-1",
+    "origin": "teacher",
+    "rank": 21,
+    "top": "n2-8-1",
+    "context": [
+      "n2-35-2",
+      "n2-38-1",
+      "n2-38-2",
+      "n2-42-1"
+    ],
+    "span": "нейроны следующего уровня",
+    "exact": false
+  },
+  {
+    "id": "n2-60-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-60-1",
+    "context": [
+      "n2-59-2",
+      "n2-60-1",
+      "n2-60-2",
+      "n2-61-1"
+    ],
+    "span": "«ближних» к сетчатке",
+    "exact": false
+  },
+  {
+    "id": "n3-68-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-68-1",
+    "context": [
+      "n3-67-1",
+      "n3-68-1",
+      "n3-77-1",
+      "n3-87-1"
+    ],
+    "span": "из текстов новостей",
+    "exact": false
+  },
+  {
+    "id": "n3-138-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-138-2",
+    "context": [
+      "n3-138-1",
+      "n3-138-2",
+      "n3-139-1",
+      "n3-139-2"
+    ],
+    "span": "несмежными блоками",
+    "exact": false
+  },
+  {
+    "id": "n4-20-1",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "n4-66-1",
+    "context": [
+      "n4-16-2",
+      "n4-20-1",
+      "n4-21-1",
+      "n4-21-2"
+    ],
+    "span": "на огромном",
+    "exact": false
+  },
+  {
+    "id": "n4-40-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-40-1",
+    "context": [
+      "n4-37-2",
+      "n4-40-1",
+      "n4-40-2",
+      "n4-42-1"
+    ],
+    "span": "масштаб",
+    "exact": false
+  },
+  {
+    "id": "n4-84-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-84-2",
+    "context": [
+      "n4-84-1",
+      "n4-84-2",
+      "n4-86-1",
+      "n4-86-2"
+    ],
+    "span": "лишние попытки",
+    "exact": false
+  },
+  {
+    "id": "e1-20-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-20-1",
+    "context": [
+      "e1-19-1",
+      "e1-20-1",
+      "e1-20-2",
+      "e1-21-1"
+    ],
+    "span": "Классические",
+    "exact": false
+  },
+  {
+    "id": "e1-35-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-35-1",
+    "context": [
+      "e1-30-1",
+      "e1-35-1",
+      "e1-37-1",
+      "e1-40-1"
+    ],
+    "span": "свёртке",
+    "exact": true
+  },
+  {
+    "id": "e1-37-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-37-1",
+    "context": [
+      "e1-35-1",
+      "e1-37-1",
+      "e1-40-1",
+      "e1-40-2"
+    ],
+    "span": "сдвиг (stride) P – число элементов заполнения",
+    "exact": false
+  },
+  {
+    "id": "e1-54-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-54-2",
+    "context": [
+      "e1-54-1",
+      "e1-54-2",
+      "e1-55-2",
+      "e1-56-1"
+    ],
+    "span": "только 10% имеют единственный класс",
+    "exact": false
+  },
+  {
+    "id": "e1-88-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-13-2",
+    "context": [
+      "e1-88-1",
+      "e1-88-2",
+      "e1-90-1",
+      "e1-90-2"
+    ],
+    "span": "Перенос знаний или трансферное обучение",
+    "exact": false
+  },
+  {
+    "id": "e1-90-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-90-1",
+    "context": [
+      "e1-88-2",
+      "e1-90-1",
+      "e1-90-2",
+      "e1-91-2"
+    ],
+    "span": "глубокие нейронные сети со сверточными слоями",
+    "exact": false
+  },
+  {
+    "id": "e1-92-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-92-2",
+    "context": [
+      "e1-92-1",
+      "e1-92-2",
+      "e1-96-1",
+      "e1-104-1"
+    ],
+    "span": "класс, но и место на изображении",
+    "exact": false
+  },
+  {
+    "id": "e1-133-1",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e1-20-2",
+    "context": [
+      "e1-129-1",
+      "e1-133-1",
+      "e1-134-1",
+      "e1-134-2"
+    ],
+    "span": "NMS",
+    "exact": true
+  },
+  {
+    "id": "e4-9-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-9-2",
+    "context": [
+      "e4-8-1",
+      "e4-9-2",
+      "e4-10-1",
+      "e4-11-1"
+    ],
+    "span": "страйдом 𝑃",
+    "exact": false
+  },
+  {
+    "id": "e4-15-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-15-1",
+    "context": [
+      "e4-14-1",
+      "e4-15-1",
+      "e4-16-1",
+      "e4-16-2"
+    ],
+    "span": "авторегрессионно",
+    "exact": false
+  },
+  {
+    "id": "e4-62-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-62-1",
+    "context": [
+      "e4-60-2",
+      "e4-62-1",
+      "e4-62-2",
+      "e4-63-1"
+    ],
+    "span": "нулевой свертки",
+    "exact": false
+  },
+  {
+    "id": "e4-63-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-63-1",
+    "context": [
+      "e4-62-2",
+      "e4-63-1",
+      "e4-63-2",
+      "e4-66-1"
+    ],
+    "span": "LoRA-адаптеры",
+    "exact": false
+  },
+  {
+    "id": "e5-32-2",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e5-24-1",
+    "context": [
+      "e5-32-1",
+      "e5-32-2",
+      "e5-33-1",
+      "e5-34-1"
+    ],
+    "span": "сложно адаптировать к другим задачам",
+    "exact": false
+  },
+  {
+    "id": "e5-42-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-42-1",
+    "context": [
+      "e5-39-1",
+      "e5-42-1",
+      "e5-43-1",
+      "e5-44-1"
+    ],
+    "span": "256х256 пикселей",
+    "exact": false
+  },
+  {
+    "id": "e5-49-2",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e5-24-1",
+    "context": [
+      "e5-49-1",
+      "e5-49-2",
+      "e5-53-1",
+      "e5-56-1"
+    ],
+    "span": "Midjourney",
+    "exact": false
+  },
+  {
+    "id": "e5-66-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-66-2",
+    "context": [
+      "e5-65-1",
+      "e5-65-2",
+      "e5-66-1",
+      "e5-66-2"
+    ],
+    "span": "С помощью каждой из трех диффузионных моделей",
+    "exact": false
+  },
+  {
+    "id": "e7-27-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-27-2",
+    "context": [
+      "e7-25-1",
+      "e7-27-2",
+      "e7-28-1",
+      "e7-30-1"
+    ],
+    "span": "Для каждого пикселя",
+    "exact": false
+  },
+  {
+    "id": "e7-28-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-37-1",
+    "context": [
+      "e7-27-2",
+      "e7-28-1",
+      "e7-30-1",
+      "e7-30-2"
+    ],
+    "span": "с помощью обратной свертки",
+    "exact": false
+  },
+  {
+    "id": "e7-30-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-30-1",
+    "context": [
+      "e7-28-1",
+      "e7-30-1",
+      "e7-30-2",
+      "e7-32-1"
+    ],
+    "span": "с помощью обратной свертки",
+    "exact": false
+  },
+  {
+    "id": "e7-55-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-55-1",
+    "context": [
+      "e7-51-2",
+      "e7-55-1",
+      "e7-58-1",
+      "e7-58-2"
+    ],
+    "span": "точек, линий, кругов… и кривых",
+    "exact": false
+  },
+  {
+    "id": "e7-99-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-99-1",
+    "context": [
+      "e7-99-1",
+      "e7-99-2",
+      "e7-100-1",
+      "e7-100-2"
+    ],
+    "span": "конкретного пикселя",
+    "exact": false
+  },
+  {
+    "id": "e7-100-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-100-1",
+    "context": [
+      "e7-100-1",
+      "e7-100-2",
+      "e7-101-1",
+      "e7-102-2"
+    ],
+    "span": "непрям",
+    "exact": false
+  },
+  {
+    "id": "e7-103-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-103-2",
+    "context": [
+      "e7-101-1",
+      "e7-102-2",
+      "e7-103-1",
+      "e7-103-2"
+    ],
+    "span": "С помощью быстрых сверток Фурье и функций ошибки",
+    "exact": false
+  },
+  {
+    "id": "n4-79-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-79-2",
+    "context": [
+      "n4-79-1",
+      "n4-79-2",
+      "n4-82-1",
+      "n4-84-1"
+    ],
+    "span": "число параметров и объём данных",
+    "exact": false
+  },
+  {
+    "id": "n1-96-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-96-2",
+    "context": [
+      "n1-96-1",
+      "n1-96-2",
+      "n1-97-1",
+      "n1-97-2"
+    ],
+    "span": "𝐺",
+    "exact": false
+  },
+  {
+    "id": "n4-6-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-6-1",
+    "context": [
+      "n4-5-1",
+      "n4-6-1",
+      "n4-7-1",
+      "n4-8-1"
+    ],
+    "span": "В обоих случаях учитель уже сидит внутри исходного текста",
+    "exact": false
+  },
+  {
+    "id": "e1-62-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-62-2",
+    "context": [
+      "e1-61-2",
+      "e1-62-2",
+      "e1-64-1",
+      "e1-66-1"
+    ],
+    "span": "Задачи по разметке",
+    "exact": false
+  },
+  {
+    "id": "e2-55-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e2-55-1",
+    "context": [
+      "e2-55-1",
+      "e2-55-2",
+      "e2-57-1",
+      "e2-58-1"
+    ],
+    "span": "с высокой достоверностью",
+    "exact": false
+  },
+  {
+    "id": "n1-20-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-20-1",
+    "context": [
+      "n1-18-1",
+      "n1-20-1",
+      "n1-20-2",
+      "n1-21-1"
+    ],
+    "span": "аппроксимация и оптимизация функций",
+    "exact": false
+  },
+  {
+    "id": "n3-90-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n3-112-1",
+    "context": [
+      "n3-87-1",
+      "n3-90-1",
+      "n3-91-1",
+      "n3-93-1"
+    ],
+    "span": "слой self-attention",
+    "exact": false
+  },
+  {
+    "id": "n4-104-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-115-2",
+    "context": [
+      "n4-104-1",
+      "n4-104-2",
+      "n4-105-1",
+      "n4-105-2"
+    ],
+    "span": "придумать полезный эксперимент",
+    "exact": false
+  },
+  {
+    "id": "n1-48-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-48-1",
+    "context": [
+      "n1-47-1",
+      "n1-48-1",
+      "n1-48-2",
+      "n1-51-1"
+    ],
+    "span": "ассоциативную память",
+    "exact": false
+  },
+  {
+    "id": "n1-72-1",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "n1-8-2",
+    "context": [
+      "n1-71-1",
+      "n1-72-1",
+      "n1-76-1",
+      "n1-80-1"
+    ],
+    "span": ".\nКонечно, это просто расчёт градиентов",
+    "exact": false
+  },
+  {
+    "id": "n2-5-1",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "n2-8-1",
+    "context": [
+      "n2-4-1",
+      "n2-5-1",
+      "n2-5-2",
+      "n2-8-1"
+    ],
+    "span": "когда начнёт ухудшаться ошибка на валидационном множестве",
+    "exact": false
+  },
+  {
+    "id": "n3-136-2",
+    "origin": "teacher",
+    "rank": 9,
+    "top": "n3-112-1",
+    "context": [
+      "n3-136-1",
+      "n3-136-2",
+      "n3-138-1",
+      "n3-138-2"
+    ],
+    "span": "пропускная способность памяти",
+    "exact": false
+  },
+  {
+    "id": "n4-82-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-82-1",
+    "context": [
+      "n4-79-2",
+      "n4-82-1",
+      "n4-84-1",
+      "n4-84-2"
+    ],
+    "span": "простое budget forcing",
+    "exact": false
+  },
+  {
+    "id": "e1-16-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-16-1",
+    "context": [
+      "e1-15-1",
+      "e1-16-1",
+      "e1-17-1",
+      "e1-17-2"
+    ],
+    "span": "изображение",
+    "exact": false
+  },
+  {
+    "id": "e1-21-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-21-1",
+    "context": [
+      "e1-20-2",
+      "e1-21-1",
+      "e1-21-2",
+      "e1-22-2"
+    ],
+    "span": "вектор определенных параметров",
+    "exact": false
+  },
+  {
+    "id": "e1-48-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-48-1",
+    "context": [
+      "e1-41-1",
+      "e1-48-1",
+      "e1-49-1",
+      "e1-49-2"
+    ],
+    "span": "Основные",
+    "exact": false
+  },
+  {
+    "id": "e1-70-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-70-1",
+    "context": [
+      "e1-68-1",
+      "e1-70-1",
+      "e1-81-1",
+      "e1-83-1"
+    ],
+    "span": "на схожесть",
+    "exact": false
+  },
+  {
+    "id": "e7-7-1",
+    "origin": "teacher",
+    "rank": 16,
+    "top": "e7-4-1",
+    "context": [
+      "e7-6-1",
+      "e7-7-1",
+      "e7-8-1",
+      "e7-9-1"
+    ],
+    "span": "Условная генеративно-состязательная сеть",
+    "exact": false
+  },
+  {
+    "id": "e7-65-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-37-1",
+    "context": [
+      "e7-65-1",
+      "e7-65-2",
+      "e7-69-1",
+      "e7-72-1"
+    ],
+    "span": "style image / color / texture",
+    "exact": false
+  },
+  {
+    "id": "e7-83-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-83-1",
+    "context": [
+      "e7-79-1",
+      "e7-83-1",
+      "e7-84-1",
+      "e7-85-1"
+    ],
+    "span": "исторических зданий",
+    "exact": false
+  },
+  {
+    "id": "e7-94-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-37-1",
+    "context": [
+      "e7-94-1",
+      "e7-94-2",
+      "e7-95-1",
+      "e7-97-1"
+    ],
+    "span": "фотографии от синтетических композиций",
+    "exact": false
+  },
+  {
+    "id": "n3-94-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-94-1",
+    "context": [
+      "n3-93-2",
+      "n3-94-1",
+      "n3-95-1",
+      "n3-96-1"
+    ],
+    "span": "В самовнимании",
+    "exact": false
+  },
+  {
+    "id": "n3-104-2",
+    "origin": "teacher",
+    "rank": 7,
+    "top": "n3-112-1",
+    "context": [
+      "n3-104-1",
+      "n3-104-2",
+      "n3-105-1",
+      "n3-105-2"
+    ],
+    "span": "разные векторы",
+    "exact": false
+  },
+  {
+    "id": "n4-90-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-90-2",
+    "context": [
+      "n4-87-2",
+      "n4-90-2",
+      "n4-93-1",
+      "n4-93-2"
+    ],
+    "span": "запускает проверки",
+    "exact": false
+  },
+  {
+    "id": "e7-37-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e7-7-1",
+    "context": [
+      "e7-33-2",
+      "e7-37-1",
+      "e7-39-1",
+      "e7-49-1"
+    ],
+    "span": "признаки изображения контента",
+    "exact": false
+  },
+  {
+    "id": "e7-30-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-30-2",
+    "context": [
+      "e7-30-1",
+      "e7-30-2",
+      "e7-32-1",
+      "e7-33-1"
+    ],
+    "span": "неравномерное перекрытие",
+    "exact": false
+  },
+  {
+    "id": "e3-22-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-22-1",
+    "context": [
+      "e3-8-1",
+      "e3-22-1",
+      "e3-23-1",
+      "e3-24-1"
+    ],
+    "span": "Расстояние между высокоуровневыми признаками",
+    "exact": false
+  },
+  {
+    "id": "n2-46-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-46-1",
+    "context": [
+      "n2-43-1",
+      "n2-46-1",
+      "n2-46-2",
+      "n2-47-1"
+    ],
+    "span": "обучение направления и длины",
+    "exact": false
+  },
+  {
+    "id": "n3-129-2",
+    "origin": "teacher",
+    "rank": 7,
+    "top": "n3-106-1",
+    "context": [
+      "n3-128-1",
+      "n3-129-2",
+      "n3-131-1",
+      "n3-132-1"
+    ],
+    "span": "PaLM, LLaMA, Mistral",
+    "exact": false
+  },
+  {
+    "id": "n1-60-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n1-8-2",
+    "context": [
+      "n1-59-1",
+      "n1-60-1",
+      "n1-68-1",
+      "n1-68-2"
+    ],
+    "span": "излишнюю “стохастичность",
+    "exact": false
+  },
+  {
+    "id": "e1-20-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e1-21-2",
+    "context": [
+      "e1-20-1",
+      "e1-20-2",
+      "e1-21-1",
+      "e1-21-2"
+    ],
+    "span": "Поиск вне шаблонов",
+    "exact": false
+  },
+  {
+    "id": "n1-8-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-8-2",
+    "context": [
+      "n1-8-1",
+      "n1-8-2",
+      "n1-12-1",
+      "n1-12-2"
+    ],
+    "span": "градиентного спуска",
+    "exact": false
+  },
+  {
+    "id": "e5-14-2",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e5-24-1",
+    "context": [
+      "e5-14-1",
+      "e5-14-2",
+      "e5-15-1",
+      "e5-15-2"
+    ],
+    "span": "аффинных комбинаций (выбирает области) и коррекции деталей",
+    "exact": false
+  },
+  {
+    "id": "n2-90-1",
+    "origin": "teacher",
+    "rank": 16,
+    "top": "n2-34-1",
+    "context": [
+      "n2-88-1",
+      "n2-90-1",
+      "n2-96-1",
+      "n2-97-1"
+    ],
+    "span": "градиенты",
+    "exact": true
+  },
+  {
+    "id": "n4-26-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-26-2",
+    "context": [
+      "n4-26-1",
+      "n4-26-2",
+      "n4-27-1",
+      "n4-31-2"
+    ],
+    "span": "новый условный текст",
+    "exact": false
+  },
+  {
+    "id": "e3-44-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-44-1",
+    "context": [
+      "e3-43-1",
+      "e3-44-1",
+      "e3-44-2",
+      "e3-47-1"
+    ],
+    "span": "фильтры, макияж, изменение части лица",
+    "exact": false
+  },
+  {
+    "id": "e3-87-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-87-1",
+    "context": [
+      "e3-86-2",
+      "e3-87-1",
+      "e3-87-2",
+      "e3-88-1"
+    ],
+    "span": "изображения, текст, аудио",
+    "exact": false
+  },
+  {
+    "id": "e4-46-1",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "e4-31-2",
+    "context": [
+      "e4-45-2",
+      "e4-46-1",
+      "e4-48-1",
+      "e4-49-1"
+    ],
+    "span": "изменение изображения",
+    "exact": false
+  },
+  {
+    "id": "e5-34-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-34-1",
+    "context": [
+      "e5-33-1",
+      "e5-34-1",
+      "e5-34-2",
+      "e5-36-2"
+    ],
+    "span": "выбирается лучшая подпись",
+    "exact": false
+  },
+  {
+    "id": "n4-86-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-86-2",
+    "context": [
+      "n4-86-1",
+      "n4-86-2",
+      "n4-87-1",
+      "n4-87-2"
+    ],
+    "span": "у агента",
+    "exact": false
+  },
+  {
+    "id": "e5-21-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-21-1",
+    "context": [
+      "e5-20-1",
+      "e5-21-1",
+      "e5-22-1",
+      "e5-24-1"
+    ],
+    "span": "объекты могут перекрываться → Нужно визуально оценивать изображение",
+    "exact": false
+  },
+  {
+    "id": "n4-115-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-115-2",
+    "context": [
+      "n4-114-2",
+      "n4-115-2",
+      "n4-116-1",
+      "n4-116-2"
+    ],
+    "span": "порядок работы",
+    "exact": false
+  },
+  {
+    "id": "e3-95-2",
+    "origin": "teacher",
+    "rank": 18,
+    "top": "e3-96-2",
+    "context": [
+      "e3-95-1",
+      "e3-95-2",
+      "e3-96-1",
+      "e3-96-2"
+    ],
+    "span": "KL-дивергенция",
+    "exact": false
+  },
+  {
+    "id": "n2-65-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-65-2",
+    "context": [
+      "n2-65-1",
+      "n2-65-2",
+      "n2-66-1",
+      "n2-66-2"
+    ],
+    "span": "V2 – V5 – V6",
+    "exact": false
+  },
+  {
+    "id": "n2-73-2",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "n2-13-1",
+    "context": [
+      "n2-71-1",
+      "n2-73-2",
+      "n2-74-1",
+      "n2-79-1"
+    ],
+    "span": "по всей картинке",
+    "exact": false
+  },
+  {
+    "id": "n4-69-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n4-104-1",
+    "context": [
+      "n4-66-2",
+      "n4-69-1",
+      "n4-70-2",
+      "n4-74-1"
+    ],
+    "span": "начать гораздо лучше работать",
+    "exact": false
+  },
+  {
+    "id": "n4-87-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-86-2",
+    "context": [
+      "n4-87-1",
+      "n4-87-2",
+      "n4-90-2",
+      "n4-93-1"
+    ],
+    "span": "Инструмент Модель и контекст наблюдение\nОн читает файлы",
+    "exact": false
+  },
+  {
+    "id": "e3-43-1",
+    "origin": "teacher",
+    "rank": 22,
+    "top": "e3-68-2",
+    "context": [
+      "e3-42-1",
+      "e3-43-1",
+      "e3-44-1",
+      "e3-44-2"
+    ],
+    "span": "компромисс между правильностью и разнообразием",
+    "exact": false
+  },
+  {
+    "id": "e3-64-1",
+    "origin": "teacher",
+    "rank": 16,
+    "top": "e3-99-2",
+    "context": [
+      "e3-57-1",
+      "e3-64-1",
+      "e3-65-2",
+      "e3-66-1"
+    ],
+    "span": "правильность",
+    "exact": false
+  },
+  {
+    "id": "e4-62-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-62-2",
+    "context": [
+      "e4-62-1",
+      "e4-62-2",
+      "e4-63-1",
+      "e4-63-2"
+    ],
+    "span": "LoRA-адаптеры",
+    "exact": false
+  },
+  {
+    "id": "n2-35-2",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "n2-15-1",
+    "context": [
+      "n2-35-1",
+      "n2-35-2",
+      "n2-38-1",
+      "n2-38-2"
+    ],
+    "span": "слагаемое 𝑊 h",
+    "exact": false
+  },
+  {
+    "id": "n3-148-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n3-27-1",
+    "context": [
+      "n3-147-2",
+      "n3-148-1",
+      "n3-149-1",
+      "n3-149-2"
+    ],
+    "span": "Идеальная точность",
+    "exact": false
+  },
+  {
+    "id": "n2-3-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-3-1",
+    "context": [
+      "n2-3-1",
+      "n2-4-1",
+      "n2-5-1",
+      "n2-5-2"
+    ],
+    "span": "слагаемое",
+    "exact": true
+  },
+  {
+    "id": "n1-18-1",
+    "origin": "teacher",
+    "rank": 8,
+    "top": "n1-97-2",
+    "context": [
+      "n1-17-1",
+      "n1-18-1",
+      "n1-20-1",
+      "n1-20-2"
+    ],
+    "span": "настоящий мозг и настоящие нейроны",
+    "exact": false
+  },
+  {
+    "id": "n2-4-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-4-1",
+    "context": [
+      "n2-3-1",
+      "n2-4-1",
+      "n2-5-1",
+      "n2-5-2"
+    ],
+    "span": "ещё одно слагаемое в целевую функцию",
+    "exact": false
+  },
+  {
+    "id": "n2-96-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-96-1",
+    "context": [
+      "n2-90-1",
+      "n2-96-1",
+      "n2-97-1",
+      "n2-98-1"
+    ],
+    "span": "свёртки",
+    "exact": true
+  },
+  {
+    "id": "n3-121-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n3-112-1",
+    "context": [
+      "n3-120-1",
+      "n3-121-1",
+      "n3-123-1",
+      "n3-124-1"
+    ],
+    "span": "Синусоиды и выученные позиционные векторы",
+    "exact": false
+  },
+  {
+    "id": "n4-116-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-116-2",
+    "context": [
+      "n4-116-1",
+      "n4-116-2",
+      "n4-117-1",
+      "n4-135-1"
+    ],
+    "span": "записать утверждение и цепочку доводов",
+    "exact": false
+  },
+  {
+    "id": "e1-19-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-19-1",
+    "context": [
+      "e1-18-2",
+      "e1-19-1",
+      "e1-20-1",
+      "e1-20-2"
+    ],
+    "span": "Объекты разных классов",
+    "exact": false
+  },
+  {
+    "id": "e1-21-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-21-2",
+    "context": [
+      "e1-21-1",
+      "e1-21-2",
+      "e1-22-2",
+      "e1-23-1"
+    ],
+    "span": "точки, по которым можно классифицировать изображение",
+    "exact": false
+  },
+  {
+    "id": "e1-29-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-29-1",
+    "context": [
+      "e1-27-1",
+      "e1-29-1",
+      "e1-30-1",
+      "e1-35-1"
+    ],
+    "span": "вертикальные, горизонтальные, наклонные ±45°",
+    "exact": false
+  },
+  {
+    "id": "e2-27-1",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "e2-33-2",
+    "context": [
+      "e2-23-2",
+      "e2-27-1",
+      "e2-28-1",
+      "e2-29-1"
+    ],
+    "span": "Все выходы",
+    "exact": false
+  },
+  {
+    "id": "e2-46-1",
+    "origin": "teacher",
+    "rank": 9,
+    "top": "e2-42-1",
+    "context": [
+      "e2-43-2",
+      "e2-46-1",
+      "e2-46-2",
+      "e2-47-1"
+    ],
+    "span": "соседние пиксели",
+    "exact": false
+  },
+  {
+    "id": "e2-47-1",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "e2-7-1",
+    "context": [
+      "e2-46-2",
+      "e2-47-1",
+      "e2-47-2",
+      "e2-49-1"
+    ],
+    "span": "Евклидово расстояние",
+    "exact": false
+  },
+  {
+    "id": "e2-61-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-61-1",
+    "context": [
+      "e2-60-2",
+      "e2-61-1",
+      "e2-62-1",
+      "e2-62-2"
+    ],
+    "span": "Наличие начинки в шоколадке",
+    "exact": false
+  },
+  {
+    "id": "e3-6-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-6-1",
+    "context": [
+      "e3-5-2",
+      "e3-6-1",
+      "e3-8-1",
+      "e3-22-1"
+    ],
+    "span": "классов\nТаксономия Генеративные",
+    "exact": false
+  },
+  {
+    "id": "e3-44-2",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "e3-96-1",
+    "context": [
+      "e3-44-1",
+      "e3-44-2",
+      "e3-47-1",
+      "e3-48-1"
+    ],
+    "span": "перенос стиля",
+    "exact": false
+  },
+  {
+    "id": "e3-76-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-76-2",
+    "context": [
+      "e3-76-1",
+      "e3-76-2",
+      "e3-79-1",
+      "e3-86-1"
+    ],
+    "span": "пиксели приклеены",
+    "exact": false
+  },
+  {
+    "id": "e7-21-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-21-1",
+    "context": [
+      "e7-17-1",
+      "e7-21-1",
+      "e7-22-1",
+      "e7-24-1"
+    ],
+    "span": "классов",
+    "exact": true
+  },
+  {
+    "id": "e7-51-2",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "e7-4-1",
+    "context": [
+      "e7-51-1",
+      "e7-51-2",
+      "e7-55-1",
+      "e7-58-1"
+    ],
+    "span": "Офлайн нейронный перенос стиля",
+    "exact": false
+  },
+  {
+    "id": "e7-90-2",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e7-4-1",
+    "context": [
+      "e7-85-2",
+      "e7-90-2",
+      "e7-94-1",
+      "e7-94-2"
+    ],
+    "span": "кирпичи, окна",
+    "exact": false
+  },
+  {
+    "id": "n3-102-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-102-2",
+    "context": [
+      "n3-102-1",
+      "n3-102-2",
+      "n3-103-1",
+      "n3-103-2"
+    ],
+    "span": "Удобный взгляд",
+    "exact": false
+  },
+  {
+    "id": "n1-14-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-14-1",
+    "context": [
+      "n1-12-2",
+      "n1-14-1",
+      "n1-15-1",
+      "n1-15-2"
+    ],
+    "span": "Мозг очень хорошо умеет обучаться",
+    "exact": false
+  },
+  {
+    "id": "e3-87-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-87-2",
+    "context": [
+      "e3-87-1",
+      "e3-87-2",
+      "e3-88-1",
+      "e3-88-2"
+    ],
+    "span": "Эффективность",
+    "exact": true
+  },
+  {
+    "id": "n2-23-1",
+    "origin": "teacher",
+    "rank": 23,
+    "top": "n2-38-1",
+    "context": [
+      "n2-22-1",
+      "n2-23-1",
+      "n2-25-1",
+      "n2-25-2"
+    ],
+    "span": "градиентным спуском",
+    "exact": false
+  },
+  {
+    "id": "e2-54-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e2-55-1",
+    "context": [
+      "e2-53-1",
+      "e2-54-1",
+      "e2-55-1",
+      "e2-55-2"
+    ],
+    "span": "с высокой достоверностью",
+    "exact": false
+  },
+  {
+    "id": "n3-18-1",
+    "origin": "teacher",
+    "rank": 34,
+    "top": "n3-112-1",
+    "context": [
+      "n3-16-1",
+      "n3-18-1",
+      "n3-19-1",
+      "n3-22-1"
+    ],
+    "span": "хотим управлять c",
+    "exact": false
+  },
+  {
+    "id": "n3-32-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-32-1",
+    "context": [
+      "n3-30-1",
+      "n3-32-1",
+      "n3-34-1",
+      "n3-34-2"
+    ],
+    "span": "с картинками",
+    "exact": false
+  },
+  {
+    "id": "e1-134-2",
+    "origin": "teacher",
+    "rank": 6,
+    "top": "e1-96-1",
+    "context": [
+      "e1-134-1",
+      "e1-134-2",
+      "e1-135-1",
+      "e1-136-1"
+    ],
+    "span": "RPN баундинг боксы",
+    "exact": false
+  },
+  {
+    "id": "e3-57-1",
+    "origin": "teacher",
+    "rank": 10,
+    "top": "e3-96-1",
+    "context": [
+      "e3-56-2",
+      "e3-57-1",
+      "e3-64-1",
+      "e3-65-2"
+    ],
+    "span": "признаки выходного изображения",
+    "exact": false
+  },
+  {
+    "id": "e5-44-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-44-1",
+    "context": [
+      "e5-43-1",
+      "e5-44-1",
+      "e5-49-1",
+      "e5-49-2"
+    ],
+    "span": "мелкие детали",
+    "exact": false
+  },
+  {
+    "id": "e7-49-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-49-1",
+    "context": [
+      "e7-39-1",
+      "e7-49-1",
+      "e7-49-2",
+      "e7-51-1"
+    ],
+    "span": "входным стилем",
+    "exact": false
+  },
+  {
+    "id": "e7-49-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-49-2",
+    "context": [
+      "e7-49-1",
+      "e7-49-2",
+      "e7-51-1",
+      "e7-51-2"
+    ],
+    "span": "входным стилем",
+    "exact": false
+  },
+  {
+    "id": "e3-86-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e3-96-1",
+    "context": [
+      "e3-79-1",
+      "e3-86-1",
+      "e3-86-2",
+      "e3-87-1"
+    ],
+    "span": "изображений и сигналов от шумов",
+    "exact": false
+  },
+  {
+    "id": "n1-20-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-20-1",
+    "context": [
+      "n1-20-1",
+      "n1-20-2",
+      "n1-21-1",
+      "n1-21-2"
+    ],
+    "span": "функцию ошибки или функцию качества",
+    "exact": false
+  },
+  {
+    "id": "n3-27-2",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "n3-6-1",
+    "context": [
+      "n3-27-1",
+      "n3-27-2",
+      "n3-28-1",
+      "n3-30-1"
+    ],
+    "span": "LSTM работает",
+    "exact": false
+  },
+  {
+    "id": "e2-59-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-59-1",
+    "context": [
+      "e2-58-2",
+      "e2-59-1",
+      "e2-60-1",
+      "e2-60-2"
+    ],
+    "span": "на различных областях, таких как автономное вождение, пешеходы на дорогах и танцы",
+    "exact": false
+  },
+  {
+    "id": "e4-58-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e4-58-1",
+    "context": [
+      "e4-50-1",
+      "e4-58-1",
+      "e4-59-1",
+      "e4-59-2"
+    ],
+    "span": "в CLIP → эмбеддинг последовательности",
+    "exact": false
+  },
+  {
+    "id": "n2-46-2",
+    "origin": "teacher",
+    "rank": 20,
+    "top": "n2-42-2",
+    "context": [
+      "n2-46-1",
+      "n2-46-2",
+      "n2-47-1",
+      "n2-54-1"
+    ],
+    "span": "усредним веса",
+    "exact": false
+  },
+  {
+    "id": "e1-135-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-135-1",
+    "context": [
+      "e1-134-2",
+      "e1-135-1",
+      "e1-136-1",
+      "e1-137-1"
+    ],
+    "span": "Билинейная интерполяция",
+    "exact": false
+  },
+  {
+    "id": "e5-65-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e5-59-2",
+    "context": [
+      "e5-65-1",
+      "e5-65-2",
+      "e5-66-1",
+      "e5-66-2"
+    ],
+    "span": "5 качественных изображений себя, должно сохраняться портретное сходство",
+    "exact": false
+  },
+  {
+    "id": "n1-104-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-104-1",
+    "context": [
+      "n1-103-1",
+      "n1-104-1",
+      "n1-104-2",
+      "n1-106-1"
+    ],
+    "span": "разные алгоритмы",
+    "exact": false
+  },
+  {
+    "id": "e1-96-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-96-1",
+    "context": [
+      "e1-92-2",
+      "e1-96-1",
+      "e1-104-1",
+      "e1-116-1"
+    ],
+    "span": "место на изображении",
+    "exact": false
+  },
+  {
+    "id": "e4-39-1",
+    "origin": "teacher",
+    "rank": 13,
+    "top": "e4-31-2",
+    "context": [
+      "e4-31-2",
+      "e4-39-1",
+      "e4-40-1",
+      "e4-40-2"
+    ],
+    "span": "253 миллиона пар",
+    "exact": false
+  },
+  {
+    "id": "n1-51-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-20-1",
+    "context": [
+      "n1-48-2",
+      "n1-51-1",
+      "n1-52-1",
+      "n1-57-1"
+    ],
+    "span": "с учителем и без",
+    "exact": false
+  },
+  {
+    "id": "e7-84-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-84-1",
+    "context": [
+      "e7-83-1",
+      "e7-84-1",
+      "e7-85-1",
+      "e7-85-2"
+    ],
+    "span": "искаженные текстуры, размытые границы",
+    "exact": false
+  },
+  {
+    "id": "n4-21-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-21-1",
+    "context": [
+      "n4-20-1",
+      "n4-21-1",
+      "n4-21-2",
+      "n4-24-1"
+    ],
+    "span": "задачу логического следования\n«На улице есть животные»",
+    "exact": false
+  },
+  {
+    "id": "n1-34-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-34-1",
+    "context": [
+      "n1-32-1",
+      "n1-34-1",
+      "n1-41-1",
+      "n1-47-1"
+    ],
+    "span": "в перцептроне",
+    "exact": false
+  },
+  {
+    "id": "n3-34-2",
+    "origin": "teacher",
+    "rank": 35,
+    "top": "n3-104-1",
+    "context": [
+      "n3-34-1",
+      "n3-34-2",
+      "n3-48-1",
+      "n3-48-2"
+    ],
+    "span": "В нейросети",
+    "exact": false
+  },
+  {
+    "id": "n3-149-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-149-2",
+    "context": [
+      "n3-147-2",
+      "n3-148-1",
+      "n3-149-1",
+      "n3-149-2"
+    ],
+    "span": "RoPE",
+    "exact": false
+  },
+  {
+    "id": "n4-114-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-114-2",
+    "context": [
+      "n4-113-2",
+      "n4-114-2",
+      "n4-115-2",
+      "n4-116-1"
+    ],
+    "span": "незнакомый алгоритм",
+    "exact": false
+  },
+  {
+    "id": "e2-63-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-63-1",
+    "context": [
+      "e2-62-2",
+      "e2-63-1",
+      "e2-67-1",
+      "e2-69-1"
+    ],
+    "span": "Контроль",
+    "exact": true
+  },
+  {
+    "id": "e5-27-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-27-2",
+    "context": [
+      "e5-24-2",
+      "e5-27-2",
+      "e5-30-1",
+      "e5-30-2"
+    ],
+    "span": "tex2image, image2music и прочее",
+    "exact": false
+  },
+  {
+    "id": "e2-41-2",
+    "origin": "teacher",
+    "rank": 16,
+    "top": "e2-51-1",
+    "context": [
+      "e2-41-1",
+      "e2-41-2",
+      "e2-42-1",
+      "e2-42-2"
+    ],
+    "span": "Линейные камеры",
+    "exact": false
+  },
+  {
+    "id": "e7-32-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-32-1",
+    "context": [
+      "e7-30-2",
+      "e7-32-1",
+      "e7-33-1",
+      "e7-33-2"
+    ],
+    "span": "дерево, радуга, луна земля",
+    "exact": false
+  },
+  {
+    "id": "e1-87-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-87-2",
+    "context": [
+      "e1-87-1",
+      "e1-87-2",
+      "e1-88-1",
+      "e1-88-2"
+    ],
+    "span": "получение результата для конкретной задачи",
+    "exact": false
+  },
+  {
+    "id": "e2-47-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-47-2",
+    "context": [
+      "e2-47-1",
+      "e2-47-2",
+      "e2-49-1",
+      "e2-50-1"
+    ],
+    "span": "корреляцию\nEnd-Point-Error",
+    "exact": false
+  },
+  {
+    "id": "n1-57-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n1-15-1",
+    "context": [
+      "n1-52-1",
+      "n1-57-1",
+      "n1-59-1",
+      "n1-60-1"
+    ],
+    "span": "большой композицией",
+    "exact": false
+  },
+  {
+    "id": "n3-12-1",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "n3-112-1",
+    "context": [
+      "n3-6-2",
+      "n3-12-1",
+      "n3-13-1",
+      "n3-13-2"
+    ],
+    "span": ".\nИ это",
+    "exact": false
+  },
+  {
+    "id": "e1-64-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-64-1",
+    "context": [
+      "e1-62-2",
+      "e1-64-1",
+      "e1-66-1",
+      "e1-67-1"
+    ],
+    "span": "Аугментация",
+    "exact": false
+  },
+  {
+    "id": "n2-66-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-66-2",
+    "context": [
+      "n2-66-1",
+      "n2-66-2",
+      "n2-71-1",
+      "n2-73-2"
+    ],
+    "span": "во второй половине 1980-х",
+    "exact": false
+  },
+  {
+    "id": "n1-88-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-88-2",
+    "context": [
+      "n1-88-1",
+      "n1-88-2",
+      "n1-90-1",
+      "n1-94-1"
+    ],
+    "span": "регион неопределённости",
+    "exact": false
+  },
+  {
+    "id": "e2-62-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e2-60-1",
+    "context": [
+      "e2-61-1",
+      "e2-62-1",
+      "e2-62-2",
+      "e2-63-1"
+    ],
+    "span": "корректный код, дата",
+    "exact": false
+  },
+  {
+    "id": "n2-43-1",
+    "origin": "teacher",
+    "rank": 16,
+    "top": "n2-8-1",
+    "context": [
+      "n2-42-2",
+      "n2-43-1",
+      "n2-46-1",
+      "n2-46-2"
+    ],
+    "span": "нормализация по мини-батчам",
+    "exact": false
+  },
+  {
+    "id": "n3-6-2",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "n3-112-1",
+    "context": [
+      "n3-6-1",
+      "n3-6-2",
+      "n3-12-1",
+      "n3-13-1"
+    ],
+    "span": "какое-нибудь скрытое состояние",
+    "exact": false
+  },
+  {
+    "id": "n3-115-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-115-1",
+    "context": [
+      "n3-112-2",
+      "n3-115-1",
+      "n3-120-1",
+      "n3-121-1"
+    ],
+    "span": "складывают с вложениями токенов",
+    "exact": false
+  },
+  {
+    "id": "n4-40-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-40-2",
+    "context": [
+      "n4-40-1",
+      "n4-40-2",
+      "n4-42-1",
+      "n4-42-2"
+    ],
+    "span": "измерения",
+    "exact": true
+  },
+  {
+    "id": "n3-134-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-134-1",
+    "context": [
+      "n3-132-2",
+      "n3-134-1",
+      "n3-136-1",
+      "n3-136-2"
+    ],
+    "span": "приближение",
+    "exact": true
+  },
+  {
+    "id": "n1-86-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-86-1",
+    "context": [
+      "n1-80-2",
+      "n1-86-1",
+      "n1-87-1",
+      "n1-88-1"
+    ],
+    "span": "оценка",
+    "exact": true
+  },
+  {
+    "id": "e3-8-1",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "e3-42-1",
+    "context": [
+      "e3-6-1",
+      "e3-8-1",
+      "e3-22-1",
+      "e3-23-1"
+    ],
+    "span": "Неявная плотность",
+    "exact": false
+  },
+  {
+    "id": "e3-86-2",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "e3-5-2",
+    "context": [
+      "e3-86-1",
+      "e3-86-2",
+      "e3-87-1",
+      "e3-87-2"
+    ],
+    "span": "Сжатие данных",
+    "exact": false
+  },
+  {
+    "id": "e7-5-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-5-2",
+    "context": [
+      "e7-5-1",
+      "e7-5-2",
+      "e7-6-1",
+      "e7-7-1"
+    ],
+    "span": "Трансляция изображения",
+    "exact": false
+  },
+  {
+    "id": "e7-95-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-95-1",
+    "context": [
+      "e7-94-2",
+      "e7-95-1",
+      "e7-97-1",
+      "e7-99-1"
+    ],
+    "span": "Метод соединения двух изображений",
+    "exact": false
+  },
+  {
+    "id": "n4-42-2",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n4-104-1",
+    "context": [
+      "n4-42-1",
+      "n4-42-2",
+      "n4-47-1",
+      "n4-47-2"
+    ],
+    "span": "уменьшить 𝑁 и увеличить",
+    "exact": false
+  },
+  {
+    "id": "n4-24-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n4-104-1",
+    "context": [
+      "n4-24-1",
+      "n4-24-2",
+      "n4-25-1",
+      "n4-25-2"
+    ],
+    "span": "few-shot learning",
+    "exact": false
+  },
+  {
+    "id": "n4-61-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-61-1",
+    "context": [
+      "n4-59-1",
+      "n4-61-1",
+      "n4-66-1",
+      "n4-66-2"
+    ],
+    "span": "self-consistency",
+    "exact": false
+  },
+  {
+    "id": "e3-25-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e3-25-2",
+    "context": [
+      "e3-25-1",
+      "e3-25-2",
+      "e3-26-1",
+      "e3-27-1"
+    ],
+    "span": "среднее и ковариация",
+    "exact": false
+  },
+  {
+    "id": "e4-8-1",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "e4-62-2",
+    "context": [
+      "e4-4-2",
+      "e4-8-1",
+      "e4-9-2",
+      "e4-10-1"
+    ],
+    "span": "части изображения (патчи",
+    "exact": false
+  },
+  {
+    "id": "n1-47-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-47-1",
+    "context": [
+      "n1-41-1",
+      "n1-47-1",
+      "n1-48-1",
+      "n1-48-2"
+    ],
+    "span": "подбором параметров",
+    "exact": false
+  },
+  {
+    "id": "n3-77-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-77-1",
+    "context": [
+      "n3-68-1",
+      "n3-77-1",
+      "n3-87-1",
+      "n3-90-1"
+    ],
+    "span": "однозначный кусок картинки",
+    "exact": false
+  },
+  {
+    "id": "n2-38-2",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "n2-8-1",
+    "context": [
+      "n2-38-1",
+      "n2-38-2",
+      "n2-42-1",
+      "n2-42-2"
+    ],
+    "span": "внутренний сдвиг переменных",
+    "exact": false
+  },
+  {
+    "id": "n4-21-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-21-2",
+    "context": [
+      "n4-21-1",
+      "n4-21-2",
+      "n4-24-1",
+      "n4-24-2"
+    ],
+    "span": "«Следование»",
+    "exact": false
+  },
+  {
+    "id": "n2-22-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-22-1",
+    "context": [
+      "n2-21-1",
+      "n2-22-1",
+      "n2-23-1",
+      "n2-25-1"
+    ],
+    "span": "дообучать градиентным спуском",
+    "exact": false
+  },
+  {
+    "id": "n1-15-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-15-2",
+    "context": [
+      "n1-15-1",
+      "n1-15-2",
+      "n1-17-1",
+      "n1-18-1"
+    ],
+    "span": "много десятилетий",
+    "exact": false
+  },
+  {
+    "id": "e1-60-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-60-1",
+    "context": [
+      "e1-59-1",
+      "e1-60-1",
+      "e1-61-1",
+      "e1-61-2"
+    ],
+    "span": "в общем доступе нет",
+    "exact": false
+  },
+  {
+    "id": "e2-46-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e2-46-2",
+    "context": [
+      "e2-46-1",
+      "e2-46-2",
+      "e2-47-1",
+      "e2-47-2"
+    ],
+    "span": "берем производные",
+    "exact": false
+  },
+  {
+    "id": "e4-19-2",
+    "origin": "teacher",
+    "rank": 14,
+    "top": "e4-31-2",
+    "context": [
+      "e4-16-2",
+      "e4-19-2",
+      "e4-21-2",
+      "e4-25-1"
+    ],
+    "span": "GPT",
+    "exact": false
+  },
+  {
+    "id": "n3-14-1",
+    "origin": "teacher",
+    "rank": 12,
+    "top": "n3-112-1",
+    "context": [
+      "n3-13-2",
+      "n3-14-1",
+      "n3-16-1",
+      "n3-18-1"
+    ],
+    "span": "общую норму",
+    "exact": false
+  },
+  {
+    "id": "n3-53-2",
+    "origin": "teacher",
+    "rank": 3,
+    "top": "n3-112-1",
+    "context": [
+      "n3-53-1",
+      "n3-53-2",
+      "n3-54-1",
+      "n3-54-2"
+    ],
+    "span": "число исправлений между выходом и правильным ответом",
+    "exact": false
+  },
+  {
+    "id": "e7-63-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-63-1",
+    "context": [
+      "e7-58-2",
+      "e7-63-1",
+      "e7-65-1",
+      "e7-65-2"
+    ],
+    "span": "зебра 𝑊 σ",
+    "exact": false
+  },
+  {
+    "id": "n1-48-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-48-2",
+    "context": [
+      "n1-48-1",
+      "n1-48-2",
+      "n1-51-1",
+      "n1-52-1"
+    ],
+    "span": "временных свойств сигналов",
+    "exact": false
+  },
+  {
+    "id": "n3-106-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-106-2",
+    "context": [
+      "n3-106-1",
+      "n3-106-2",
+      "n3-111-1",
+      "n3-112-1"
+    ],
+    "span": "ключи и значения префикса",
+    "exact": false
+  },
+  {
+    "id": "n4-9-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-9-1",
+    "context": [
+      "n4-8-1",
+      "n4-9-1",
+      "n4-14-1",
+      "n4-14-2"
+    ],
+    "span": "electrodynamics → electro ##dynamics",
+    "exact": false
+  },
+  {
+    "id": "n1-104-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n1-104-2",
+    "context": [
+      "n1-104-1",
+      "n1-104-2",
+      "n1-106-1",
+      "n1-106-2"
+    ],
+    "span": "практика",
+    "exact": true
+  },
+  {
+    "id": "n2-34-1",
+    "origin": "teacher",
+    "rank": 4,
+    "top": "n2-4-1",
+    "context": [
+      "n2-29-1",
+      "n2-34-1",
+      "n2-35-1",
+      "n2-35-2"
+    ],
+    "span": "производная близка к нулю",
+    "exact": false
+  },
+  {
+    "id": "n2-117-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-117-1",
+    "context": [
+      "n2-96-1",
+      "n2-97-1",
+      "n2-98-1",
+      "n2-117-1"
+    ],
+    "span": "как можно позже",
+    "exact": false
+  },
+  {
+    "id": "n2-16-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-16-1",
+    "context": [
+      "n2-15-1",
+      "n2-16-1",
+      "n2-17-1",
+      "n2-19-1"
+    ],
+    "span": "dropout",
+    "exact": false
+  },
+  {
+    "id": "n3-67-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n3-67-1",
+    "context": [
+      "n3-57-1",
+      "n3-67-1",
+      "n3-68-1",
+      "n3-77-1"
+    ],
+    "span": "слова",
+    "exact": true
+  },
+  {
+    "id": "e1-23-1",
+    "origin": "teacher",
+    "rank": 13,
+    "top": "e1-96-1",
+    "context": [
+      "e1-22-2",
+      "e1-23-1",
+      "e1-25-1",
+      "e1-25-2"
+    ],
+    "span": "Отсортировать точки по уверенности",
+    "exact": false
+  },
+  {
+    "id": "n3-22-1",
+    "origin": "teacher",
+    "rank": 36,
+    "top": "n3-149-1",
+    "context": [
+      "n3-19-1",
+      "n3-22-1",
+      "n3-25-1",
+      "n3-27-1"
+    ],
+    "span": "гейты",
+    "exact": true
+  },
+  {
+    "id": "n3-51-1",
+    "origin": "teacher",
+    "rank": 5,
+    "top": "n3-112-1",
+    "context": [
+      "n3-48-2",
+      "n3-51-1",
+      "n3-53-1",
+      "n3-53-2"
+    ],
+    "span": "параллельных переводов",
+    "exact": false
+  },
+  {
+    "id": "e1-116-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e1-116-1",
+    "context": [
+      "e1-104-1",
+      "e1-116-1",
+      "e1-120-1",
+      "e1-120-2"
+    ],
+    "span": "якоря\nYOLOv4",
+    "exact": false
+  },
+  {
+    "id": "e7-39-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e7-39-1",
+    "context": [
+      "e7-37-1",
+      "e7-39-1",
+      "e7-49-1",
+      "e7-49-2"
+    ],
+    "span": "случайным шумом",
+    "exact": false
+  },
+  {
+    "id": "n4-37-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n4-37-2",
+    "context": [
+      "n4-37-1",
+      "n4-37-2",
+      "n4-40-1",
+      "n4-40-2"
+    ],
+    "span": "степенного",
+    "exact": false
+  },
+  {
+    "id": "n2-59-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-59-2",
+    "context": [
+      "n2-59-1",
+      "n2-59-2",
+      "n2-60-1",
+      "n2-60-2"
+    ],
+    "span": "до середины XX века",
+    "exact": false
+  },
+  {
+    "id": "e5-34-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e5-34-2",
+    "context": [
+      "e5-34-1",
+      "e5-34-2",
+      "e5-36-2",
+      "e5-37-1"
+    ],
+    "span": "лучшая подпись",
+    "exact": false
+  },
+  {
+    "id": "n2-60-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "n2-60-2",
+    "context": [
+      "n2-60-1",
+      "n2-60-2",
+      "n2-61-1",
+      "n2-61-2"
+    ],
+    "span": "Хьюбел и Визель",
+    "exact": false
+  },
+  {
+    "id": "e6-31-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-31-1",
+    "context": [
+      "e6-28-1",
+      "e6-31-1",
+      "e6-31-2",
+      "e6-33-1"
+    ],
+    "span": "CLIPScore",
+    "exact": true
+  },
+  {
+    "id": "e6-31-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-31-2",
+    "context": [
+      "e6-31-1",
+      "e6-31-2",
+      "e6-33-1",
+      "e6-33-2"
+    ],
+    "span": "Pick-a-Pic",
+    "exact": true
+  },
+  {
+    "id": "e6-43-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-43-1",
+    "context": [
+      "e6-33-2",
+      "e6-43-1",
+      "e6-46-1",
+      "e6-46-2"
+    ],
+    "span": "StyleGAN",
+    "exact": true
+  },
+  {
+    "id": "e6-46-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-46-1",
+    "context": [
+      "e6-43-1",
+      "e6-46-1",
+      "e6-46-2",
+      "e6-52-2"
+    ],
+    "span": "FID и IS",
+    "exact": false
+  },
+  {
+    "id": "e6-46-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-46-2",
+    "context": [
+      "e6-46-1",
+      "e6-46-2",
+      "e6-52-2",
+      "e6-53-1"
+    ],
+    "span": "CLIPscore и ImageReward",
+    "exact": false
+  },
+  {
+    "id": "e6-52-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-52-2",
+    "context": [
+      "e6-46-2",
+      "e6-52-2",
+      "e6-53-1",
+      "e6-55-1"
+    ],
+    "span": "Semantic3D, SUN RGB-D",
+    "exact": false
+  },
+  {
+    "id": "e6-22-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-22-1",
+    "context": [
+      "e6-19-1",
+      "e6-22-1",
+      "e6-24-1",
+      "e6-28-1"
+    ],
+    "span": "Индекс структурного сходства",
+    "exact": false
+  },
+  {
+    "id": "e6-19-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-19-1",
+    "context": [
+      "e6-19-1",
+      "e6-22-1",
+      "e6-24-1",
+      "e6-28-1"
+    ],
+    "span": "LSTM",
+    "exact": true
+  },
+  {
+    "id": "e6-28-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-28-1",
+    "context": [
+      "e6-24-1",
+      "e6-28-1",
+      "e6-31-1",
+      "e6-31-2"
+    ],
+    "span": "CLIP",
+    "exact": true
+  },
+  {
+    "id": "e6-53-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-53-1",
+    "context": [
+      "e6-52-2",
+      "e6-53-1",
+      "e6-55-1",
+      "e6-68-1"
+    ],
+    "span": "Time-of-flight",
+    "exact": true
+  },
+  {
+    "id": "e6-33-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-33-1",
+    "context": [
+      "e6-31-2",
+      "e6-33-1",
+      "e6-33-2",
+      "e6-43-1"
+    ],
+    "span": "DiffusionDB",
+    "exact": true
+  },
+  {
+    "id": "e6-68-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-68-1",
+    "context": [
+      "e6-52-2",
+      "e6-53-1",
+      "e6-55-1",
+      "e6-68-1"
+    ],
+    "span": "color-mixture flow",
+    "exact": false
+  },
+  {
+    "id": "e6-55-1",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-55-1",
+    "context": [
+      "e6-52-2",
+      "e6-53-1",
+      "e6-55-1",
+      "e6-68-1"
+    ],
+    "span": "MS Kinect",
+    "exact": false
+  },
+  {
+    "id": "e6-24-1",
+    "origin": "teacher",
+    "rank": 2,
+    "top": "e6-46-2",
+    "context": [
+      "e6-22-1",
+      "e6-24-1",
+      "e6-28-1",
+      "e6-31-1"
+    ],
+    "span": "соответствие промпту, реализм, эстетика, композиция, отсутствие артефактов",
+    "exact": false
+  },
+  {
+    "id": "e6-33-2",
+    "origin": "teacher",
+    "rank": 1,
+    "top": "e6-33-2",
+    "context": [
+      "e6-33-1",
+      "e6-33-2",
+      "e6-43-1",
+      "e6-46-1"
+    ],
+    "span": "text-to-image",
+    "exact": false
+  }
+]

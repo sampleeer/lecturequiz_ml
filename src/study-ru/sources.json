@@ -1,0 +1,28 @@
+{
+  "lectures": {
+    "n1": {
+      "title": "Введение в глубокое обучение",
+      "course": "Николенко",
+      "number": 1,
+      "file": "01_intro_fab7b4c814.pdf",
+      "pages": 115,
+      "sha256": "3c6cafd82503510f50cf36b4c33bacc0b0f8b972538a941a8963b2d5ac73dec9"
+    },
+    "n3": {
+      "title": "Трансформеры",
+      "course": "Николенко",
+      "number": 3,
+      "file": "03_transformers_web_4ec719b43f.pdf",
+      "pages": 150,
+      "sha256": "fd591843521bc730f575f75dd0404ebbf38d1e398b62abba961dc088cb66a469"
+    },
+    "e1": {
+      "title": "Классификация и детекция",
+      "course": "Ефимова",
+      "number": 1,
+      "file": "01_cnn_classification_detection.pdf",
+      "pages": 144,
+      "sha256": "42ffa57a0b76c46fc2af202940f4b2a6b6ecf2eab99c9170c5ad2c284fda0a8f"
+    }
+  }
+}

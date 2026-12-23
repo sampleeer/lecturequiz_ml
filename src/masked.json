@@ -1,0 +1,162 @@
+[
+  {
+    "method": "rag",
+    "seconds": 1.25,
+    "question": "Какая архитектура или метод совместно использует [X] и Нестерова – N[X]?",
+    "options": [
+      "Adam",
+      "SGD",
+      "RMSProp",
+      "AdaGrad"
+    ],
+    "lecture": 1,
+    "page": 101,
+    "source": "АДАПТИВНЫЕ МЕТОДЫ ГРАДИЕНТНОГО СПУСКА • А ещё можно совместить Adam и Нестерова – Nadam (Dozat, 2016) 32",
+    "errors": [
+      "leak"
+    ]
+  },
+  {
+    "method": "rag",
+    "seconds": 0.97,
+    "question": "Какая архитектура использует остаточное обучение?",
+    "options": [
+      "ResNet",
+      "AlexNet",
+      "VGG",
+      "Inception"
+    ],
+    "lecture": 2,
+    "page": 90,
+    "source": "RESNET • Остаточное обучение (residual learning): давайте обучим разности между очередным уровнем и предыдущим. • Тогда градиенты смогут беспрепятственно проходить куда надо. • Функция, реализуемая остаточным блоком, выглядит как y(𝑘) = 𝐹 (x(𝑘) ) + x(𝑘) , где x(𝑘) — входной вектор слоя 𝑘, 𝐹 (𝑥) — функция, которую вычисляет слой нейронов, а y(𝑘) — выход остаточного блока, который потом станет входом следующего слоя x(𝑘+1) . • И градиент будет проходить через этот блок беспрепятственно и не будет затухать: 𝜕y(𝑘) 𝜕𝐹 (x(𝑘) ) =1+ . (𝑘) 𝜕x 𝜕x(𝑘) 25",
+    "errors": []
+  },
+  {
+    "method": "rag",
+    "seconds": 0.67,
+    "question": "Какая архитектура использует метод [X]?",
+    "options": [
+      "LSTM",
+      "CNN",
+      "Transformer",
+      "MLP"
+    ],
+    "lecture": 3,
+    "page": 20,
+    "source": "LSTM • LSTM (long short-term memory). “Ванильный” LSTM: c𝑡 – состояние ячейки памяти, h𝑡 – скрытое состояние. • Input gate и forget gate определяют, надо ли менять c𝑡 на нового кандидата в состояния ячейки. 9",
+    "errors": [
+      "leak"
+    ]
+  },
+  {
+    "method": "rag",
+    "seconds": 1.1,
+    "question": "Какая архитектура и GPT: ЧЕМУ УЧИМ ТРАНСФОРМЕР?",
+    "options": [
+      "BERT",
+      "GPT",
+      "GPT-2",
+      "GPT-3"
+    ],
+    "lecture": 4,
+    "page": 25,
+    "source": "BERT И GPT: ЧЕМУ УЧИМ ТРАНСФОРМЕР? • BERT: двунаправленный энкодер, восстановление маскированных токенов — удобен для понимания и представления текста • GPT: причинная маска, предсказание следующего токена — удобен для последовательной генерации • Архитектура внимания и целевая функция определяют, какую информацию можно использовать • При генерации GPT повторяет одну и ту же операцию: предсказывает токен и дописывает его к контексту 13",
+    "errors": [
+      "leak"
+    ]
+  },
+  {
+    "method": "rag",
+    "seconds": 1.07,
+    "question": "Какая архитектура использует метод [X] для оценки качества?",
+    "options": [
+      "GRPO",
+      "DPO",
+      "SFT",
+      "PPO"
+    ],
+    "lecture": 4,
+    "page": 77,
+    "source": "GRPO: СРАВНИВАЕМ ПОПЫТКИ НА ОДНОЙ ЗАДАЧЕ • Для запроса 𝑥 генерируем группу ответов, получаем награды 𝑟1 , … , 𝑟𝐺 и сравниваем каждую попытку с другими: ̂ = 𝑟𝑖 − mean(𝑟1 , … , 𝑟𝐺 ) 𝐴 𝑖 std(𝑟1 , … , 𝑟𝐺 ) + 𝜀 • У попыток с наградой выше средней увеличиваем вероятность, у остальных уменьшаем — в GRPO обновление ограничивают клиппингом отношения вероятностей и штрафом за отклонение от опорной модели • Среднюю награду оцениваем внутри группы, поэтому отдельная модель ценности не нужна, но если все ответы одинаково хороши или плохи, группы почти нечему научить модель 65",
+    "errors": [
+      "leak"
+    ]
+  },
+  {
+    "method": "rag",
+    "seconds": 0.76,
+    "question": "Какая архитектура используется в Single-Shot Multibox Detector?",
+    "options": [
+      "SSD",
+      "YOLO",
+      "R-CNN",
+      "RetinaNet"
+    ],
+    "lecture": 5,
+    "page": 124,
+    "source": "Название данного слайдаDetector) (2/2) SSD (Single-Shot Multibox • Для каждой ячейки каждой карты признаки предсказываем баундинг боксы Чем раньше карта признаков, тем мельче объекты предсказываем 1 2 Liu W. et al. Ssd: Single shot multibox detector //European conference on computer vision. – Springer, Cham, 2016. – С. 21-37.",
+    "errors": []
+  },
+  {
+    "method": "rag",
+    "seconds": 1.19,
+    "question": "Какая архитектура U-Net предсказывает следующий токен?",
+    "options": [
+      "3D U-Net",
+      "AlexNet",
+      "ViT",
+      "ResNet"
+    ],
+    "lecture": 6,
+    "page": 23,
+    "source": "Название данного Семейство U-Net слайда • 3D U-Net (2016) – расширение на 3D-свёртки (медицина, видео), используется для volumetric segmentation (MRI, CT) • U-Net++ (2018) – уменьшает разрыв семантики между кодировщиком и декодировщиком, часто даёт прирост качества без кардинального усложнения • Attention U-Net (2018) – подавляет нерелевантные признаки, особенно полезен при малых выборках и шумных медицинских изображениях • nnU-Net (2019) – AutoML-подход к U-Net, автоматически адаптирует: глубину, размер патча, нормализацию, аугментации, baseline в медицинской сегментации • Transformer U-Net (TransUNet / Swin-UNet) • U-Net для диффузии (2020) 2 3 Oktay O. et al. Attention u-net: Learning where to look for the pancreas //arXiv preprint arXiv:1804.03999. – 2018. Isensee F. et al. nnu-net: Self-adapting framework for u-net-based medical image segmentation //arXiv preprint arXiv:1809.10486. – 2018.",
+    "errors": []
+  },
+  {
+    "method": "rag",
+    "seconds": 1.01,
+    "question": "Какой метод [X] используется для обучения текстово-изображенийационной модели?",
+    "options": [
+      "DreamBooth",
+      "GLIDE",
+      "CLIP",
+      "BLIP"
+    ],
+    "lecture": 8,
+    "page": 60,
+    "source": "Название данного слайда DreamBooth • DreamBooth — метод дообучения диффузионной модели, позволяющий ей выучить конкретный визуальный объект, при этом сохраняя способность понимать общий класс этого объекта. Что происходит на каждом шаге обучения: • Выбирается instance-image и class-image • Оба шумятся (как в обычной диффузии) - Ограниченная выразительность - Плохо работает для сложных объектов • Подаются в U-Net с соответствующим текстом (“An image of a Bobik dog\") • U-Net предсказывает шум • Считается 2 MSE-ошибки, и суммируются • Обновляются веса • Достаточно 3-20 изображений объекта! 6 0 Ruiz N. et al. Dreambooth: Fine tuning text-to-image diffusion models for subject-driven generation //Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. – 2023. – С. 22500-22510.",
+    "errors": [
+      "leak"
+    ]
+  },
+  {
+    "method": "rag",
+    "seconds": 1.15,
+    "question": "Какая архитектура улучшает датасет автоматически?",
+    "options": [
+      "BLIP",
+      "StyleCLIP",
+      "GLIDE",
+      "DreamBooth"
+    ],
+    "lecture": 9,
+    "page": 34,
+    "source": "BLIP (Bootstrapped Language-Image Pretraining) ● Обработка изображений и создания текстовых описаний к ним ○ ● ● ● ● image captioning, visual question answering, image-text retrieval, text-conditioned generation Модель обучается на парах \"изображение-текст\" 2 нейросети: кодировщик изображений, ViT претренированный на ImageNet, кодировщик текста, BERT-base Дообучение на COCO, Visual Genome, Conceptual Captions, Conceptual 12M, SBU captions, LAION Caption Bootstrapping = BLIP улучшает датасет автоматически. ○ модель генерирует synthetic caption для изображения ○ сравнивается с исходной подписью ○ выбирается лучшая подпись В результате формируется более чистый датасет для обучения ● Функции ошибки: ○ ○ ○ ● Image-Text Contrastive Loss (ITC) Image-Text Matching Loss (ITM) Language Modeling Loss (LM) Captioning and Filtering (CapFilt) для контрастного обучения Li J. et al. Blip: Bootstrapping language-image pre-training for unified vision-language understanding and generation //International conference on machine learning. – PMLR, 2022. – С. 12888-12900. https://github.com/salesforce/BLIP",
+    "errors": []
+  },
+  {
+    "method": "rag",
+    "seconds": 1.2,
+    "question": "Какой метод сохраняет цикл между исходным изображением и преобразованным изображением?",
+    "options": [
+      "CycleGAN",
+      "StyleGAN",
+      "BigGAN",
+      "DDPM"
+    ],
+    "lecture": 11,
+    "page": 78,
+    "source": "Название данного слайда Выводы • С помощью нейронных сетей можно перенести художественный стиль, иногда частично сохранив объект на изображении • За счет использования ошибок стиля и контента достигается баланс между сохранением исходного содержания изображения и его стилизацией • Классический метод не гарантирует сохранение краев изображения контента и иногда сильно искажает содержащиеся на них объекты, что решено в модификациях • Существует много методов переноса стиля: онлайн-офлайн, по модели на стиль или одна, реалистичные-художественный и прочие • CycleGAN сохраняет цикл, учитывая качество преобразования изображений: 𝐴 → 𝐵 → 𝐴 и 𝐵 → 𝐴 → 𝐵 • Вариации метода переноса стиля делятся на типы в зависимости от онлайн или офлайн переносится стиль, количество моделей на стиль, сохраняется ли реалистичность и прочее • Пример CycleGAN https://github.com/Lornatang/CycleGAN-PyTorch/blob/master/train.py • Реализация CycleGAN https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix 7 8",
+    "errors": []
+  }
+]

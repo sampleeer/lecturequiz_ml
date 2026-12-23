@@ -1,0 +1,14 @@
+{
+  "n1-26": "[{\"error\":\"XNOR\",\"answer\":\"XNOR\"},{\"error\":\"XOR with noise\",\"answer\":\"XOR with noise\"},{\"error\":\"NAND with delay\",\"answer\":\"NAND with delay\"}]",
+  "n1-37": "[{\"error\":\"Сигмоида с нулевым сдвигом\",\"answer\":\"Sigmoid\"},{\"error\":\"Гиперболический тангенс\",\"answer\":\"Tanh\"},{\"error\":\"Линейная функция с порогом\",\"answer\":\"Linear\"}]",
+  "n1-68": "[{\"error\":\"наблюдение за обратным проходом\",\"answer\":\"reverse pass\"},{\"error\":\"вычисление по слоям\",\"answer\":\"layer-wise update\"},{\"error\":\"обратный проход по данным\",\"answer\":\"data backward\"}]",
+  "n1-90": "[{\"error\":\"неправильная интерпретация градиента\",\"answer\":\"Adagrad\"},{\"error\":\"смешение с оптимизацией по времени\",\"answer\":\"Nesterov\"},{\"error\":\"ошибочное применение инерции\",\"answer\":\"RMSprop\"}]",
+  "n1-95": "[{\"error\":\"неправильное понимание динамики скорости\",\"answer\":\"RMSProp\"},{\"error\":\"смешение с алгоритмом, использующим скользящее среднее\",\"answer\":\"Adam\"},{\"error\":\"ошибочное обобщение из свойства Adagrad\",\"answer\":\"AdaDelta\"}]",
+  "n1-101": "[{\"error\":\"Adam с ускорением Симпсона\",\"answer\":\"AdamSimpson\"},{\"error\":\"Adam с методом Саруя\",\"answer\":\"AdamSaruya\"},{\"error\":\"Adam с обновлением Робинсона\",\"answer\":\"AdamRobinson\"}]",
+  "e1-73": "[{\"error\":\"неправильная ассоциация с ResNeXt\",\"answer\":\"ResNeXt\"},{\"error\":\"смешение с вниманием в сетях\",\"answer\":\"SENet\"},{\"error\":\"ошибочное расширение ResNet\",\"answer\":\"ResNeSt\"}]",
+  "e1-79": "[{\"error\":\"перепутал свертку с транспонированием\",\"answer\":\"ResNet\"},{\"error\":\"неправильно понял структуру свертки\",\"answer\":\"EfficientNet\"},{\"error\":\"смешал концепцию с глубоким обучением\",\"answer\":\"VisionTransformer\"}]",
+  "e1-137": "[{\"error\":\"неправильное понимание RoI Pool\",\"answer\":\"RoI Pool\"},{\"error\":\"смешение с RPN\",\"answer\":\"RPN\"},{\"error\":\"ошибочное смещение координат\",\"answer\":\"RoI Crop\"}]",
+  "n3-20": "[{\"error\":\"GRU\",\"answer\":\"GRU\"},{\"error\":\"RNN\",\"answer\":\"RNN\"},{\"error\":\"Elman\",\"answer\":\"Elman\"}]",
+  "n3-94": "[{\"error\":\"Cross-attention\",\"answer\":\"Cross-attention\"},{\"error\":\"Multi-head attention\",\"answer\":\"Multi-head attention\"},{\"error\":\"Temporal attention\",\"answer\":\"Temporal attention\"}]",
+  "n3-134": "[{\"error\":\"группированный запрос\",\"answer\":\"Grouped-Query Attention\"},{\"error\":\"взвешенный кэш\",\"answer\":\"Weighted-KV-Cache\"},{\"error\":\"последовательный кэш\",\"answer\":\"Sequential-KV-Cache\"}]"
+}

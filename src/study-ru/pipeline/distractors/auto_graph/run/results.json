@@ -1,0 +1,687 @@
+{
+  "n1-26": {
+    "E0": [
+      "XNOR",
+      "NAND",
+      "OR"
+    ],
+    "S2": [],
+    "L2": [],
+    "A2": [],
+    "N4": [
+      "XOR with noise",
+      "OR",
+      "XNOR"
+    ],
+    "A4": [
+      "XOR with noise",
+      "OR",
+      "XNOR"
+    ],
+    "E2": [
+      "AND",
+      "NAND",
+      "NOR"
+    ],
+    "E4": [
+      "XNOR",
+      "OR",
+      "NOR"
+    ]
+  },
+  "n1-37": {
+    "E0": [
+      "Sigmoid",
+      "Tanh",
+      "Softmax"
+    ],
+    "S2": [
+      "ACON",
+      "ACON-C",
+      "ActivateOrNot"
+    ],
+    "L2": [
+      "ACON",
+      "ELU",
+      "LReLU"
+    ],
+    "A2": [
+      "ACON",
+      "ELU",
+      "LReLU"
+    ],
+    "N4": [
+      "Leaky ReLU",
+      "GELU",
+      "Softplus"
+    ],
+    "A4": [
+      "LReLU",
+      "ELU",
+      "ACON"
+    ],
+    "E2": [
+      "ELU",
+      "GELU",
+      "Leaky ReLU"
+    ],
+    "E4": [
+      "Leaky ReLU",
+      "ELU",
+      "GELU"
+    ]
+  },
+  "n1-68": {
+    "E0": [
+      "Gradient descent",
+      "Stochastic optimization",
+      "Adam optimization"
+    ],
+    "S2": [
+      "backprop"
+    ],
+    "L2": [],
+    "A2": [
+      "backprop"
+    ],
+    "N4": [
+      "Weight initialization",
+      "data backward",
+      "Adam optimization"
+    ],
+    "A4": [
+      "backprop",
+      "Weight initialization",
+      "data backward"
+    ],
+    "E2": [
+      "Forward-mode autodiff",
+      "Метод комплексного шага",
+      "Метод конечных разностей"
+    ],
+    "E4": [
+      "Forward-mode autodiff",
+      "Метод комплексного шага",
+      "Метод конечных разностей"
+    ]
+  },
+  "n1-90": {
+    "E0": [
+      "Adagrad",
+      "RMSprop",
+      "Nesterov"
+    ],
+    "S2": [],
+    "L2": [],
+    "A2": [],
+    "N4": [
+      "AdaDelta",
+      "SGD",
+      "Nesterov"
+    ],
+    "A4": [
+      "AdaDelta",
+      "SGD",
+      "Nesterov"
+    ],
+    "E2": [
+      "AdaDelta",
+      "AdaGrad",
+      "Adam"
+    ],
+    "E4": [
+      "AdaDelta",
+      "SGD",
+      "Nesterov"
+    ]
+  },
+  "n1-95": {
+    "E0": [
+      "RMSProp",
+      "Adam",
+      "AdaDelta"
+    ],
+    "S2": [
+      "Adam",
+      "Nadam",
+      "RMSprop"
+    ],
+    "L2": [
+      "Adadelta",
+      "Adam",
+      "ADAMW"
+    ],
+    "A2": [
+      "Adam",
+      "RMSprop",
+      "Adadelta"
+    ],
+    "N4": [
+      "AdaDelta",
+      "RMSProp",
+      "Momentum"
+    ],
+    "A4": [
+      "AdaDelta",
+      "RMSProp",
+      "Adam"
+    ],
+    "E2": [
+      "AdaDelta",
+      "Adam",
+      "AdaMax"
+    ],
+    "E4": [
+      "AdaDelta",
+      "AdaMax",
+      "RMSProp"
+    ]
+  },
+  "n1-101": {
+    "E0": [
+      "Adagrad",
+      "RMSprop",
+      "Ftrl"
+    ],
+    "S2": [
+      "Adagrad",
+      "Adam",
+      "RMSprop"
+    ],
+    "L2": [],
+    "A2": [
+      "Adagrad",
+      "Adam",
+      "RMSprop"
+    ],
+    "N4": [
+      "AdamSaruya",
+      "Adamax",
+      "AdamSimpson"
+    ],
+    "A4": [
+      "Adam",
+      "Adagrad",
+      "RMSprop"
+    ],
+    "E2": [
+      "AdaDelta",
+      "AdaGrad",
+      "Adam"
+    ],
+    "E4": [
+      "Adam",
+      "Adamax",
+      "Momentum"
+    ]
+  },
+  "e1-73": {
+    "E0": [
+      "ResNeXt",
+      "SENet",
+      "SKNet"
+    ],
+    "S2": [
+      "MobileNet",
+      "Inception",
+      "CNN"
+    ],
+    "L2": [
+      "MobileNet",
+      "VGG16",
+      "VGG19"
+    ],
+    "A2": [
+      "MobileNet",
+      "VGG",
+      "VGG16"
+    ],
+    "N4": [
+      "DenseNet",
+      "ResNeXt",
+      "SKNet"
+    ],
+    "A4": [
+      "MobileNet",
+      "DenseNet",
+      "VGG16"
+    ],
+    "E2": [
+      "AlexNet",
+      "DenseNet",
+      "EfficientNet"
+    ],
+    "E4": [
+      "DenseNet",
+      "ResNeXt",
+      "AlexNet"
+    ]
+  },
+  "e1-79": {
+    "E0": [
+      "ResNet",
+      "VGG",
+      "Inception"
+    ],
+    "S2": [
+      "ResNet",
+      "Inception",
+      "AlexNet"
+    ],
+    "L2": [
+      "ResNet",
+      "GoogLeNet",
+      "VGG"
+    ],
+    "A2": [
+      "ResNet",
+      "GoogLeNet",
+      "VGG"
+    ],
+    "N4": [
+      "DenseNet",
+      "SqueezeNet",
+      "EfficientNet"
+    ],
+    "A4": [
+      "EfficientNet",
+      "VisionTransformer",
+      "ResNet"
+    ],
+    "E2": [
+      "AlexNet",
+      "DenseNet",
+      "EfficientNet"
+    ],
+    "E4": [
+      "DenseNet",
+      "SqueezeNet",
+      "EfficientNet"
+    ]
+  },
+  "e1-137": {
+    "E0": [
+      "RoI Pool",
+      "FPN",
+      "RPN"
+    ],
+    "S2": [],
+    "L2": [
+      "RoI Pooling",
+      "RPN"
+    ],
+    "A2": [
+      "RoI Pooling",
+      "RPN"
+    ],
+    "N4": [
+      "RoI Crop",
+      "Feature Map",
+      "RoI Pool"
+    ],
+    "A4": [
+      "RoI Pooling",
+      "RPN",
+      "Feature Map"
+    ],
+    "E2": [
+      "Deformable RoI Pooling",
+      "PSRoI Pooling",
+      "RoI Pooling"
+    ],
+    "E4": [
+      "RoI Pooling",
+      "Deformable RoI Pooling",
+      "PSRoI Pooling"
+    ]
+  },
+  "n3-20": {
+    "E0": [
+      "GRU",
+      "RNN",
+      "Elman"
+    ],
+    "S2": [
+      "GRU"
+    ],
+    "L2": [
+      "GRU",
+      "ATTENTION",
+      "Attentive Reader"
+    ],
+    "A2": [
+      "GRU",
+      "ATTENTION",
+      "Attentive Reader"
+    ],
+    "N4": [
+      "Stacked RNN",
+      "GRU",
+      "BiRNN"
+    ],
+    "A4": [
+      "Attentive Reader",
+      "GRU",
+      "Stacked RNN"
+    ],
+    "E2": [
+      "Elman RNN",
+      "GRU",
+      "Jordan RNN"
+    ],
+    "E4": [
+      "Elman RNN",
+      "GRU",
+      "Jordan RNN"
+    ]
+  },
+  "n3-94": {
+    "E0": [
+      "Cross-attention",
+      "Multi-head attention",
+      "Temporal attention"
+    ],
+    "S2": [],
+    "L2": [
+      "ENCODER-DECODER",
+      "feedforward layer"
+    ],
+    "A2": [
+      "ENCODER-DECODER",
+      "feedforward layer"
+    ],
+    "N4": [
+      "Cross-attention",
+      "Temporal attention",
+      "Feed-forward attention"
+    ],
+    "A4": [
+      "Cross-attention",
+      "feedforward layer",
+      "ENCODER-DECODER"
+    ],
+    "E2": [
+      "Additive attention",
+      "Cross-attention",
+      "Multi-head attention"
+    ],
+    "E4": [
+      "Cross-attention",
+      "Additive attention",
+      "Multi-head attention"
+    ]
+  },
+  "n3-134": {
+    "E0": [
+      "Grouped-Query Attention",
+      "Self-Attention Cache",
+      "Positional KV Buffer"
+    ],
+    "S2": [],
+    "L2": [
+      "FLASHATTENTION",
+      "GROUPED-QUERY ATTENTION",
+      "ROTARY POSITION EMBEDDINGS"
+    ],
+    "A2": [
+      "FLASHATTENTION",
+      "GROUPED-QUERY ATTENTION",
+      "ROTARY POSITION EMBEDDINGS"
+    ],
+    "N4": [
+      "Query-Value Cache",
+      "Sequential-KV-Cache",
+      "Value-Key Buffer"
+    ],
+    "A4": [
+      "Grouped-Query Attention",
+      "Sequential-KV-Cache",
+      "ROTARY POSITION EMBEDDINGS"
+    ],
+    "E2": [
+      "Кэш весов",
+      "Кэш запросов",
+      "Кэш логитов"
+    ],
+    "E4": [
+      "Кэш запросов",
+      "Кэш логитов",
+      "Кэш весов"
+    ]
+  },
+  "e2-13": {
+    "E0": [
+      "ResNet",
+      "VGG",
+      "DenseNet"
+    ],
+    "S2": [],
+    "L2": [
+      "3D U-Net",
+      "backbone",
+      "Conv"
+    ],
+    "A2": [
+      "3D U-Net",
+      "backbone",
+      "Conv"
+    ],
+    "N4": [
+      "V-Net",
+      "DenseNet",
+      "ResNet"
+    ],
+    "A4": [
+      "3D U-Net",
+      "V-Net",
+      "DenseNet"
+    ]
+  },
+  "e2-24": {
+    "E0": [
+      "FPN",
+      "SegNet",
+      "DeepLab"
+    ],
+    "S2": [
+      "FlowNet",
+      "ResNet"
+    ],
+    "L2": [
+      "DeepLab",
+      "3D U-Net",
+      "backbone"
+    ],
+    "A2": [
+      "DeepLab",
+      "3D U-Net",
+      "backbone"
+    ],
+    "N4": [
+      "SegNet",
+      "U-Net",
+      "PSPN"
+    ],
+    "A4": [
+      "U-Net",
+      "3D U-Net",
+      "DeepLab"
+    ]
+  },
+  "e2-54": {
+    "E0": [
+      "TrackSORT",
+      "OnlineSORT",
+      "FusionSORT"
+    ],
+    "S2": [
+      "BoT-SORT"
+    ],
+    "L2": [
+      "SORT"
+    ],
+    "A2": [
+      "SORT",
+      "BoT-SORT"
+    ],
+    "N4": [
+      "ClusterSORT",
+      "VisionSORT",
+      "SORT"
+    ],
+    "A4": [
+      "SORT",
+      "BoT-SORT",
+      "ClusterSORT"
+    ]
+  },
+  "e2-58": {
+    "E0": [
+      "MOTA",
+      "IDF",
+      "DET"
+    ],
+    "S2": [
+      "IDF1",
+      "MOTA"
+    ],
+    "L2": [
+      "IDF1",
+      "MOTA"
+    ],
+    "A2": [
+      "IDF1",
+      "MOTA"
+    ],
+    "N4": [
+      "MOTA",
+      "IDF1",
+      "MOTP"
+    ],
+    "A4": [
+      "MOTA",
+      "IDF1",
+      "MOTP"
+    ]
+  },
+  "e6-22": {
+    "E0": [
+      "SIIM",
+      "SISIM",
+      "SSIN"
+    ],
+    "S2": [],
+    "L2": [
+      "CLIPscore",
+      "ERQA",
+      "FID"
+    ],
+    "A2": [
+      "CLIPscore",
+      "ERQA",
+      "FID"
+    ],
+    "N4": [
+      "SSIMD",
+      "SISIM",
+      "SIIM"
+    ],
+    "A4": [
+      "CLIPscore",
+      "SSIMD",
+      "SISIM"
+    ]
+  },
+  "e6-28": {
+    "E0": [
+      "FIDScore",
+      "IScore",
+      "InceptionScore"
+    ],
+    "S2": [
+      "ArtScore",
+      "PickScore"
+    ],
+    "L2": [
+      "ERQA",
+      "FID",
+      "IS"
+    ],
+    "A2": [
+      "ERQA",
+      "FID",
+      "IS"
+    ],
+    "N4": [
+      "InceptionScore",
+      "FIDScore",
+      "IScore"
+    ],
+    "A4": [
+      "InceptionScore",
+      "FIDScore",
+      "ERQA"
+    ]
+  },
+  "e6-33": {
+    "E0": [
+      "CLIPScore",
+      "LatentScore",
+      "TextualInversion"
+    ],
+    "S2": [
+      "StairReward"
+    ],
+    "L2": [
+      "CLIPscore",
+      "PickScore",
+      "StairReward"
+    ],
+    "A2": [
+      "StairReward",
+      "CLIPscore",
+      "PickScore"
+    ],
+    "N4": [
+      "DiffusionScore",
+      "Text2ImageScore",
+      "PromptReward"
+    ],
+    "A4": [
+      "StairReward",
+      "CLIPscore",
+      "PickScore"
+    ]
+  },
+  "e6-69": {
+    "E0": [
+      "DeepMat",
+      "PortraMat",
+      "MattingNet"
+    ],
+    "S2": [
+      "PlaneNet",
+      "ResNet"
+    ],
+    "L2": [
+      "Absolute Relative Error",
+      "DepthAnything",
+      "Depth from Stereo"
+    ],
+    "A2": [
+      "PlaneNet",
+      "Absolute Relative Error",
+      "DepthAnything"
+    ],
+    "N4": [
+      "MattingNet",
+      "PortraMat",
+      "TrimatNet"
+    ],
+    "A4": [
+      "PlaneNet",
+      "MattingNet",
+      "PortraMat"
+    ]
+  }
+}

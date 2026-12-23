@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "device": "Tesla T4",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "encoder": "intfloat/multilingual-e5-small",
+  "encoder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "seed": 42,
+  "sha256": "2a57d9849f1c0cfe376035ffd59da526e83c203b0345e823b45bdb1044cd2c65"
+}

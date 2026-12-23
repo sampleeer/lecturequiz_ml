@@ -1,0 +1,15 @@
+{
+  "directory": "pipeline",
+  "entry_points": [
+    "pipeline.py",
+    "rules.py",
+    "validate.py"
+  ],
+  "outputs": [
+    "run/pilot-scores.json",
+    "run/summary.json"
+  ],
+  "commands": [
+    "pipeline.py --out run --baseline baseline.jsonl --replay --audit"
+  ]
+}

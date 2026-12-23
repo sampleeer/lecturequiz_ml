@@ -1,0 +1,305 @@
+{
+  "key": {
+    "arms": {
+      "LA": {
+        "n": 30,
+        "status": {
+          "ok": 26,
+          "shape": 1,
+          "json": 3
+        },
+        "flags": {
+          "long_key": 6
+        },
+        "unflagged": 20,
+        "median_sec": 10.94,
+        "passed": 19
+      },
+      "LB": {
+        "n": 30,
+        "status": {
+          "ok": 28,
+          "shape": 2
+        },
+        "flags": {
+          "long_key": 3
+        },
+        "unflagged": 25,
+        "median_sec": 9.9,
+        "passed": 23
+      },
+      "SA": {
+        "n": 30,
+        "status": {
+          "ok": 16,
+          "options": 8,
+          "shape": 5,
+          "json": 1
+        },
+        "flags": {
+          "long_key": 2,
+          "new_number": 1,
+          "in_question": 2
+        },
+        "unflagged": 11,
+        "median_sec": 2.75,
+        "passed": 8
+      },
+      "SB": {
+        "n": 30,
+        "status": {
+          "ok": 21,
+          "options": 7,
+          "shape": 2
+        },
+        "flags": {
+          "long_key": 4,
+          "in_question": 4
+        },
+        "unflagged": 13,
+        "median_sec": 2.82,
+        "passed": 9
+      }
+    },
+    "pairs": {
+      "SA_SB": {
+        "n": 30,
+        "a": 8,
+        "b": 9,
+        "wins": 9,
+        "losses": 8,
+        "delta_pp": 3.33,
+        "p_exact": 1.0
+      },
+      "LA_LB": {
+        "n": 30,
+        "a": 19,
+        "b": 23,
+        "wins": 7,
+        "losses": 3,
+        "delta_pp": 13.33,
+        "p_exact": 0.34375
+      },
+      "SA_LA": {
+        "n": 30,
+        "a": 8,
+        "b": 19,
+        "wins": 13,
+        "losses": 2,
+        "delta_pp": 36.67,
+        "p_exact": 0.00738525390625
+      },
+      "SB_LB": {
+        "n": 30,
+        "a": 9,
+        "b": 23,
+        "wins": 16,
+        "losses": 2,
+        "delta_pp": 46.67,
+        "p_exact": 0.001312255859375
+      }
+    }
+  },
+  "unique": {
+    "arms": {
+      "LA": {
+        "n": 30,
+        "status": {
+          "ok": 26,
+          "shape": 1,
+          "json": 3
+        },
+        "flags": {
+          "long_key": 6
+        },
+        "unflagged": 20,
+        "median_sec": 10.94,
+        "passed": 14
+      },
+      "LB": {
+        "n": 30,
+        "status": {
+          "ok": 28,
+          "shape": 2
+        },
+        "flags": {
+          "long_key": 3
+        },
+        "unflagged": 25,
+        "median_sec": 9.9,
+        "passed": 8
+      },
+      "SA": {
+        "n": 30,
+        "status": {
+          "ok": 16,
+          "options": 8,
+          "shape": 5,
+          "json": 1
+        },
+        "flags": {
+          "long_key": 2,
+          "new_number": 1,
+          "in_question": 2
+        },
+        "unflagged": 11,
+        "median_sec": 2.75,
+        "passed": 3
+      },
+      "SB": {
+        "n": 30,
+        "status": {
+          "ok": 21,
+          "options": 7,
+          "shape": 2
+        },
+        "flags": {
+          "long_key": 4,
+          "in_question": 4
+        },
+        "unflagged": 13,
+        "median_sec": 2.82,
+        "passed": 5
+      }
+    },
+    "pairs": {
+      "SA_SB": {
+        "n": 30,
+        "a": 3,
+        "b": 5,
+        "wins": 5,
+        "losses": 3,
+        "delta_pp": 6.67,
+        "p_exact": 0.7265625
+      },
+      "LA_LB": {
+        "n": 30,
+        "a": 14,
+        "b": 8,
+        "wins": 1,
+        "losses": 7,
+        "delta_pp": -20.0,
+        "p_exact": 0.0703125
+      },
+      "SA_LA": {
+        "n": 30,
+        "a": 3,
+        "b": 14,
+        "wins": 13,
+        "losses": 2,
+        "delta_pp": 36.67,
+        "p_exact": 0.00738525390625
+      },
+      "SB_LB": {
+        "n": 30,
+        "a": 5,
+        "b": 8,
+        "wins": 7,
+        "losses": 4,
+        "delta_pp": 10.0,
+        "p_exact": 0.548828125
+      }
+    }
+  },
+  "ready": {
+    "arms": {
+      "LA": {
+        "n": 30,
+        "status": {
+          "ok": 26,
+          "shape": 1,
+          "json": 3
+        },
+        "flags": {
+          "long_key": 6
+        },
+        "unflagged": 20,
+        "median_sec": 10.94,
+        "passed": 1
+      },
+      "LB": {
+        "n": 30,
+        "status": {
+          "ok": 28,
+          "shape": 2
+        },
+        "flags": {
+          "long_key": 3
+        },
+        "unflagged": 25,
+        "median_sec": 9.9,
+        "passed": 2
+      },
+      "SA": {
+        "n": 30,
+        "status": {
+          "ok": 16,
+          "options": 8,
+          "shape": 5,
+          "json": 1
+        },
+        "flags": {
+          "long_key": 2,
+          "new_number": 1,
+          "in_question": 2
+        },
+        "unflagged": 11,
+        "median_sec": 2.75,
+        "passed": 0
+      },
+      "SB": {
+        "n": 30,
+        "status": {
+          "ok": 21,
+          "options": 7,
+          "shape": 2
+        },
+        "flags": {
+          "long_key": 4,
+          "in_question": 4
+        },
+        "unflagged": 13,
+        "median_sec": 2.82,
+        "passed": 0
+      }
+    },
+    "pairs": {
+      "SA_SB": {
+        "n": 30,
+        "a": 0,
+        "b": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "LA_LB": {
+        "n": 30,
+        "a": 1,
+        "b": 2,
+        "wins": 2,
+        "losses": 1,
+        "delta_pp": 3.33,
+        "p_exact": 1.0
+      },
+      "SA_LA": {
+        "n": 30,
+        "a": 0,
+        "b": 1,
+        "wins": 1,
+        "losses": 0,
+        "delta_pp": 3.33,
+        "p_exact": 1.0
+      },
+      "SB_LB": {
+        "n": 30,
+        "a": 0,
+        "b": 2,
+        "wins": 2,
+        "losses": 0,
+        "delta_pp": 6.67,
+        "p_exact": 0.5
+      }
+    }
+  }
+}

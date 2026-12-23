@@ -1,0 +1,74 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Практикум · Тесты по лекциям</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ed;color:#17342e;font:17px/1.5 system-ui}main{max-width:720px;margin:6vh auto;padding:20px}header{display:flex;justify-content:space-between;align-items:center;font-size:14px}b{letter-spacing:2px}h1{font-size:clamp(30px,6vw,46px);line-height:1.12;letter-spacing:-.04em;margin:40px 0 24px}section{background:white;border:1px solid #dfe3db;border-radius:22px;padding:clamp(18px,4vw,36px)}label,small{display:block;color:#52655f;font-size:14px;overflow-wrap:anywhere}select,button,input{font:inherit;color:inherit;background:white;padding:13px;border:1px solid #cad6ce;border-radius:12px;width:100%;margin:6px 0 16px;cursor:pointer}button{margin:5px 0;text-align:left}button:hover:enabled{border-color:#168566}button:disabled{cursor:default}.primary{background:#105e4d;color:white;text-align:center;font-weight:600;margin-top:18px}.good{background:#def6df;border-color:#65ac72}.bad{background:#ffebe3;border-color:#e48c68}h2{font-size:23px;line-height:1.35}progress{width:100%;accent-color:#14725b;height:9px}a{color:inherit}p{overflow-wrap:anywhere}#home{width:auto;background:transparent;padding:7px 12px;font-size:14px}footer{margin-top:20px;font-size:14px;color:#52655f}
+</style>
+<main><header><b>◩ ПРАКТИКУМ</b><button id="home" hidden>К настройкам</button></header>
+<div id="setup"><h1>Тест по лекциям</h1><section>
+<label>Курс<select id="course"><option>Николенко · Нейросети</option><option>Ефимова · Компьютерное зрение</option></select></label>
+<label>Материал<select id="lecture"></select></label>
+<label>Тип заданий<select id="kind"><option value="-1">Все задания</option><option value="0">На понимание</option><option value="1">Пропуски в цитатах</option><option value="2">Автоматические пропуски терминов</option><option value="3">Вопросы Qwen</option></select></label>
+<label>Количество вопросов<select id="amount"></select></label>
+<small id="info"></small><button class="primary" id="start">Составить тест →</button></section>
+<footer>Работает офлайн. Результаты хранятся до выхода из теста.</footer></div>
+<div id="game" hidden aria-live="polite"></div></main>
+<script>
+const [topics,files,bank]=/*DATA*/;
+const $=id=>document.getElementById(id);
+let pool,run,index,missed;
+function courses(){
+ $('lecture').replaceChildren(new Option('Все лекции',-1));
+ topics.forEach((t,i)=>{if((i<4)===($('course').selectedIndex===0)) $('lecture').add(new Option(t,i))});
+ update();
+}
+function update(){
+ pool=bank.filter(([l,,,,,k])=>(l<4)===($('course').selectedIndex===0)&&($('lecture').value==-1||$('lecture').value==l)&&($('kind').value==-1||$('kind').value==k));
+ $('start').disabled=!pool.length;
+ $('amount').disabled=!pool.length;
+ $('amount').replaceChildren(...pool.map((_,i)=>new Option(i+1,i+1)));
+ $('amount').value=Math.min(5,pool.length);
+ $('info').textContent=!pool.length?'В этой лекции нет заданий такого типа. Измените выбор.':'Доступно заданий — '+pool.length+'. В каждом один правильный ответ.';
+}
+function shuffle(a){
+ a=a.slice();
+ for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+ return a
+}
+function begin(items){
+ run=shuffle(items);index=0;missed=[];
+ $('setup').hidden=true;$('home').hidden=$('game').hidden=false;show()
+}
+function show(){
+ const game=$('game');
+ game.innerHTML='<h1>Вопрос '+(index+1)+' из '+run.length+'</h1><section><progress></progress><small></small><h2></h2></section>';
+ const box=game.querySelector('section'),[l,p,q,answers,why]=run[index];
+ box.querySelector('progress').value=(index+1)/run.length;
+ box.querySelector('small').textContent=topics[l];
+ box.querySelector('h2').textContent=q;
+ for(const a of shuffle(answers)){
+  const btn=document.createElement('button');btn.textContent=a;box.append(btn);
+  btn.onclick=()=>{
+   for(const el of box.querySelectorAll('button')){
+    el.disabled=true;if(el.textContent===answers[0])el.className='good'
+   }
+   const ok=a===answers[0];
+   if(!ok){missed.push(run[index]);btn.className='bad'}
+   const note=document.createElement('p'),ref=document.createElement('small'),next=document.createElement('button');
+   note.textContent=(ok?'Верно. ':'Правильный ответ — '+answers[0]+'. ')+why;
+   ref.textContent=files[l]+' · стр. '+p;
+   next.className='primary';next.textContent=index+1===run.length?'Результат':'Дальше →';
+   next.onclick=()=>++index===run.length?finish():show();
+   box.append(note,ref,next);next.focus()
+  }
+ }
+ window.scrollTo(0,0)
+}
+function finish(){
+ const score=run.length-missed.length;
+ $('game').innerHTML='<h1>'+score+' из '+run.length+' верно</h1><section><h2>'+Math.round(100*score/run.length)+'% правильных ответов</h2><button id="retry">Повторить ошибки ('+missed.length+')</button><button class="primary" id="again">Новый тест</button></section>';
+ $('retry').hidden=!missed.length;$('retry').onclick=()=>begin(missed);$('again').onclick=reset
+}
+function reset(){$('game').hidden=$('home').hidden=true;$('setup').hidden=false}
+$('home').onclick=reset;$('course').onchange=courses;$('lecture').onchange=$('kind').onchange=update;
+$('start').onclick=()=>begin(shuffle(pool).slice(0,+$('amount').value));courses()
+</script></html>

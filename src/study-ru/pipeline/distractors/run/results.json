@@ -1,0 +1,3403 @@
+{
+  "n1-26": {
+    "E0": {
+      "selected": [
+        "XNOR",
+        "NAND",
+        "OR"
+      ],
+      "pool": [
+        {
+          "text": "XNOR",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "NAND",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "OR",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "XNOR",
+        "XOR with noise",
+        "NAND with delay"
+      ],
+      "pool": [
+        {
+          "text": "XNOR",
+          "origin": "E1",
+          "error": "XNOR"
+        },
+        {
+          "text": "XOR with noise",
+          "origin": "E1",
+          "error": "XOR with noise"
+        },
+        {
+          "text": "NAND with delay",
+          "origin": "E1",
+          "error": "NAND with delay"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "AND",
+        "NAND",
+        "NOR"
+      ],
+      "pool": [
+        {
+          "text": "AND",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "NAND",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "NOR",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "XNOR",
+        "OR",
+        "NOR"
+      ],
+      "pool": [
+        {
+          "text": "AND",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.80604,
+          "score": 0.632512
+        },
+        {
+          "text": "OR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.833475,
+          "score": 0.659451,
+          "place": 2
+        },
+        {
+          "text": "NAND",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.79993,
+          "score": 0.626193
+        },
+        {
+          "text": "NOR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.830908,
+          "score": 0.649138,
+          "place": 3
+        },
+        {
+          "text": "XNOR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.83708,
+          "score": 0.83708,
+          "place": 1
+        },
+        {
+          "text": "NOT",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.761334,
+          "score": 0.59456
+        },
+        {
+          "text": "NAND",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.79993
+        },
+        {
+          "text": "OR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.833475
+        },
+        {
+          "text": "XOR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ключ",
+          "base": 0.880519
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "XNOR",
+        "OR",
+        "NOR"
+      ],
+      "pool": [
+        {
+          "text": "XNOR",
+          "origin": "E1",
+          "error": "XNOR",
+          "category": true,
+          "status": "выбран",
+          "base": 0.87708,
+          "score": 0.87708,
+          "place": 1
+        },
+        {
+          "text": "XOR with noise",
+          "origin": "E1",
+          "error": "XOR with noise",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.840945,
+          "score": 0.664124
+        },
+        {
+          "text": "NAND with delay",
+          "origin": "E1",
+          "error": "NAND with delay",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.79677,
+          "score": 0.628005
+        },
+        {
+          "text": "AND",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.84604,
+          "score": 0.672512
+        },
+        {
+          "text": "NAND",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.83993,
+          "score": 0.666193
+        },
+        {
+          "text": "NOR",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.870908,
+          "score": 0.689138,
+          "place": 3
+        },
+        {
+          "text": "AND",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.84604
+        },
+        {
+          "text": "OR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.873475,
+          "score": 0.699451,
+          "place": 2
+        },
+        {
+          "text": "NAND",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.83993
+        },
+        {
+          "text": "NOR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.870908
+        },
+        {
+          "text": "XNOR",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.87708
+        },
+        {
+          "text": "NOT",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.761334,
+          "score": 0.59456
+        }
+      ]
+    }
+  },
+  "n1-37": {
+    "E0": {
+      "selected": [
+        "Sigmoid",
+        "Tanh",
+        "Softmax"
+      ],
+      "pool": [
+        {
+          "text": "Sigmoid",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Tanh",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Softmax",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "Sigmoid",
+        "Tanh",
+        "Linear"
+      ],
+      "pool": [
+        {
+          "text": "Sigmoid",
+          "origin": "E1",
+          "error": "Сигмоида с нулевым сдвигом"
+        },
+        {
+          "text": "Tanh",
+          "origin": "E1",
+          "error": "Гиперболический тангенс"
+        },
+        {
+          "text": "Linear",
+          "origin": "E1",
+          "error": "Линейная функция с порогом"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "ELU",
+        "GELU",
+        "Leaky ReLU"
+      ],
+      "pool": [
+        {
+          "text": "ELU",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "GELU",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Leaky ReLU",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "Leaky ReLU",
+        "PReLU",
+        "ELU"
+      ],
+      "pool": [
+        {
+          "text": "Sigmoid",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.793188,
+          "score": 0.618535
+        },
+        {
+          "text": "Tanh",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.771221,
+          "score": 0.601327
+        },
+        {
+          "text": "Softplus",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.810763,
+          "score": 0.635577
+        },
+        {
+          "text": "Leaky ReLU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.844043,
+          "score": 0.844043,
+          "place": 1
+        },
+        {
+          "text": "GELU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.825188,
+          "score": 0.64431
+        },
+        {
+          "text": "Swish",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.76704,
+          "score": 0.599539
+        },
+        {
+          "text": "ELU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.827182,
+          "score": 0.646796,
+          "place": 3
+        },
+        {
+          "text": "Hardswish",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.792149,
+          "score": 0.616871
+        },
+        {
+          "text": "PReLU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.832158,
+          "score": 0.650467,
+          "place": 2
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "Leaky ReLU",
+        "ELU",
+        "GELU"
+      ],
+      "pool": [
+        {
+          "text": "Sigmoid",
+          "origin": "E1",
+          "error": "Сигмоида с нулевым сдвигом",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.833188,
+          "score": 0.659471
+        },
+        {
+          "text": "Tanh",
+          "origin": "E1",
+          "error": "Гиперболический тангенс",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.811221,
+          "score": 0.641503
+        },
+        {
+          "text": "Linear",
+          "origin": "E1",
+          "error": "Линейная функция с порогом",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.792029,
+          "score": 0.61965
+        },
+        {
+          "text": "ELU",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.867182,
+          "score": 0.686796,
+          "place": 2
+        },
+        {
+          "text": "GELU",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.865188,
+          "score": 0.67961,
+          "place": 3
+        },
+        {
+          "text": "Leaky ReLU",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.884043,
+          "score": 0.884043,
+          "place": 1
+        },
+        {
+          "text": "Sigmoid",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.833188
+        },
+        {
+          "text": "Tanh",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.811221
+        },
+        {
+          "text": "Softplus",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.850763,
+          "score": 0.675577
+        },
+        {
+          "text": "Leaky ReLU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.884043
+        },
+        {
+          "text": "GELU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.865188
+        },
+        {
+          "text": "Swish",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.80704,
+          "score": 0.640011
+        }
+      ]
+    }
+  },
+  "n1-68": {
+    "E0": {
+      "selected": [
+        "Gradient descent",
+        "Stochastic optimization",
+        "Adam optimization"
+      ],
+      "pool": [
+        {
+          "text": "Gradient descent",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Stochastic optimization",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Adam optimization",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "reverse pass",
+        "layer-wise update",
+        "data backward"
+      ],
+      "pool": [
+        {
+          "text": "reverse pass",
+          "origin": "E1",
+          "error": "наблюдение за обратным проходом"
+        },
+        {
+          "text": "layer-wise update",
+          "origin": "E1",
+          "error": "вычисление по слоям"
+        },
+        {
+          "text": "data backward",
+          "origin": "E1",
+          "error": "обратный проход по данным"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "Forward-mode autodiff",
+        "Метод комплексного шага",
+        "Метод конечных разностей"
+      ],
+      "pool": [
+        {
+          "text": "Forward-mode autodiff",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Метод комплексного шага",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Метод конечных разностей",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "Forward propagation",
+        "Weight initialization",
+        "Batch gradient"
+      ],
+      "pool": [
+        {
+          "text": "Gradient descent",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.822946,
+          "score": 0.644249
+        },
+        {
+          "text": "Stochastic optimization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.826719,
+          "score": 0.646834
+        },
+        {
+          "text": "Adam optimization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.832825,
+          "score": 0.654742
+        },
+        {
+          "text": "Momentum method",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.831862,
+          "score": 0.650772
+        },
+        {
+          "text": "Learning rate scheduling",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.815875,
+          "score": 0.639141
+        },
+        {
+          "text": "Weight initialization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.837719,
+          "score": 0.660102,
+          "place": 2
+        },
+        {
+          "text": "Layer normalization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.830503,
+          "score": 0.647456
+        },
+        {
+          "text": "Batch gradient",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.837035,
+          "score": 0.655479,
+          "place": 3
+        },
+        {
+          "text": "Forward propagation",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.862186,
+          "score": 0.862186,
+          "place": 1
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "Forward-mode autodiff",
+        "Метод комплексного шага",
+        "Метод конечных разностей"
+      ],
+      "pool": [
+        {
+          "text": "reverse pass",
+          "origin": "E1",
+          "error": "наблюдение за обратным проходом",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.823173,
+          "score": 0.645929
+        },
+        {
+          "text": "layer-wise update",
+          "origin": "E1",
+          "error": "вычисление по слоям",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.826828,
+          "score": 0.64729
+        },
+        {
+          "text": "data backward",
+          "origin": "E1",
+          "error": "обратный проход по данным",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.836353,
+          "score": 0.658095
+        },
+        {
+          "text": "Forward-mode autodiff",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.888632,
+          "score": 0.888632,
+          "place": 1
+        },
+        {
+          "text": "Метод комплексного шага",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.88055,
+          "score": 0.705688,
+          "place": 2
+        },
+        {
+          "text": "Метод конечных разностей",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.884656,
+          "score": 0.695771,
+          "place": 3
+        },
+        {
+          "text": "Gradient descent",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.822946,
+          "score": 0.644206
+        },
+        {
+          "text": "Stochastic optimization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.826719,
+          "score": 0.647338
+        },
+        {
+          "text": "Adam optimization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.832825,
+          "score": 0.65144
+        },
+        {
+          "text": "Momentum method",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.831862,
+          "score": 0.652965
+        },
+        {
+          "text": "Learning rate scheduling",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.815875,
+          "score": 0.637686
+        },
+        {
+          "text": "Weight initialization",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.837719,
+          "score": 0.658315
+        }
+      ]
+    }
+  },
+  "n1-90": {
+    "E0": {
+      "selected": [
+        "Adagrad",
+        "RMSprop",
+        "Nesterov"
+      ],
+      "pool": [
+        {
+          "text": "Adagrad",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "Adagrad",
+        "Nesterov",
+        "RMSprop"
+      ],
+      "pool": [
+        {
+          "text": "Adagrad",
+          "origin": "E1",
+          "error": "неправильная интерпретация градиента"
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E1",
+          "error": "смешение с оптимизацией по времени"
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E1",
+          "error": "ошибочное применение инерции"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "AdaDelta",
+        "AdaGrad",
+        "Adam"
+      ],
+      "pool": [
+        {
+          "text": "AdaDelta",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Adam",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "AdaBound",
+        "AdaDelta",
+        "AdaGrad"
+      ],
+      "pool": [
+        {
+          "text": "Adam",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.769131,
+          "score": 0.602799
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.799449,
+          "score": 0.625155
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.826642,
+          "score": 0.638003,
+          "place": 3
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.810545,
+          "score": 0.633507
+        },
+        {
+          "text": "SGD",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.80338,
+          "score": 0.635059
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.828306,
+          "score": 0.640335,
+          "place": 2
+        },
+        {
+          "text": "FTRL",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.800369,
+          "score": 0.629432
+        },
+        {
+          "text": "AdaBound",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.831783,
+          "score": 0.831783,
+          "place": 1
+        },
+        {
+          "text": "LAMB",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.796724,
+          "score": 0.625374
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "AdaDelta",
+        "SGD",
+        "Nesterov"
+      ],
+      "pool": [
+        {
+          "text": "Adagrad",
+          "origin": "E1",
+          "error": "неправильная интерпретация градиента",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.859117,
+          "score": 0.673471
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E1",
+          "error": "смешение с оптимизацией по времени",
+          "category": true,
+          "status": "выбран",
+          "base": 0.850545,
+          "score": 0.673507,
+          "place": 3
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E1",
+          "error": "ошибочное применение инерции",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.839449,
+          "score": 0.666082
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.868306,
+          "score": 0.868306,
+          "place": 1
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.866642
+        },
+        {
+          "text": "Adam",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.809131,
+          "score": 0.643855
+        },
+        {
+          "text": "Adam",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.809131
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.839449
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.866642
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.850545
+        },
+        {
+          "text": "SGD",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.84338,
+          "score": 0.675557,
+          "place": 2
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.868306
+        }
+      ]
+    }
+  },
+  "n1-95": {
+    "E0": {
+      "selected": [
+        "RMSProp",
+        "Adam",
+        "AdaDelta"
+      ],
+      "pool": [
+        {
+          "text": "RMSProp",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Adam",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "RMSProp",
+        "Adam",
+        "AdaDelta"
+      ],
+      "pool": [
+        {
+          "text": "RMSProp",
+          "origin": "E1",
+          "error": "неправильное понимание динамики скорости"
+        },
+        {
+          "text": "Adam",
+          "origin": "E1",
+          "error": "смешение с алгоритмом, использующим скользящее среднее"
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E1",
+          "error": "ошибочное обобщение из свойства Adagrad"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "AdaDelta",
+        "Adam",
+        "AdaMax"
+      ],
+      "pool": [
+        {
+          "text": "AdaDelta",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Adam",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "AdaMax",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "AdaRing",
+        "AdaDelta",
+        "AdaLSTM"
+      ],
+      "pool": [
+        {
+          "text": "RMSProp",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.812252,
+          "score": 0.635393
+        },
+        {
+          "text": "Adam",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.768287,
+          "score": 0.603011
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.861099,
+          "score": 0.674981,
+          "place": 2
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.803459,
+          "score": 0.626421
+        },
+        {
+          "text": "Ftrl",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.791941,
+          "score": 0.618502
+        },
+        {
+          "text": "Momentum",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.809503,
+          "score": 0.635033
+        },
+        {
+          "text": "AdaBelief",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.854652,
+          "score": 0.666497
+        },
+        {
+          "text": "AdaRing",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.861281,
+          "score": 0.861281,
+          "place": 1
+        },
+        {
+          "text": "AdaLSTM",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.855029,
+          "score": 0.666754,
+          "place": 3
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "AdaDelta",
+        "AdaMax",
+        "RMSProp"
+      ],
+      "pool": [
+        {
+          "text": "RMSProp",
+          "origin": "E1",
+          "error": "неправильное понимание динамики скорости",
+          "category": true,
+          "status": "выбран",
+          "base": 0.852252,
+          "score": 0.675393,
+          "place": 3
+        },
+        {
+          "text": "Adam",
+          "origin": "E1",
+          "error": "смешение с алгоритмом, использующим скользящее среднее",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.808287,
+          "score": 0.6399
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E1",
+          "error": "ошибочное обобщение из свойства Adagrad",
+          "category": true,
+          "status": "выбран",
+          "base": 0.901099,
+          "score": 0.901099,
+          "place": 1
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.901099
+        },
+        {
+          "text": "Adam",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.808287
+        },
+        {
+          "text": "AdaMax",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.896963,
+          "score": 0.710097,
+          "place": 2
+        },
+        {
+          "text": "RMSProp",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.852252
+        },
+        {
+          "text": "Adam",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.808287
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.901099
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.843459,
+          "score": 0.666421
+        },
+        {
+          "text": "Ftrl",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.791941,
+          "score": 0.619505
+        },
+        {
+          "text": "Momentum",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.849503,
+          "score": 0.675033
+        }
+      ]
+    }
+  },
+  "n1-101": {
+    "E0": {
+      "selected": [
+        "Adagrad",
+        "RMSprop",
+        "Ftrl"
+      ],
+      "pool": [
+        {
+          "text": "Adagrad",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Ftrl",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "AdamSimpson",
+        "AdamSaruya",
+        "AdamRobinson"
+      ],
+      "pool": [
+        {
+          "text": "AdamSimpson",
+          "origin": "E1",
+          "error": "Adam с ускорением Симпсона"
+        },
+        {
+          "text": "AdamSaruya",
+          "origin": "E1",
+          "error": "Adam с методом Саруя"
+        },
+        {
+          "text": "AdamRobinson",
+          "origin": "E1",
+          "error": "Adam с обновлением Робинсона"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "AdaDelta",
+        "AdaGrad",
+        "Adam"
+      ],
+      "pool": [
+        {
+          "text": "AdaDelta",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Adam",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "Nesterov",
+        "Adamax",
+        "Momentum"
+      ],
+      "pool": [
+        {
+          "text": "Adamax",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.818393,
+          "score": 0.643863,
+          "place": 2
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.789332,
+          "score": 0.614951
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.807166,
+          "score": 0.622241
+        },
+        {
+          "text": "SGD",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.775634,
+          "score": 0.609994
+        },
+        {
+          "text": "Ftrl",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.777963,
+          "score": 0.607413
+        },
+        {
+          "text": "Momentum",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.801335,
+          "score": 0.628113,
+          "place": 3
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.810626,
+          "score": 0.624502
+        },
+        {
+          "text": "Nesterov",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.822742,
+          "score": 0.822742,
+          "place": 1
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.789332
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "Adam",
+        "Adamax",
+        "Momentum"
+      ],
+      "pool": [
+        {
+          "text": "AdamSimpson",
+          "origin": "E1",
+          "error": "Adam с ускорением Симпсона",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.812139,
+          "score": 0.634454
+        },
+        {
+          "text": "AdamSaruya",
+          "origin": "E1",
+          "error": "Adam с методом Саруя",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.821683,
+          "score": 0.642652
+        },
+        {
+          "text": "AdamRobinson",
+          "origin": "E1",
+          "error": "Adam с обновлением Робинсона",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.805419,
+          "score": 0.628753
+        },
+        {
+          "text": "AdaDelta",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.850626,
+          "score": 0.664502
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.847166,
+          "score": 0.662241
+        },
+        {
+          "text": "Adam",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.880586,
+          "score": 0.880586,
+          "place": 1
+        },
+        {
+          "text": "Adamax",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.858393,
+          "score": 0.689062,
+          "place": 2
+        },
+        {
+          "text": "RMSprop",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.829332,
+          "score": 0.657547
+        },
+        {
+          "text": "AdaGrad",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.847166
+        },
+        {
+          "text": "SGD",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.815634,
+          "score": 0.649994
+        },
+        {
+          "text": "Ftrl",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.777963,
+          "score": 0.607974
+        },
+        {
+          "text": "Momentum",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.841335,
+          "score": 0.668113,
+          "place": 3
+        }
+      ]
+    }
+  },
+  "e1-73": {
+    "E0": {
+      "selected": [
+        "ResNeXt",
+        "SENet",
+        "SKNet"
+      ],
+      "pool": [
+        {
+          "text": "ResNeXt",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "SENet",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "SKNet",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "ResNeXt",
+        "SENet",
+        "ResNeSt"
+      ],
+      "pool": [
+        {
+          "text": "ResNeXt",
+          "origin": "E1",
+          "error": "неправильная ассоциация с ResNeXt"
+        },
+        {
+          "text": "SENet",
+          "origin": "E1",
+          "error": "смешение с вниманием в сетях"
+        },
+        {
+          "text": "ResNeSt",
+          "origin": "E1",
+          "error": "ошибочное расширение ResNet"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "AlexNet",
+        "DenseNet",
+        "EfficientNet"
+      ],
+      "pool": [
+        {
+          "text": "AlexNet",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "DenseNet",
+        "ResNeXt",
+        "SKNet"
+      ],
+      "pool": [
+        {
+          "text": "ResNeXt",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.852473,
+          "score": 0.666098,
+          "place": 2
+        },
+        {
+          "text": "SENet",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.819366,
+          "score": 0.642237
+        },
+        {
+          "text": "SKNet",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.839268,
+          "score": 0.656163,
+          "place": 3
+        },
+        {
+          "text": "ResNeSt",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.835724,
+          "score": 0.640761
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.8598,
+          "score": 0.8598,
+          "place": 1
+        },
+        {
+          "text": "VGG",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.789738,
+          "score": 0.620555
+        },
+        {
+          "text": "Inception",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.792208,
+          "score": 0.619762
+        },
+        {
+          "text": "MobileNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.841614,
+          "score": 0.65452
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.844845,
+          "score": 0.655012
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "DenseNet",
+        "ResNeXt",
+        "AlexNet"
+      ],
+      "pool": [
+        {
+          "text": "ResNeXt",
+          "origin": "E1",
+          "error": "неправильная ассоциация с ResNeXt",
+          "category": true,
+          "status": "выбран",
+          "base": 0.892473,
+          "score": 0.706098,
+          "place": 2
+        },
+        {
+          "text": "SENet",
+          "origin": "E1",
+          "error": "смешение с вниманием в сетях",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.819366,
+          "score": 0.642237
+        },
+        {
+          "text": "ResNeSt",
+          "origin": "E1",
+          "error": "ошибочное расширение ResNet",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.835724,
+          "score": 0.640761
+        },
+        {
+          "text": "AlexNet",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.88652,
+          "score": 0.696775,
+          "place": 3
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.8998,
+          "score": 0.8998,
+          "place": 1
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.884845,
+          "score": 0.695012
+        },
+        {
+          "text": "ResNeXt",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.892473
+        },
+        {
+          "text": "SENet",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.819366
+        },
+        {
+          "text": "SKNet",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.839268,
+          "score": 0.656163
+        },
+        {
+          "text": "ResNeSt",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.835724
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.8998
+        },
+        {
+          "text": "VGG",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.829738,
+          "score": 0.660555
+        }
+      ]
+    }
+  },
+  "e1-79": {
+    "E0": {
+      "selected": [
+        "ResNet",
+        "VGG",
+        "Inception"
+      ],
+      "pool": [
+        {
+          "text": "ResNet",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "VGG",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Inception",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "ResNet",
+        "EfficientNet",
+        "VisionTransformer"
+      ],
+      "pool": [
+        {
+          "text": "ResNet",
+          "origin": "E1",
+          "error": "перепутал свертку с транспонированием"
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E1",
+          "error": "неправильно понял структуру свертки"
+        },
+        {
+          "text": "VisionTransformer",
+          "origin": "E1",
+          "error": "смешал концепцию с глубоким обучением"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "AlexNet",
+        "DenseNet",
+        "EfficientNet"
+      ],
+      "pool": [
+        {
+          "text": "AlexNet",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "MobileNetV2",
+        "ShuffleNet",
+        "DenseNet"
+      ],
+      "pool": [
+        {
+          "text": "ResNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.847315,
+          "score": 0.662947
+        },
+        {
+          "text": "VGG",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.787626,
+          "score": 0.619425
+        },
+        {
+          "text": "Inception",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.78624,
+          "score": 0.616029
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.861039,
+          "score": 0.672261,
+          "place": 3
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.858632,
+          "score": 0.671513
+        },
+        {
+          "text": "SqueezeNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.860388,
+          "score": 0.66996
+        },
+        {
+          "text": "ShuffleNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.863762,
+          "score": 0.681428,
+          "place": 2
+        },
+        {
+          "text": "MobileNetV2",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.876315,
+          "score": 0.876315,
+          "place": 1
+        },
+        {
+          "text": "PNASNet",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.851305,
+          "score": 0.666705
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "DenseNet",
+        "SqueezeNet",
+        "EfficientNet"
+      ],
+      "pool": [
+        {
+          "text": "ResNet",
+          "origin": "E1",
+          "error": "перепутал свертку с транспонированием",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.887315,
+          "score": 0.697176
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E1",
+          "error": "неправильно понял структуру свертки",
+          "category": true,
+          "status": "выбран",
+          "base": 0.898632,
+          "score": 0.708799,
+          "place": 3
+        },
+        {
+          "text": "VisionTransformer",
+          "origin": "E1",
+          "error": "смешал концепцию с глубоким обучением",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.849874,
+          "score": 0.666195
+        },
+        {
+          "text": "AlexNet",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.893208,
+          "score": 0.703463
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.901039,
+          "score": 0.901039,
+          "place": 1
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.898632
+        },
+        {
+          "text": "ResNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.887315
+        },
+        {
+          "text": "VGG",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.827626,
+          "score": 0.659522
+        },
+        {
+          "text": "Inception",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.78624,
+          "score": 0.614851
+        },
+        {
+          "text": "DenseNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.901039
+        },
+        {
+          "text": "EfficientNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.898632
+        },
+        {
+          "text": "SqueezeNet",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.900388,
+          "score": 0.710555,
+          "place": 2
+        }
+      ]
+    }
+  },
+  "e1-137": {
+    "E0": {
+      "selected": [
+        "RoI Pool",
+        "FPN",
+        "RPN"
+      ],
+      "pool": [
+        {
+          "text": "RoI Pool",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "FPN",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "RPN",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "RoI Pool",
+        "RPN",
+        "RoI Crop"
+      ],
+      "pool": [
+        {
+          "text": "RoI Pool",
+          "origin": "E1",
+          "error": "неправильное понимание RoI Pool"
+        },
+        {
+          "text": "RPN",
+          "origin": "E1",
+          "error": "смешение с RPN"
+        },
+        {
+          "text": "RoI Crop",
+          "origin": "E1",
+          "error": "ошибочное смещение координат"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "Deformable RoI Pooling",
+        "PSRoI Pooling",
+        "RoI Pooling"
+      ],
+      "pool": [
+        {
+          "text": "Deformable RoI Pooling",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "PSRoI Pooling",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "RoI Pooling",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "RoI Pool",
+        "Feature Map",
+        "Deformable Conv"
+      ],
+      "pool": [
+        {
+          "text": "RoI Pool",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.844543,
+          "score": 0.844543,
+          "place": 1
+        },
+        {
+          "text": "Feature Map",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.840865,
+          "score": 0.661065,
+          "place": 2
+        },
+        {
+          "text": "Anchor Box",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.822168,
+          "score": 0.6426
+        },
+        {
+          "text": "NMS",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.790729,
+          "score": 0.622198
+        },
+        {
+          "text": "Softmax",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.815659,
+          "score": 0.638506
+        },
+        {
+          "text": "Loss Function",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.814784,
+          "score": 0.63814
+        },
+        {
+          "text": "Focal Loss",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.81494,
+          "score": 0.635991
+        },
+        {
+          "text": "Deformable Conv",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.83234,
+          "score": 0.653743,
+          "place": 3
+        },
+        {
+          "text": "Spatial Pyramid",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.818132,
+          "score": 0.635822
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "RoI Pooling",
+        "Deformable RoI Pooling",
+        "PSRoI Pooling"
+      ],
+      "pool": [
+        {
+          "text": "RoI Pool",
+          "origin": "E1",
+          "error": "неправильное понимание RoI Pool",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.844543,
+          "score": 0.650451
+        },
+        {
+          "text": "RPN",
+          "origin": "E1",
+          "error": "смешение с RPN",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.798689,
+          "score": 0.629449
+        },
+        {
+          "text": "RoI Crop",
+          "origin": "E1",
+          "error": "ошибочное смещение координат",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.848841,
+          "score": 0.660814
+        },
+        {
+          "text": "Deformable RoI Pooling",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.890477,
+          "score": 0.6984,
+          "place": 2
+        },
+        {
+          "text": "PSRoI Pooling",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.878421,
+          "score": 0.682683,
+          "place": 3
+        },
+        {
+          "text": "RoI Pooling",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.897054,
+          "score": 0.897054,
+          "place": 1
+        },
+        {
+          "text": "RoI Pool",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.844543
+        },
+        {
+          "text": "Feature Map",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.840865,
+          "score": 0.661619
+        },
+        {
+          "text": "Anchor Box",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.822168,
+          "score": 0.643204
+        },
+        {
+          "text": "NMS",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.790729,
+          "score": 0.623692
+        },
+        {
+          "text": "Softmax",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.815659,
+          "score": 0.641821
+        },
+        {
+          "text": "Loss Function",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.814784,
+          "score": 0.637908
+        }
+      ]
+    }
+  },
+  "n3-20": {
+    "E0": {
+      "selected": [
+        "GRU",
+        "RNN",
+        "Elman"
+      ],
+      "pool": [
+        {
+          "text": "GRU",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "RNN",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Elman",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "GRU",
+        "RNN",
+        "Elman"
+      ],
+      "pool": [
+        {
+          "text": "GRU",
+          "origin": "E1",
+          "error": "GRU"
+        },
+        {
+          "text": "RNN",
+          "origin": "E1",
+          "error": "RNN"
+        },
+        {
+          "text": "Elman",
+          "origin": "E1",
+          "error": "Elman"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "Elman RNN",
+        "GRU",
+        "Jordan RNN"
+      ],
+      "pool": [
+        {
+          "text": "Elman RNN",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "GRU",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Jordan RNN",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "Stacked RNN",
+        "Transformer",
+        "Dense Network"
+      ],
+      "pool": [
+        {
+          "text": "GRU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.791596,
+          "score": 0.619083
+        },
+        {
+          "text": "RNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.793585,
+          "score": 0.609771
+        },
+        {
+          "text": "CNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.78172,
+          "score": 0.607298
+        },
+        {
+          "text": "Elman",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.768709,
+          "score": 0.606237
+        },
+        {
+          "text": "BiRNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.798479,
+          "score": 0.616104
+        },
+        {
+          "text": "Stacked RNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.820177,
+          "score": 0.820177,
+          "place": 1
+        },
+        {
+          "text": "Vanilla RNN",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.807763,
+          "score": 0.619373
+        },
+        {
+          "text": "Dense Network",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.806255,
+          "score": 0.623187,
+          "place": 3
+        },
+        {
+          "text": "Transformer",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.816193,
+          "score": 0.641474,
+          "place": 2
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "Elman RNN",
+        "GRU",
+        "Jordan RNN"
+      ],
+      "pool": [
+        {
+          "text": "GRU",
+          "origin": "E1",
+          "error": "GRU",
+          "category": true,
+          "status": "выбран",
+          "base": 0.831596,
+          "score": 0.661506,
+          "place": 2
+        },
+        {
+          "text": "RNN",
+          "origin": "E1",
+          "error": "RNN",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.793585,
+          "score": 0.614602
+        },
+        {
+          "text": "Elman",
+          "origin": "E1",
+          "error": "Elman",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.768709,
+          "score": 0.589179
+        },
+        {
+          "text": "Elman RNN",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.851211,
+          "score": 0.851211,
+          "place": 1
+        },
+        {
+          "text": "GRU",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.831596
+        },
+        {
+          "text": "Jordan RNN",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.842557,
+          "score": 0.653385,
+          "place": 3
+        },
+        {
+          "text": "GRU",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.831596
+        },
+        {
+          "text": "RNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.793585
+        },
+        {
+          "text": "CNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.78172,
+          "score": 0.609598
+        },
+        {
+          "text": "Elman",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.768709
+        },
+        {
+          "text": "BiRNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.798479,
+          "score": 0.619123
+        },
+        {
+          "text": "Stacked RNN",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.820177,
+          "score": 0.63374
+        }
+      ]
+    }
+  },
+  "n3-94": {
+    "E0": {
+      "selected": [
+        "Cross-attention",
+        "Multi-head attention",
+        "Temporal attention"
+      ],
+      "pool": [
+        {
+          "text": "Cross-attention",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Temporal attention",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "Cross-attention",
+        "Multi-head attention",
+        "Temporal attention"
+      ],
+      "pool": [
+        {
+          "text": "Cross-attention",
+          "origin": "E1",
+          "error": "Cross-attention"
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E1",
+          "error": "Multi-head attention"
+        },
+        {
+          "text": "Temporal attention",
+          "origin": "E1",
+          "error": "Temporal attention"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "Additive attention",
+        "Cross-attention",
+        "Multi-head attention"
+      ],
+      "pool": [
+        {
+          "text": "Additive attention",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Cross-attention",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "Self-attention mechanism",
+        "Cross-attention",
+        "Temporal attention"
+      ],
+      "pool": [
+        {
+          "text": "Cross-attention",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.867888,
+          "score": 0.683748,
+          "place": 2
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "ниже порога отбора",
+          "base": 0.844019,
+          "score": 0.657462
+        },
+        {
+          "text": "Temporal attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.847237,
+          "score": 0.664355,
+          "place": 3
+        },
+        {
+          "text": "Local attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.835204,
+          "score": 0.655861
+        },
+        {
+          "text": "Global attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.833417,
+          "score": 0.651416
+        },
+        {
+          "text": "Feed-forward attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.842196,
+          "score": 0.658124
+        },
+        {
+          "text": "Self-attention mechanism",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.876137,
+          "score": 0.876137,
+          "place": 1
+        },
+        {
+          "text": "Residual attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.848288,
+          "score": 0.661998
+        },
+        {
+          "text": "Dense attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.83189,
+          "score": 0.650175
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "Cross-attention",
+        "Additive attention",
+        "Multi-head attention"
+      ],
+      "pool": [
+        {
+          "text": "Cross-attention",
+          "origin": "E1",
+          "error": "Cross-attention",
+          "category": true,
+          "status": "выбран",
+          "base": 0.907888,
+          "score": 0.907888,
+          "place": 1
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E1",
+          "error": "Multi-head attention",
+          "category": true,
+          "status": "выбран",
+          "base": 0.884019,
+          "score": 0.697462,
+          "place": 3
+        },
+        {
+          "text": "Temporal attention",
+          "origin": "E1",
+          "error": "Temporal attention",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.847237,
+          "score": 0.659818
+        },
+        {
+          "text": "Additive attention",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.881907,
+          "score": 0.699355,
+          "place": 2
+        },
+        {
+          "text": "Cross-attention",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.907888
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.884019
+        },
+        {
+          "text": "Cross-attention",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.907888
+        },
+        {
+          "text": "Multi-head attention",
+          "origin": "E3",
+          "error": "",
+          "category": true,
+          "status": "повтор",
+          "base": 0.884019
+        },
+        {
+          "text": "Temporal attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.847237
+        },
+        {
+          "text": "Local attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.835204,
+          "score": 0.650566
+        },
+        {
+          "text": "Global attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.833417,
+          "score": 0.647322
+        },
+        {
+          "text": "Feed-forward attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.842196,
+          "score": 0.657119
+        }
+      ]
+    }
+  },
+  "n3-134": {
+    "E0": {
+      "selected": [
+        "Grouped-Query Attention",
+        "Self-Attention Cache",
+        "Positional KV Buffer"
+      ],
+      "pool": [
+        {
+          "text": "Grouped-Query Attention",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Self-Attention Cache",
+          "origin": "E0",
+          "error": ""
+        },
+        {
+          "text": "Positional KV Buffer",
+          "origin": "E0",
+          "error": ""
+        }
+      ]
+    },
+    "E1": {
+      "selected": [
+        "Grouped-Query Attention",
+        "Weighted-KV-Cache",
+        "Sequential-KV-Cache"
+      ],
+      "pool": [
+        {
+          "text": "Grouped-Query Attention",
+          "origin": "E1",
+          "error": "группированный запрос"
+        },
+        {
+          "text": "Weighted-KV-Cache",
+          "origin": "E1",
+          "error": "взвешенный кэш"
+        },
+        {
+          "text": "Sequential-KV-Cache",
+          "origin": "E1",
+          "error": "последовательный кэш"
+        }
+      ]
+    },
+    "E2": {
+      "selected": [
+        "Кэш весов",
+        "Кэш запросов",
+        "Кэш логитов"
+      ],
+      "pool": [
+        {
+          "text": "Кэш весов",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Кэш запросов",
+          "origin": "E2",
+          "error": ""
+        },
+        {
+          "text": "Кэш логитов",
+          "origin": "E2",
+          "error": ""
+        }
+      ]
+    },
+    "E3": {
+      "selected": [
+        "Query-Value Cache",
+        "Positional KV Buffer",
+        "Value-Key Buffer"
+      ],
+      "pool": [
+        {
+          "text": "Grouped-Query Attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.822885,
+          "score": 0.638878
+        },
+        {
+          "text": "Self-Attention Cache",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.831663,
+          "score": 0.645819
+        },
+        {
+          "text": "Value-Key Buffer",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.857094,
+          "score": 0.667912,
+          "place": 3
+        },
+        {
+          "text": "Token-Value Storage",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.853907,
+          "score": 0.666637
+        },
+        {
+          "text": "Attention Memory",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.81067,
+          "score": 0.632828
+        },
+        {
+          "text": "Query-Value Cache",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.858132,
+          "score": 0.858132,
+          "place": 1
+        },
+        {
+          "text": "Positional KV Buffer",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "выбран",
+          "base": 0.852191,
+          "score": 0.670158,
+          "place": 2
+        },
+        {
+          "text": "Dynamic KV Storage",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.846842,
+          "score": 0.659465
+        },
+        {
+          "text": "Sequence Memory",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.828688,
+          "score": 0.646495
+        }
+      ]
+    },
+    "E4": {
+      "selected": [
+        "Кэш запросов",
+        "Кэш логитов",
+        "Кэш весов"
+      ],
+      "pool": [
+        {
+          "text": "Grouped-Query Attention",
+          "origin": "E1",
+          "error": "группированный запрос",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.822885,
+          "score": 0.643719
+        },
+        {
+          "text": "Weighted-KV-Cache",
+          "origin": "E1",
+          "error": "взвешенный кэш",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.855345,
+          "score": 0.676793
+        },
+        {
+          "text": "Sequential-KV-Cache",
+          "origin": "E1",
+          "error": "последовательный кэш",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.857953,
+          "score": 0.678664
+        },
+        {
+          "text": "Кэш весов",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.908029,
+          "score": 0.716946,
+          "place": 3
+        },
+        {
+          "text": "Кэш запросов",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.914209,
+          "score": 0.914209,
+          "place": 1
+        },
+        {
+          "text": "Кэш логитов",
+          "origin": "E2",
+          "error": "",
+          "category": true,
+          "status": "выбран",
+          "base": 0.913666,
+          "score": 0.723338,
+          "place": 2
+        },
+        {
+          "text": "Grouped-Query Attention",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "повтор",
+          "base": 0.822885
+        },
+        {
+          "text": "Self-Attention Cache",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.831663,
+          "score": 0.653651
+        },
+        {
+          "text": "Value-Key Buffer",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.857094,
+          "score": 0.67882
+        },
+        {
+          "text": "Token-Value Storage",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.853907,
+          "score": 0.675957
+        },
+        {
+          "text": "Attention Memory",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.81067,
+          "score": 0.636871
+        },
+        {
+          "text": "Query-Value Cache",
+          "origin": "E3",
+          "error": "",
+          "category": false,
+          "status": "ниже порога отбора",
+          "base": 0.858132,
+          "score": 0.673363
+        }
+      ]
+    }
+  }
+}

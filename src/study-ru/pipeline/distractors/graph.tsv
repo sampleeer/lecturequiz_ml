@@ -1,0 +1,9 @@
+Логическая операция	XOR|исключающее ИЛИ	AND|И	OR|ИЛИ	NAND|И-НЕ	NOR|ИЛИ-НЕ	XNOR|эквивалентность
+Активация	ReLU|Rectified Linear Unit	Leaky ReLU|LReLU	PReLU|Parametric ReLU	ELU	GELU	Sigmoid|сигмоида	Tanh|гиперболический тангенс	Softplus	Swish|SiLU
+Вычисление производных	Backpropagation|backprop|обратное распространение ошибки|метод обратного распространения ошибки|обратный режим автоматического дифференцирования|reverse mode autodiff	Forward-mode autodiff|прямой режим автоматического дифференцирования	Метод конечных разностей|Finite differences	Символьное дифференцирование|Symbolic differentiation	Метод комплексного шага
+Оптимизация	SGD|стохастический градиентный спуск	Momentum|метод моментов|метод импульса|метод тяжёлого шарика	NAG|Nesterov|ускорение Нестерова|метод Нестерова	AdaGrad	RMSProp	Adam	AdamW	Nadam|Nesterov Adam	AdaDelta	AdaMax
+Архитектура CNN	ResNet|Residual Network|Residual Networks	ResNeXt	DenseNet	VGG	AlexNet	GoogLeNet|Inception v1	MobileNet	ShuffleNet	EfficientNet	SqueezeNet	Xception
+Извлечение признаков областей	RoI Align	RoI Pooling	RoI Warp	Deformable RoI Pooling	PSRoI Pooling|Position-sensitive RoI Pooling
+Рекуррентный блок	LSTM|Long Short-Term Memory	GRU|Gated Recurrent Unit	Elman RNN|сеть Элмана	Jordan RNN|сеть Джордана	Simple RNN|Vanilla RNN	SRU|Simple Recurrent Unit
+Механизм внимания	Self-attention|самовнимание|внутреннее внимание	Cross-attention|перекрёстное внимание	Multi-head attention|многоголовое внимание	Additive attention|аддитивное внимание	Scaled dot-product attention|масштабированное скалярное внимание
+Кэширование при инференсе	KV-кэш|KV cache|KV-кеш|кэш ключей и значений|key value cache	Кэш эмбеддингов|Embedding cache	Кэш логитов|Logit cache	Кэш весов|Weight cache	Кэш запросов|Query cache

@@ -1,0 +1,296 @@
+{
+  "key": {
+    "direct": {
+      "total": 30,
+      "available": 26,
+      "ready": 19,
+      "ready_text": 13
+    },
+    "routing": {
+      "total": 30,
+      "available": 30,
+      "ready": 23,
+      "ready_text": 13,
+      "paired": {
+        "n": 30,
+        "a": 19,
+        "b": 23,
+        "wins": 4,
+        "losses": 0,
+        "delta_pp": 13.33,
+        "p_exact": 0.125
+      }
+    },
+    "split": {
+      "total": 30,
+      "available": 29,
+      "ready": 24,
+      "ready_text": 14,
+      "paired": {
+        "n": 30,
+        "a": 19,
+        "b": 24,
+        "wins": 9,
+        "losses": 4,
+        "delta_pp": 16.67,
+        "p_exact": 0.266845703125
+      }
+    },
+    "last": {
+      "total": 30,
+      "available": 29,
+      "ready": 25,
+      "ready_text": 15,
+      "paired": {
+        "n": 30,
+        "a": 19,
+        "b": 25,
+        "wins": 10,
+        "losses": 4,
+        "delta_pp": 20.0,
+        "p_exact": 0.1795654296875
+      }
+    },
+    "checked": {
+      "total": 30,
+      "available": 11,
+      "ready": 11,
+      "ready_text": 1,
+      "paired": {
+        "n": 30,
+        "a": 19,
+        "b": 11,
+        "wins": 5,
+        "losses": 13,
+        "delta_pp": -26.67,
+        "p_exact": 0.09625244140625
+      }
+    },
+    "repaired": {
+      "total": 30,
+      "available": 12,
+      "ready": 12,
+      "ready_text": 2,
+      "paired": {
+        "n": 30,
+        "a": 19,
+        "b": 12,
+        "wins": 5,
+        "losses": 12,
+        "delta_pp": -23.33,
+        "p_exact": 0.143463134765625
+      }
+    },
+    "guarded": {
+      "total": 30,
+      "available": 10,
+      "ready": 10,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 19,
+        "b": 10,
+        "wins": 4,
+        "losses": 13,
+        "delta_pp": -30.0,
+        "p_exact": 0.049041748046875
+      }
+    }
+  },
+  "unique": {
+    "direct": {
+      "total": 30,
+      "available": 26,
+      "ready": 14,
+      "ready_text": 10
+    },
+    "routing": {
+      "total": 30,
+      "available": 30,
+      "ready": 20,
+      "ready_text": 10,
+      "paired": {
+        "n": 30,
+        "a": 14,
+        "b": 20,
+        "wins": 6,
+        "losses": 0,
+        "delta_pp": 20.0,
+        "p_exact": 0.03125
+      }
+    },
+    "split": {
+      "total": 30,
+      "available": 29,
+      "ready": 17,
+      "ready_text": 7,
+      "paired": {
+        "n": 30,
+        "a": 14,
+        "b": 17,
+        "wins": 8,
+        "losses": 5,
+        "delta_pp": 10.0,
+        "p_exact": 0.5810546875
+      }
+    },
+    "last": {
+      "total": 30,
+      "available": 29,
+      "ready": 19,
+      "ready_text": 9,
+      "paired": {
+        "n": 30,
+        "a": 14,
+        "b": 19,
+        "wins": 11,
+        "losses": 6,
+        "delta_pp": 16.67,
+        "p_exact": 0.332305908203125
+      }
+    },
+    "checked": {
+      "total": 30,
+      "available": 11,
+      "ready": 10,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 14,
+        "b": 10,
+        "wins": 6,
+        "losses": 10,
+        "delta_pp": -13.33,
+        "p_exact": 0.454498291015625
+      }
+    },
+    "repaired": {
+      "total": 30,
+      "available": 12,
+      "ready": 11,
+      "ready_text": 1,
+      "paired": {
+        "n": 30,
+        "a": 14,
+        "b": 11,
+        "wins": 7,
+        "losses": 10,
+        "delta_pp": -10.0,
+        "p_exact": 0.629058837890625
+      }
+    },
+    "guarded": {
+      "total": 30,
+      "available": 10,
+      "ready": 10,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 14,
+        "b": 10,
+        "wins": 6,
+        "losses": 10,
+        "delta_pp": -13.33,
+        "p_exact": 0.454498291015625
+      }
+    }
+  },
+  "ready": {
+    "direct": {
+      "total": 30,
+      "available": 26,
+      "ready": 1,
+      "ready_text": 0
+    },
+    "routing": {
+      "total": 30,
+      "available": 30,
+      "ready": 8,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 1,
+        "b": 8,
+        "wins": 7,
+        "losses": 0,
+        "delta_pp": 23.33,
+        "p_exact": 0.015625
+      }
+    },
+    "split": {
+      "total": 30,
+      "available": 29,
+      "ready": 9,
+      "ready_text": 1,
+      "paired": {
+        "n": 30,
+        "a": 1,
+        "b": 9,
+        "wins": 8,
+        "losses": 0,
+        "delta_pp": 26.67,
+        "p_exact": 0.0078125
+      }
+    },
+    "last": {
+      "total": 30,
+      "available": 29,
+      "ready": 8,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 1,
+        "b": 8,
+        "wins": 7,
+        "losses": 0,
+        "delta_pp": 23.33,
+        "p_exact": 0.015625
+      }
+    },
+    "checked": {
+      "total": 30,
+      "available": 11,
+      "ready": 8,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 1,
+        "b": 8,
+        "wins": 7,
+        "losses": 0,
+        "delta_pp": 23.33,
+        "p_exact": 0.015625
+      }
+    },
+    "repaired": {
+      "total": 30,
+      "available": 12,
+      "ready": 8,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 1,
+        "b": 8,
+        "wins": 7,
+        "losses": 0,
+        "delta_pp": 23.33,
+        "p_exact": 0.015625
+      }
+    },
+    "guarded": {
+      "total": 30,
+      "available": 10,
+      "ready": 8,
+      "ready_text": 0,
+      "paired": {
+        "n": 30,
+        "a": 1,
+        "b": 8,
+        "wins": 7,
+        "losses": 0,
+        "delta_pp": 23.33,
+        "p_exact": 0.015625
+      }
+    }
+  }
+}

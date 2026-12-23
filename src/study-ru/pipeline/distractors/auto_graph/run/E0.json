@@ -1,0 +1,10 @@
+{
+  "e2-13": "[\"ResNet\", \"VGG\", \"DenseNet\"]",
+  "e2-24": "[\"FPN\",\"SegNet\",\"DeepLab\"]",
+  "e2-54": "[\"TrackSORT\", \"OnlineSORT\", \"FusionSORT\"]",
+  "e2-58": "[\"MOTA\", \"IDF\", \"DET\"]",
+  "e6-22": "[\"SIIM\", \"SISIM\", \"SSIN\"]",
+  "e6-28": "[\"FIDScore\", \"IScore\", \"InceptionScore\"]",
+  "e6-33": "[\"CLIPScore\", \"LatentScore\", \"TextualInversion\"]",
+  "e6-69": "[\"DeepMat\", \"PortraMat\", \"MattingNet\"]"
+}

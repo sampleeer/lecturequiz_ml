@@ -1,0 +1,558 @@
+[
+  {
+    "id": "n1-90",
+    "text": "AdaBound"
+  },
+  {
+    "id": "n1-90",
+    "text": "Nesterov"
+  },
+  {
+    "id": "e1-137",
+    "text": "Focal Loss"
+  },
+  {
+    "id": "n1-37",
+    "text": "Hardswish"
+  },
+  {
+    "id": "n1-90",
+    "text": "Adagrad"
+  },
+  {
+    "id": "n3-20",
+    "text": "Jordan RNN"
+  },
+  {
+    "id": "e1-79",
+    "text": "Inception"
+  },
+  {
+    "id": "e1-73",
+    "text": "MobileNet"
+  },
+  {
+    "id": "n1-37",
+    "text": "Swish"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adamax"
+  },
+  {
+    "id": "n3-134",
+    "text": "Кэш весов"
+  },
+  {
+    "id": "e1-137",
+    "text": "Feature Map"
+  },
+  {
+    "id": "n1-101",
+    "text": "RMSprop"
+  },
+  {
+    "id": "n1-68",
+    "text": "Метод комплексного шага"
+  },
+  {
+    "id": "n3-20",
+    "text": "Transformer"
+  },
+  {
+    "id": "e1-79",
+    "text": "VisionTransformer"
+  },
+  {
+    "id": "n1-37",
+    "text": "PReLU"
+  },
+  {
+    "id": "n3-134",
+    "text": "Attention Memory"
+  },
+  {
+    "id": "n1-26",
+    "text": "NAND with delay"
+  },
+  {
+    "id": "n3-94",
+    "text": "Additive attention"
+  },
+  {
+    "id": "n3-94",
+    "text": "Self-attention mechanism"
+  },
+  {
+    "id": "n3-134",
+    "text": "Dynamic KV Storage"
+  },
+  {
+    "id": "n3-94",
+    "text": "Dense attention"
+  },
+  {
+    "id": "n3-134",
+    "text": "Sequence Memory"
+  },
+  {
+    "id": "n1-68",
+    "text": "Метод конечных разностей"
+  },
+  {
+    "id": "e1-79",
+    "text": "SqueezeNet"
+  },
+  {
+    "id": "n1-68",
+    "text": "reverse pass"
+  },
+  {
+    "id": "n3-134",
+    "text": "Кэш логитов"
+  },
+  {
+    "id": "n1-90",
+    "text": "Adam"
+  },
+  {
+    "id": "n3-94",
+    "text": "Multi-head attention"
+  },
+  {
+    "id": "n1-101",
+    "text": "Momentum"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaBelief"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adagrad"
+  },
+  {
+    "id": "e1-79",
+    "text": "AlexNet"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaMax"
+  },
+  {
+    "id": "e1-79",
+    "text": "DenseNet"
+  },
+  {
+    "id": "e1-79",
+    "text": "PNASNet"
+  },
+  {
+    "id": "e1-73",
+    "text": "SKNet"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "n3-20",
+    "text": "Vanilla RNN"
+  },
+  {
+    "id": "n1-37",
+    "text": "Linear"
+  },
+  {
+    "id": "e1-73",
+    "text": "Inception"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "e1-137",
+    "text": "Anchor Box"
+  },
+  {
+    "id": "n1-37",
+    "text": "Softmax"
+  },
+  {
+    "id": "e1-79",
+    "text": "ShuffleNet"
+  },
+  {
+    "id": "n1-26",
+    "text": "XOR"
+  },
+  {
+    "id": "n3-94",
+    "text": "Feed-forward attention"
+  },
+  {
+    "id": "n3-94",
+    "text": "Temporal attention"
+  },
+  {
+    "id": "n1-101",
+    "text": "Nesterov"
+  },
+  {
+    "id": "n1-68",
+    "text": "Stochastic optimization"
+  },
+  {
+    "id": "n1-37",
+    "text": "Softplus"
+  },
+  {
+    "id": "e1-73",
+    "text": "EfficientNet"
+  },
+  {
+    "id": "n1-68",
+    "text": "data backward"
+  },
+  {
+    "id": "n3-134",
+    "text": "Кэш запросов"
+  },
+  {
+    "id": "n3-134",
+    "text": "Sequential-KV-Cache"
+  },
+  {
+    "id": "n1-26",
+    "text": "OR"
+  },
+  {
+    "id": "n1-68",
+    "text": "Forward propagation"
+  },
+  {
+    "id": "n3-20",
+    "text": "Elman"
+  },
+  {
+    "id": "n1-95",
+    "text": "Momentum"
+  },
+  {
+    "id": "e1-137",
+    "text": "NMS"
+  },
+  {
+    "id": "e1-137",
+    "text": "Spatial Pyramid"
+  },
+  {
+    "id": "n3-20",
+    "text": "Stacked RNN"
+  },
+  {
+    "id": "e1-137",
+    "text": "FPN"
+  },
+  {
+    "id": "e1-73",
+    "text": "DenseNet"
+  },
+  {
+    "id": "n3-20",
+    "text": "BiRNN"
+  },
+  {
+    "id": "n1-68",
+    "text": "Layer normalization"
+  },
+  {
+    "id": "e1-137",
+    "text": "PSRoI Pooling"
+  },
+  {
+    "id": "n1-90",
+    "text": "AdaGrad"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Pool"
+  },
+  {
+    "id": "n1-26",
+    "text": "XOR with noise"
+  },
+  {
+    "id": "n1-90",
+    "text": "FTRL"
+  },
+  {
+    "id": "n1-37",
+    "text": "Tanh"
+  },
+  {
+    "id": "n1-26",
+    "text": "NOR"
+  },
+  {
+    "id": "n3-134",
+    "text": "Value-Key Buffer"
+  },
+  {
+    "id": "n1-68",
+    "text": "Forward-mode autodiff"
+  },
+  {
+    "id": "n3-134",
+    "text": "Self-Attention Cache"
+  },
+  {
+    "id": "e1-79",
+    "text": "MobileNetV2"
+  },
+  {
+    "id": "n1-101",
+    "text": "Ftrl"
+  },
+  {
+    "id": "n3-134",
+    "text": "Grouped-Query Attention"
+  },
+  {
+    "id": "n1-90",
+    "text": "LAMB"
+  },
+  {
+    "id": "n1-68",
+    "text": "Gradient descent"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdamRobinson"
+  },
+  {
+    "id": "n1-37",
+    "text": "ELU"
+  },
+  {
+    "id": "e1-73",
+    "text": "ResNeSt"
+  },
+  {
+    "id": "n1-95",
+    "text": "Adam"
+  },
+  {
+    "id": "n1-26",
+    "text": "NOT"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdamSimpson"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaLSTM"
+  },
+  {
+    "id": "e1-137",
+    "text": "RPN"
+  },
+  {
+    "id": "n1-68",
+    "text": "layer-wise update"
+  },
+  {
+    "id": "n1-68",
+    "text": "Weight initialization"
+  },
+  {
+    "id": "n3-94",
+    "text": "Global attention"
+  },
+  {
+    "id": "n1-101",
+    "text": "Adam"
+  },
+  {
+    "id": "n3-94",
+    "text": "Residual attention"
+  },
+  {
+    "id": "n1-95",
+    "text": "AdaRing"
+  },
+  {
+    "id": "n1-101",
+    "text": "SGD"
+  },
+  {
+    "id": "n3-20",
+    "text": "RNN"
+  },
+  {
+    "id": "n1-37",
+    "text": "Sigmoid"
+  },
+  {
+    "id": "e1-79",
+    "text": "EfficientNet"
+  },
+  {
+    "id": "e1-73",
+    "text": "ResNeXt"
+  },
+  {
+    "id": "e1-73",
+    "text": "SENet"
+  },
+  {
+    "id": "n1-68",
+    "text": "Batch gradient"
+  },
+  {
+    "id": "n3-94",
+    "text": "Cross-attention"
+  },
+  {
+    "id": "n1-68",
+    "text": "Learning rate scheduling"
+  },
+  {
+    "id": "n1-26",
+    "text": "AND"
+  },
+  {
+    "id": "e1-79",
+    "text": "VGG"
+  },
+  {
+    "id": "n1-90",
+    "text": "RMSprop"
+  },
+  {
+    "id": "n3-20",
+    "text": "CNN"
+  },
+  {
+    "id": "n3-20",
+    "text": "GRU"
+  },
+  {
+    "id": "n3-20",
+    "text": "Dense Network"
+  },
+  {
+    "id": "n3-134",
+    "text": "Query-Value Cache"
+  },
+  {
+    "id": "n1-26",
+    "text": "XNOR"
+  },
+  {
+    "id": "n1-37",
+    "text": "GELU"
+  },
+  {
+    "id": "n1-90",
+    "text": "AdaDelta"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdaGrad"
+  },
+  {
+    "id": "n1-101",
+    "text": "AdamSaruya"
+  },
+  {
+    "id": "e1-137",
+    "text": "Deformable Conv"
+  },
+  {
+    "id": "n3-134",
+    "text": "Token-Value Storage"
+  },
+  {
+    "id": "n1-37",
+    "text": "Leaky ReLU"
+  },
+  {
+    "id": "n3-134",
+    "text": "Weighted-KV-Cache"
+  },
+  {
+    "id": "n1-68",
+    "text": "Momentum method"
+  },
+  {
+    "id": "e1-137",
+    "text": "Softmax"
+  },
+  {
+    "id": "n3-94",
+    "text": "Local attention"
+  },
+  {
+    "id": "n1-26",
+    "text": "NAND"
+  },
+  {
+    "id": "n1-95",
+    "text": "Ftrl"
+  },
+  {
+    "id": "n1-68",
+    "text": "Adam optimization"
+  },
+  {
+    "id": "e1-79",
+    "text": "ResNet"
+  },
+  {
+    "id": "e1-137",
+    "text": "Loss Function"
+  },
+  {
+    "id": "n1-90",
+    "text": "SGD"
+  },
+  {
+    "id": "n3-20",
+    "text": "Elman RNN"
+  },
+  {
+    "id": "n3-134",
+    "text": "Positional KV Buffer"
+  },
+  {
+    "id": "n1-95",
+    "text": "RMSProp"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Crop"
+  },
+  {
+    "id": "e1-137",
+    "text": "Deformable RoI Pooling"
+  },
+  {
+    "id": "e1-137",
+    "text": "RoI Pooling"
+  },
+  {
+    "id": "n1-95",
+    "text": "Nesterov"
+  },
+  {
+    "id": "e1-73",
+    "text": "AlexNet"
+  },
+  {
+    "id": "e1-73",
+    "text": "VGG"
+  }
+]

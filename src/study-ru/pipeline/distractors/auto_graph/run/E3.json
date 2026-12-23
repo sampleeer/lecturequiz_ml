@@ -1,0 +1,10 @@
+{
+  "e2-13": "[\n  \"ResNet\",\n  \"VGG\",\n  \"DenseNet\",\n  \"Inception\",\n  \"Swin Transformer\",\n  \"EfficientNet\",\n  \"MobileNet\",\n  \"Vision Transformer\",\n  \"GAN\"\n]",
+  "e2-24": "[\"FPN\", \"DeepLab\", \"SegNet\", \"U-Net\", \"HRNet\", \"Mask R-CNN\", \"SqueezeNet\", \"DenseNet\", \"YOLOv5\"]",
+  "e2-54": "[\n  \"SORT\",\n  \"ByteTrack\",\n  \"FairMOT\",\n  \"SDP\",\n  \"KCF\",\n  \"MOT17\",\n  \"SiamRPN\",\n  \"DSSD\",\n  \"Faster R-CNN\"\n]",
+  "e2-58": "[\"MOTA\", \"MOTP\", \"IDF1\", \"DET\", \"ASS\", \"F1\", \"CIDE\", \"HOTA\", \"DPA\"]",
+  "e6-22": "[\n  \"SIIM\",\n  \"SSIN\",\n  \"MSIM\",\n  \"SISIM\",\n  \"SSIMD\",\n  \"SSIMF\",\n  \"SSIMC\",\n  \"SSIMN\",\n  \"SSIMX\"\n]",
+  "e6-28": "[\"FIDScore\", \"IScore\", \"InceptionScore\", \"LSUM\", \"BIScore\", \"VQScore\", \"MSEScore\", \"PerceptualScore\", \"CLIPDistance\"]",
+  "e6-33": "[\"CLIPScore\", \"BLIPScore\", \"Text2ImageScore\", \"DiffusionScore\", \"ViTScore\", \"PromptReward\", \"ImageCLIP\", \"TextReward\", \"VisionScore\"]",
+  "e6-69": "[\n  \"DeepMat\",\n  \"PortraMat\",\n  \"FaceMat\",\n  \"MattingNet\",\n  \"TrimatNet\",\n  \"HumanMat\",\n  \"RealMat\",\n  \"FastMat\",\n  \"EdgeMat\"\n]"
+}

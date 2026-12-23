@@ -1,0 +1,29 @@
+{
+  "model": "mlx-community/gemma-3-text-4b-it-4bit",
+  "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+  "model_sha": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6",
+  "letters": {
+    "A": [
+      236776
+    ],
+    "B": [
+      236799
+    ],
+    "C": [
+      236780
+    ],
+    "D": [
+      236796
+    ],
+    "E": [
+      236788
+    ]
+  },
+  "python": "3.12.0",
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.1"
+  },
+  "jobs_sha": "2695d81b028770cf58440867954fb602fdc20f609f60a2810ed64652261e082a"
+}

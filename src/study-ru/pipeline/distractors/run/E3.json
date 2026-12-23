@@ -1,0 +1,14 @@
+{
+  "n1-26": "[\"AND\", \"OR\", \"NAND\", \"NOR\", \"XNOR\", \"NOT\", \"NAND\", \"OR\", \"XOR\"]",
+  "n1-37": "[\"Sigmoid\", \"Tanh\", \"Softplus\", \"Leaky ReLU\", \"GELU\", \"Swish\", \"ELU\", \"Hardswish\", \"PReLU\"]",
+  "n1-68": "[\"Gradient descent\", \"Stochastic optimization\", \"Adam optimization\", \"Momentum method\", \"Learning rate scheduling\", \"Weight initialization\", \"Layer normalization\", \"Batch gradient\", \"Forward propagation\"]",
+  "n1-90": "[\n  \"Adam\",\n  \"RMSprop\",\n  \"AdaGrad\",\n  \"Nesterov\",\n  \"SGD\",\n  \"AdaDelta\",\n  \"FTRL\",\n  \"AdaBound\",\n  \"LAMB\"\n]",
+  "n1-95": "[\"RMSProp\", \"Adam\", \"AdaDelta\", \"Nesterov\", \"Ftrl\", \"Momentum\", \"AdaBelief\", \"AdaRing\", \"AdaLSTM\"]",
+  "n1-101": "[\"Adamax\", \"RMSprop\", \"AdaGrad\", \"SGD\", \"Ftrl\", \"Momentum\", \"AdaDelta\", \"Nesterov\", \"RMSprop\"]",
+  "e1-73": "[\"ResNeXt\", \"SENet\", \"SKNet\", \"ResNeSt\", \"DenseNet\", \"VGG\", \"Inception\", \"MobileNet\", \"EfficientNet\"]",
+  "e1-79": "[\"ResNet\", \"VGG\", \"Inception\", \"DenseNet\", \"EfficientNet\", \"SqueezeNet\", \"ShuffleNet\", \"MobileNetV2\", \"PNASNet\"]",
+  "e1-137": "[\n  \"RoI Pool\",\n  \"Feature Map\",\n  \"Anchor Box\",\n  \"NMS\",\n  \"Softmax\",\n  \"Loss Function\",\n  \"Focal Loss\",\n  \"Deformable Conv\",\n  \"Spatial Pyramid\"\n]",
+  "n3-20": "[\n  \"GRU\",\n  \"RNN\",\n  \"CNN\",\n  \"Elman\",\n  \"BiRNN\",\n  \"Stacked RNN\",\n  \"Vanilla RNN\",\n  \"Dense Network\",\n  \"Transformer\"\n]",
+  "n3-94": "[\"Cross-attention\", \"Multi-head attention\", \"Temporal attention\", \"Local attention\", \"Global attention\", \"Feed-forward attention\", \"Self-attention mechanism\", \"Residual attention\", \"Dense attention\"]",
+  "n3-134": "[\"Grouped-Query Attention\", \"Self-Attention Cache\", \"Value-Key Buffer\", \"Token-Value Storage\", \"Attention Memory\", \"Query-Value Cache\", \"Positional KV Buffer\", \"Dynamic KV Storage\", \"Sequence Memory\"]"
+}

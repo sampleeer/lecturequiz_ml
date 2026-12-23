@@ -1,0 +1,49 @@
+{
+  "n1-26": [
+    "XOR"
+  ],
+  "n1-37": [
+    "ReLU"
+  ],
+  "n1-95": [
+    "AdaGrad"
+  ],
+  "n1-101": [
+    "Nadam",
+    "optimizers"
+  ],
+  "e1-73": [
+    "ResNet"
+  ],
+  "e1-79": [
+    "MobileNet",
+    "Convolutional neural networks"
+  ],
+  "e1-137": [
+    "RoI Align"
+  ],
+  "n3-20": [
+    "LSTM",
+    "cₜ",
+    "hₜ"
+  ],
+  "e2-24": [
+    "PSPNet"
+  ],
+  "e2-54": [
+    "DeepSORT"
+  ],
+  "e2-58": [
+    "HOTA",
+    "HOTA"
+  ],
+  "e6-22": [
+    "SSIM"
+  ],
+  "e6-28": [
+    "CLIPScore"
+  ],
+  "e6-69": [
+    "Matting"
+  ]
+}

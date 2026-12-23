@@ -1,0 +1,150 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LectureQuiz v6 · Тест по лекции</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f2;color:#163936;font:17px/1.5 system-ui}main{max-width:855px;margin:auto;padding:28px 20px 70px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-weight:650;font-size:15px;margin-bottom:44px}header span{display:flex;align-items:center;gap:10px}svg{width:34px;height:34px}small,label,.meta,summary{font-size:14px;color:#516c68}h1{font-size:clamp(34px,6vw,54px);line-height:1.12;letter-spacing:-.04em;margin:12px 0 16px}h2{font-size:clamp(21px,3vw,26px);font-weight:580;line-height:1.35;letter-spacing:-.015em;margin:15px 0 22px}p{margin:12px 0}article{background:white;border:1px solid #dfe5df;border-radius:20px;padding:clamp(16px,4vw,32px);margin:22px 0}input,select,button{font:inherit;color:inherit;padding:12px 14px;background:white;border:1px solid #c9d6d1;border-radius:11px;max-width:100%}input,select{width:100%;margin-top:5px;color:#163936;font-size:16px}button,select,summary{cursor:pointer}button:enabled:hover{border-color:#16775f;background:#eef8ec}button.primary{color:white;background:#09634f;border-color:#09634f;font-weight:600}button.primary:hover:enabled{background:#154c40}button:disabled{cursor:default;opacity:1}.grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin:12px 0 20px}.wide{grid-column:1/-1}.link{background:none;border:none;text-decoration:underline;text-underline-offset:4px;padding:6px;color:#216b5a;font-size:14px}.query{display:flex;gap:9px;align-items:end;margin:14px 0}.query label{flex:1}.hint{font-size:14px;color:#506965}.err{color:#a73514;font-weight:550}.ans{display:flex;align-items:center;width:100%;text-align:left;margin:8px 0;gap:14px}.ans i{font:14px system-ui;color:#56746d}.good{border-color:#248967;background:#e4f6e8}.bad{border-color:#cf6146;background:#ffe8df}progress{width:100%;height:9px;accent-color:#14725b}blockquote{margin:14px 0 8px;padding:8px 18px;border-left:3px solid #de9959;color:#435e59}details{margin:15px 0;overflow-wrap:anywhere}code{font:14px monospace;overflow-wrap:anywhere}.kicker{color:#14725b;font-size:13px;font-weight:700;letter-spacing:.1em}hr{border:none;border-top:1px solid #dce5df;margin:22px 0}footer{margin-top:24px}.result{border-bottom:1px solid #e6ebe7;padding:12px 0}.result summary{color:#163936;font-size:16px}.strip{display:flex;gap:4px;margin:16px 0}.strip span{height:6px;flex:1;border-radius:3px}input:focus,button:focus-visible,select:focus{outline:3px solid #8cc9c1;outline-offset:2px}@media(max-width:600px){main{padding:18px 14px}.grid{grid-template-columns:1fr 1fr}.grid label:first-child{grid-column:1/-1}header{margin-bottom:26px}.query{flex-wrap:wrap}.query label{flex-basis:100%}.primary{width:100%}}
+small a{color:#09634f;font-weight:600;display:inline-block;margin:0 12px 6px 0}article{overflow-wrap:anywhere}button.ans{height:auto}button.link{white-space:normal}summary{cursor:pointer}select{max-width:100%}blockquote{white-space:pre-line}</style>
+<main><header><span><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#09634f"/><path d="M7 10h18M7 16h13M7 22h7" stroke="#dcffc7" stroke-width="3"/></svg>Практикум</span><small id="status"></small><button id="back" class="link" hidden>К настройкам</button></header>
+<div id="setup">
+<div class="kicker">LECTUREQUIZ　/　V6</div><h1>Тест по лекции</h1>
+<p>{{ABOUT}} После каждого ответа можно открыть разбор и фрагмент слайда.</p>
+<article>
+<form id="ask" class="query"><label>Запрос или код варианта<input id="query" placeholder="{{FIRST}}" required></label><button>Применить</button></form>
+<div class="hint">Примеры запросов</div>
+<button class="link" id="ex1">{{FIRST}}</button><button class="link" id="ex2">{{SECOND}}</button>
+<hr>
+<form id="settings">
+<div class="grid">
+<label>Курс<select id="course"><option value="n">Николенко · Нейросети</option><option value="e">Ефимова · CV</option></select></label>
+<label>Вопросов<select id="count"></select></label>
+<label>Вариант<input id="seed" value="42" type="number" min="0" max="999999999" required></label>
+<label class="wide">Лекция<select id="lecture"></select></label>
+</div>
+<p class="err" role="alert" id="error"></p>
+<div class="row"><small id="info"></small><button class="primary" id="start">Начать тест →</button></div>
+</form>
+</article>
+<small>{{NAV}}<br>Код повторяет вопросы и порядок ответов в этой версии. Чтобы получить другую подборку, измените номер варианта.</small>
+</div>
+<div id="game" aria-live="polite" hidden></div>
+<footer hidden id="tools"><div class="row"><code id="code"></code><button class="link" id="save">Скачать JSON с ответами</button></div><small>Чтобы повторить исходный тест, вставьте код в строку запроса этой версии.</small></footer>
+</main>
+<script>
+/*ENGINE*/
+const data=/*BANK*/;
+const slides={};
+const api=createEngine(data),$=id=>document.getElementById(id);
+let quiz,round,history;
+const node=(tag,text,cls='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=text;return el};
+function action(text,fn,cls=''){const el=node('button',text,cls);el.onclick=fn;return el}
+function capacity(){return data.cards.filter(x=>x.lecture===$('lecture').value).length}
+function counts(n=5){
+  const max=capacity();
+  $('count').replaceChildren(...Array.from({length:max},(_,i)=>new Option(i+1,i+1)));
+  $('count').value=Math.min(n,max);
+  $('info').textContent='Доступно заданий — '+max;
+  $('error').textContent='';
+}
+function course(key){
+  $('lecture').replaceChildren();
+  for(const [k,l] of Object.entries(data.lectures))if(k[0]===$('course').value)$('lecture').add(new Option(l.number+'. '+l.title,k));
+  if(key)$('lecture').value=key;
+  counts();
+}
+function apply(text){
+  try{
+    const request=api.parse(text);
+    const test=api.generate(request);
+    $('course').value=request.lecture[0];course(request.lecture);counts(request.count);
+    $('seed').value=request.seed;
+    $('info').textContent='Применено · '+test.course+' · лекция '+test.number+' · вариант '+test.seed;
+    $('query').value='';
+    $('start').focus();
+  }catch(e){$('error').textContent=e.message}
+}
+function start(items){
+  round=items;history=[];
+  $('game').hidden=$('tools').hidden=$('back').hidden=false;
+  $('setup').hidden=$('status').hidden=true;
+  $('code').textContent=quiz.code;
+  show();
+}
+function evidence(item){
+  const d=node('details','');
+  d.append(node('summary','Фрагмент лекции · стр. '+item.page+' PDF'),node('blockquote',item.quote),node('small',quiz.file+' · '+item.origin));
+  for(const note of item.evidence)d.append(node('p',note));
+  if(slides[item.id]){
+    const image=document.createElement('img');
+    image.style='width:100%;margin-top:12px;border:1px solid #dfe5df';
+    image.alt='Страница '+item.page+' PDF';
+    image.src=slides[item.id];d.append(image);
+  }
+  return d;
+}
+function show(){
+  const item=round[history.length],game=$('game');
+  const box=node('article',''),progress=node('progress','');
+  progress.max=round.length;progress.value=history.length+1;
+  game.replaceChildren(node('div',quiz.course+'  /  Лекция '+quiz.number+'  /  '+item.topic,'kicker'),node('h1','Вопрос '+(history.length+1)+' из '+round.length),progress,box);
+  box.append(node('h2',item.question));
+  const buttons=item.options.map((text,i)=>{
+    const b=action(text,()=>{
+      buttons.forEach(el=>el.disabled=true);
+      const ok=i===item.correct;
+      if(!ok)b.classList.add('bad');
+      buttons[item.correct].classList.add('good');
+      history.push({item,selected:i,ok});
+      const next=action(history.length===round.length?'К результатам':'Следующий вопрос →',history.length===round.length?finish:show,'primary');
+      if(!ok)box.append(node('p',item.feedback[i]));
+      box.append(node('hr',''),node('strong',ok?'Верно':'Верный ответ — '+item.options[item.correct]),node('p',item.why),evidence(item),next);
+      next.focus();
+    },'ans');
+    b.prepend(node('i','АБВГ'[i]));box.append(b);return b;
+  });
+  window.scrollTo(0,0);
+}
+function finish(){
+  const missed=history.filter(h=>!h.ok).map(h=>h.item);
+  const box=node('article',''),bar=node('div','','strip'),buttons=node('div','','row');
+  $('game').replaceChildren(node('div',quiz.course+' · '+quiz.title,'kicker'),node('h1',(round.length-missed.length)+' из '+round.length+' верно'),bar,buttons,box);
+  if(missed.length)buttons.append(action('Повторить ошибки ('+missed.length+')',()=>start(missed),'primary'));
+  buttons.append(action('Пройти исходный тест заново',()=>start(quiz.items)),action('Другой вариант',()=>{reset();$('seed').value=(quiz.seed+1)%1000000000}));
+  box.append(node('h2','Разбор ответов'));
+  for(const {item,selected,ok} of history){
+    bar.append(node('span','',ok?'good':'bad'));
+    const d=node('details','','result');
+    d.append(node('summary',(ok?'✓  ':'✗  ')+item.topic+' · '+item.question),node('p','Ваш ответ — '+item.options[selected]));
+    if(!ok)d.append(node('p',item.feedback[selected]));
+    if(!ok)d.append(node('strong','Верный ответ — '+item.options[item.correct]));
+    d.append(node('p',item.why),evidence(item));box.append(d);
+  }
+  window.scrollTo(0,0);
+}
+function reset(){
+  $('setup').hidden=$('status').hidden=false;
+  $('back').hidden=$('tools').hidden=$('game').hidden=true;
+  $('info').textContent='Доступно заданий — '+capacity();
+  window.scrollTo(0,0);
+}
+$('status').textContent='Офлайн  /  '+Object.keys(data.lectures).length+ ' '+(['лекция','лекции','лекции','лекции'][Object.keys(data.lectures).length-1]||'лекций');
+$('course').onchange=()=>course();$('lecture').onchange=()=>counts();
+$('ask').onsubmit=e=>{e.preventDefault();apply($('query').value)};
+for(const id of ['ex1','ex2'])$(id).onclick=()=>apply($(id).textContent);
+$('back').onclick=reset;
+$('settings').oninput=()=>{$('error').textContent='';$('info').textContent='Доступно заданий — '+capacity()};
+$('settings').onsubmit=e=>{
+  e.preventDefault();
+  if($('query').value.trim()){apply($('query').value);return}
+  try{
+    quiz=api.generate({lecture:$('lecture').value,count:+$('count').value,seed:+$('seed').value});
+    start(quiz.items);
+  }catch(e){$('error').textContent=e.message}
+};
+$('save').onclick=()=>{
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(quiz,null,2)+'\n'],{type:'application/json'}));
+  link.download=quiz.code+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+for(const option of Array.from($('course').options))if(!Object.keys(data.lectures).some(k=>k[0]===option.value))option.remove();
+course();counts(10);
+if(location.hash)apply(decodeURIComponent(location.hash.slice(1)));
+</script></html>

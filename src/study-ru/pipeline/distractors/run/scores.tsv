@@ -1,0 +1,61 @@
+﻿id	method	grades	plausible	risk	unconfirmed	full	options
+n1-26	E0	KPP	2	1	0	0	XNOR | NAND | OR
+n1-26	E1	KWW	0	1	0	0	XNOR | XOR with noise | NAND with delay
+n1-26	E2	PPP	3	0	0	1	AND | NAND | NOR
+n1-26	E3	KPP	2	1	0	0	XNOR | OR | NOR
+n1-26	E4	KPP	2	1	0	0	XNOR | OR | NOR
+n1-37	E0	PPW	2	0	0	0	Sigmoid | Tanh | Softmax
+n1-37	E1	PPP	3	0	0	1	Sigmoid | Tanh | Linear
+n1-37	E2	PPP	3	0	0	1	ELU | GELU | Leaky ReLU
+n1-37	E3	PPP	3	0	0	1	Leaky ReLU | PReLU | ELU
+n1-37	E4	PPP	3	0	0	1	Leaky ReLU | ELU | GELU
+n1-68	E0	PWW	1	0	0	0	Gradient descent | Stochastic optimization | Adam optimization
+n1-68	E1	KUU	0	1	2	0	reverse pass | layer-wise update | data backward
+n1-68	E2	PPP	3	0	0	1	Forward-mode autodiff | Метод комплексного шага | Метод конечных разностей
+n1-68	E3	PWU	1	0	1	0	Forward propagation | Weight initialization | Batch gradient
+n1-68	E4	PPP	3	0	0	1	Forward-mode autodiff | Метод комплексного шага | Метод конечных разностей
+n1-90	E0	WPP	2	0	0	0	Adagrad | RMSprop | Nesterov
+n1-90	E1	WPP	2	0	0	0	Adagrad | Nesterov | RMSprop
+n1-90	E2	WWP	1	0	0	0	AdaDelta | AdaGrad | Adam
+n1-90	E3	WWW	0	0	0	0	AdaBound | AdaDelta | AdaGrad
+n1-90	E4	WPP	2	0	0	0	AdaDelta | SGD | Nesterov
+n1-95	E0	PPP	3	0	0	1	RMSProp | Adam | AdaDelta
+n1-95	E1	PPP	3	0	0	1	RMSProp | Adam | AdaDelta
+n1-95	E2	PPP	3	0	0	1	AdaDelta | Adam | AdaMax
+n1-95	E3	UPU	1	0	2	0	AdaRing | AdaDelta | AdaLSTM
+n1-95	E4	PPP	3	0	0	1	AdaDelta | AdaMax | RMSProp
+n1-101	E0	WPW	1	0	0	0	Adagrad | RMSprop | Ftrl
+n1-101	E1	UUU	0	0	3	0	AdamSimpson | AdamSaruya | AdamRobinson
+n1-101	E2	WWP	1	0	0	0	AdaDelta | AdaGrad | Adam
+n1-101	E3	PPP	3	0	0	1	Nesterov | Adamax | Momentum
+n1-101	E4	PPP	3	0	0	1	Adam | Adamax | Momentum
+e1-73	E0	PPP	3	0	0	1	ResNeXt | SENet | SKNet
+e1-73	E1	PPP	3	0	0	1	ResNeXt | SENet | ResNeSt
+e1-73	E2	WPW	1	0	0	0	AlexNet | DenseNet | EfficientNet
+e1-73	E3	PPP	3	0	0	1	DenseNet | ResNeXt | SKNet
+e1-73	E4	PPW	2	0	0	0	DenseNet | ResNeXt | AlexNet
+e1-79	E0	WWP	1	0	0	0	ResNet | VGG | Inception
+e1-79	E1	WPW	1	0	0	0	ResNet | EfficientNet | VisionTransformer
+e1-79	E2	WWP	1	0	0	0	AlexNet | DenseNet | EfficientNet
+e1-79	E3	KPW	1	1	0	0	MobileNetV2 | ShuffleNet | DenseNet
+e1-79	E4	WPP	2	0	0	0	DenseNet | SqueezeNet | EfficientNet
+e1-137	E0	PWW	1	0	0	0	RoI Pool | FPN | RPN
+e1-137	E1	PWK	1	1	0	0	RoI Pool | RPN | RoI Crop
+e1-137	E2	PPP	3	0	0	1	Deformable RoI Pooling | PSRoI Pooling | RoI Pooling
+e1-137	E3	PWP	2	0	0	0	RoI Pool | Feature Map | Deformable Conv
+e1-137	E4	PPP	3	0	0	1	RoI Pooling | Deformable RoI Pooling | PSRoI Pooling
+n3-20	E0	PKP	2	1	0	0	GRU | RNN | Elman
+n3-20	E1	PKP	2	1	0	0	GRU | RNN | Elman
+n3-20	E2	PPP	3	0	0	1	Elman RNN | GRU | Jordan RNN
+n3-20	E3	KWW	0	1	0	0	Stacked RNN | Transformer | Dense Network
+n3-20	E4	PPP	3	0	0	1	Elman RNN | GRU | Jordan RNN
+n3-94	E0	PPP	3	0	0	1	Cross-attention | Multi-head attention | Temporal attention
+n3-94	E1	PPP	3	0	0	1	Cross-attention | Multi-head attention | Temporal attention
+n3-94	E2	PPP	3	0	0	1	Additive attention | Cross-attention | Multi-head attention
+n3-94	E3	KPP	2	1	0	0	Self-attention mechanism | Cross-attention | Temporal attention
+n3-94	E4	PPP	3	0	0	1	Cross-attention | Additive attention | Multi-head attention
+n3-134	E0	WKU	0	1	1	0	Grouped-Query Attention | Self-Attention Cache | Positional KV Buffer
+n3-134	E1	WUU	0	0	2	0	Grouped-Query Attention | Weighted-KV-Cache | Sequential-KV-Cache
+n3-134	E2	PPP	3	0	0	1	Кэш весов | Кэш запросов | Кэш логитов
+n3-134	E3	UUK	0	1	2	0	Query-Value Cache | Positional KV Buffer | Value-Key Buffer
+n3-134	E4	PPP	3	0	0	1	Кэш запросов | Кэш логитов | Кэш весов

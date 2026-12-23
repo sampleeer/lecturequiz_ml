@@ -1,0 +1,10 @@
+{
+  "mode": "colab",
+  "config": {
+    "lecture": "n1",
+    "count": 10,
+    "seed": 42
+  },
+  "pages": null,
+  "zip_sha256": "99cdecf2b6868e01efc5495f65d03899ab82688533452f21006797749448fd8f"
+}

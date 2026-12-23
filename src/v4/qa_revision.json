@@ -1,0 +1,12 @@
+{
+  "name": "MilyaShams/rubert-russian-qa-sberquad",
+  "revision": "e91859a0f4e34ce2208074dd14b94d7c932614cf",
+  "files": [
+    "config.json",
+    "model.safetensors",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.txt"
+  ]
+}

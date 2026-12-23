@@ -1,0 +1,2066 @@
+{
+  "n1-26": {
+    "N4": [
+      {
+        "text": "XNOR",
+        "graph": false,
+        "base": 0.83708,
+        "score": 0.660259
+      },
+      {
+        "text": "XOR with noise",
+        "graph": false,
+        "base": 0.840945,
+        "score": 0.840945
+      },
+      {
+        "text": "NAND with delay",
+        "graph": false,
+        "base": 0.79677,
+        "score": 0.615852
+      },
+      {
+        "text": "AND",
+        "graph": false,
+        "base": 0.80604,
+        "score": 0.632512
+      },
+      {
+        "text": "OR",
+        "graph": false,
+        "base": 0.833475,
+        "score": 0.660583
+      },
+      {
+        "text": "NAND",
+        "graph": false,
+        "base": 0.79993,
+        "score": 0.630576
+      },
+      {
+        "text": "NOR",
+        "graph": false,
+        "base": 0.830908,
+        "score": 0.649138
+      },
+      {
+        "text": "NOT",
+        "graph": false,
+        "base": 0.761334,
+        "score": 0.59456
+      }
+    ],
+    "A4": [
+      {
+        "text": "XNOR",
+        "graph": false,
+        "base": 0.83708,
+        "score": 0.660259
+      },
+      {
+        "text": "XOR with noise",
+        "graph": false,
+        "base": 0.840945,
+        "score": 0.840945
+      },
+      {
+        "text": "NAND with delay",
+        "graph": false,
+        "base": 0.79677,
+        "score": 0.615852
+      },
+      {
+        "text": "AND",
+        "graph": false,
+        "base": 0.80604,
+        "score": 0.632512
+      },
+      {
+        "text": "OR",
+        "graph": false,
+        "base": 0.833475,
+        "score": 0.660583
+      },
+      {
+        "text": "NAND",
+        "graph": false,
+        "base": 0.79993,
+        "score": 0.630576
+      },
+      {
+        "text": "NOR",
+        "graph": false,
+        "base": 0.830908,
+        "score": 0.649138
+      },
+      {
+        "text": "NOT",
+        "graph": false,
+        "base": 0.761334,
+        "score": 0.59456
+      }
+    ]
+  },
+  "n1-37": {
+    "N4": [
+      {
+        "text": "Sigmoid",
+        "graph": false,
+        "base": 0.793188,
+        "score": 0.619471
+      },
+      {
+        "text": "Tanh",
+        "graph": false,
+        "base": 0.771221,
+        "score": 0.599884
+      },
+      {
+        "text": "Linear",
+        "graph": false,
+        "base": 0.792029,
+        "score": 0.61965
+      },
+      {
+        "text": "Softplus",
+        "graph": false,
+        "base": 0.810763,
+        "score": 0.635577
+      },
+      {
+        "text": "Leaky ReLU",
+        "graph": false,
+        "base": 0.844043,
+        "score": 0.844043
+      },
+      {
+        "text": "GELU",
+        "graph": false,
+        "base": 0.825188,
+        "score": 0.644955
+      },
+      {
+        "text": "Swish",
+        "graph": false,
+        "base": 0.76704,
+        "score": 0.600011
+      }
+    ],
+    "A4": [
+      {
+        "text": "Sigmoid",
+        "graph": false,
+        "base": 0.793188,
+        "score": 0.619944
+      },
+      {
+        "text": "Tanh",
+        "graph": true,
+        "base": 0.811221,
+        "score": 0.641503
+      },
+      {
+        "text": "Linear",
+        "graph": false,
+        "base": 0.792029,
+        "score": 0.619428
+      },
+      {
+        "text": "ACON",
+        "graph": true,
+        "base": 0.827255,
+        "score": 0.655482
+      },
+      {
+        "text": "ELU",
+        "graph": true,
+        "base": 0.867182,
+        "score": 0.682056
+      },
+      {
+        "text": "LReLU",
+        "graph": true,
+        "base": 0.898378,
+        "score": 0.898378
+      },
+      {
+        "text": "Softplus",
+        "graph": false,
+        "base": 0.810763,
+        "score": 0.635932
+      },
+      {
+        "text": "Leaky ReLU",
+        "graph": false,
+        "base": 0.844043,
+        "score": 0.654185
+      },
+      {
+        "text": "GELU",
+        "graph": false,
+        "base": 0.825188,
+        "score": 0.63961
+      },
+      {
+        "text": "Swish",
+        "graph": true,
+        "base": 0.80704,
+        "score": 0.64062
+      }
+    ]
+  },
+  "n1-68": {
+    "N4": [
+      {
+        "text": "reverse pass",
+        "graph": false,
+        "base": 0.823173,
+        "score": 0.643881
+      },
+      {
+        "text": "layer-wise update",
+        "graph": false,
+        "base": 0.826828,
+        "score": 0.651899
+      },
+      {
+        "text": "data backward",
+        "graph": false,
+        "base": 0.836353,
+        "score": 0.664914
+      },
+      {
+        "text": "Gradient descent",
+        "graph": false,
+        "base": 0.822946,
+        "score": 0.644284
+      },
+      {
+        "text": "Stochastic optimization",
+        "graph": false,
+        "base": 0.826719,
+        "score": 0.646834
+      },
+      {
+        "text": "Adam optimization",
+        "graph": false,
+        "base": 0.832825,
+        "score": 0.654742
+      },
+      {
+        "text": "Momentum method",
+        "graph": false,
+        "base": 0.831862,
+        "score": 0.652359
+      },
+      {
+        "text": "Learning rate scheduling",
+        "graph": false,
+        "base": 0.815875,
+        "score": 0.639141
+      },
+      {
+        "text": "Weight initialization",
+        "graph": false,
+        "base": 0.837719,
+        "score": 0.837719
+      }
+    ],
+    "A4": [
+      {
+        "text": "reverse pass",
+        "graph": false,
+        "base": 0.823173,
+        "score": 0.65038
+      },
+      {
+        "text": "layer-wise update",
+        "graph": false,
+        "base": 0.826828,
+        "score": 0.651899
+      },
+      {
+        "text": "data backward",
+        "graph": false,
+        "base": 0.836353,
+        "score": 0.658454
+      },
+      {
+        "text": "backprop",
+        "graph": true,
+        "base": 0.873887,
+        "score": 0.873887
+      },
+      {
+        "text": "Gradient descent",
+        "graph": false,
+        "base": 0.822946,
+        "score": 0.644284
+      },
+      {
+        "text": "Stochastic optimization",
+        "graph": false,
+        "base": 0.826719,
+        "score": 0.646834
+      },
+      {
+        "text": "Adam optimization",
+        "graph": false,
+        "base": 0.832825,
+        "score": 0.654742
+      },
+      {
+        "text": "Momentum method",
+        "graph": false,
+        "base": 0.831862,
+        "score": 0.652359
+      },
+      {
+        "text": "Learning rate scheduling",
+        "graph": false,
+        "base": 0.815875,
+        "score": 0.639141
+      },
+      {
+        "text": "Weight initialization",
+        "graph": false,
+        "base": 0.837719,
+        "score": 0.67097
+      }
+    ]
+  },
+  "n1-90": {
+    "N4": [
+      {
+        "text": "Adagrad",
+        "graph": false,
+        "base": 0.819117,
+        "score": 0.633471
+      },
+      {
+        "text": "Nesterov",
+        "graph": false,
+        "base": 0.810545,
+        "score": 0.633507
+      },
+      {
+        "text": "RMSprop",
+        "graph": false,
+        "base": 0.799449,
+        "score": 0.626082
+      },
+      {
+        "text": "Adam",
+        "graph": false,
+        "base": 0.769131,
+        "score": 0.603855
+      },
+      {
+        "text": "SGD",
+        "graph": false,
+        "base": 0.80338,
+        "score": 0.635557
+      },
+      {
+        "text": "AdaDelta",
+        "graph": false,
+        "base": 0.828306,
+        "score": 0.828306
+      }
+    ],
+    "A4": [
+      {
+        "text": "Adagrad",
+        "graph": false,
+        "base": 0.819117,
+        "score": 0.633471
+      },
+      {
+        "text": "Nesterov",
+        "graph": false,
+        "base": 0.810545,
+        "score": 0.633507
+      },
+      {
+        "text": "RMSprop",
+        "graph": false,
+        "base": 0.799449,
+        "score": 0.626082
+      },
+      {
+        "text": "Adam",
+        "graph": false,
+        "base": 0.769131,
+        "score": 0.603855
+      },
+      {
+        "text": "SGD",
+        "graph": false,
+        "base": 0.80338,
+        "score": 0.635557
+      },
+      {
+        "text": "AdaDelta",
+        "graph": false,
+        "base": 0.828306,
+        "score": 0.828306
+      }
+    ]
+  },
+  "n1-95": {
+    "N4": [
+      {
+        "text": "RMSProp",
+        "graph": false,
+        "base": 0.812252,
+        "score": 0.635393
+      },
+      {
+        "text": "Adam",
+        "graph": false,
+        "base": 0.768287,
+        "score": 0.603011
+      },
+      {
+        "text": "AdaDelta",
+        "graph": false,
+        "base": 0.861099,
+        "score": 0.861099
+      },
+      {
+        "text": "Nesterov",
+        "graph": false,
+        "base": 0.803459,
+        "score": 0.626421
+      },
+      {
+        "text": "Ftrl",
+        "graph": false,
+        "base": 0.791941,
+        "score": 0.61606
+      },
+      {
+        "text": "Momentum",
+        "graph": false,
+        "base": 0.809503,
+        "score": 0.635033
+      }
+    ],
+    "A4": [
+      {
+        "text": "RMSProp",
+        "graph": true,
+        "base": 0.852252,
+        "score": 0.675393
+      },
+      {
+        "text": "Adam",
+        "graph": true,
+        "base": 0.808287,
+        "score": 0.643011
+      },
+      {
+        "text": "AdaDelta",
+        "graph": true,
+        "base": 0.901099,
+        "score": 0.901099
+      },
+      {
+        "text": "Nesterov",
+        "graph": false,
+        "base": 0.803459,
+        "score": 0.626421
+      },
+      {
+        "text": "Ftrl",
+        "graph": false,
+        "base": 0.791941,
+        "score": 0.61606
+      },
+      {
+        "text": "Momentum",
+        "graph": false,
+        "base": 0.809503,
+        "score": 0.635033
+      }
+    ]
+  },
+  "n1-101": {
+    "N4": [
+      {
+        "text": "AdamSimpson",
+        "graph": false,
+        "base": 0.812139,
+        "score": 0.629128
+      },
+      {
+        "text": "AdamSaruya",
+        "graph": false,
+        "base": 0.821683,
+        "score": 0.821683
+      },
+      {
+        "text": "AdamRobinson",
+        "graph": false,
+        "base": 0.805419,
+        "score": 0.62342
+      },
+      {
+        "text": "Adamax",
+        "graph": false,
+        "base": 0.818393,
+        "score": 0.639362
+      },
+      {
+        "text": "RMSprop",
+        "graph": false,
+        "base": 0.789332,
+        "score": 0.617547
+      },
+      {
+        "text": "AdaGrad",
+        "graph": false,
+        "base": 0.807166,
+        "score": 0.622241
+      },
+      {
+        "text": "SGD",
+        "graph": false,
+        "base": 0.775634,
+        "score": 0.609994
+      },
+      {
+        "text": "Ftrl",
+        "graph": false,
+        "base": 0.777963,
+        "score": 0.607974
+      },
+      {
+        "text": "Momentum",
+        "graph": false,
+        "base": 0.801335,
+        "score": 0.628113
+      }
+    ],
+    "A4": [
+      {
+        "text": "AdamSimpson",
+        "graph": false,
+        "base": 0.812139,
+        "score": 0.634454
+      },
+      {
+        "text": "AdamSaruya",
+        "graph": false,
+        "base": 0.821683,
+        "score": 0.643224
+      },
+      {
+        "text": "AdamRobinson",
+        "graph": false,
+        "base": 0.805419,
+        "score": 0.630043
+      },
+      {
+        "text": "Adagrad",
+        "graph": true,
+        "base": 0.848382,
+        "score": 0.684549
+      },
+      {
+        "text": "Adam",
+        "graph": true,
+        "base": 0.880586,
+        "score": 0.880586
+      },
+      {
+        "text": "RMSprop",
+        "graph": true,
+        "base": 0.829332,
+        "score": 0.658025
+      },
+      {
+        "text": "Adamax",
+        "graph": false,
+        "base": 0.818393,
+        "score": 0.633012
+      },
+      {
+        "text": "SGD",
+        "graph": false,
+        "base": 0.775634,
+        "score": 0.60376
+      },
+      {
+        "text": "Ftrl",
+        "graph": false,
+        "base": 0.777963,
+        "score": 0.608275
+      },
+      {
+        "text": "Momentum",
+        "graph": false,
+        "base": 0.801335,
+        "score": 0.628289
+      }
+    ]
+  },
+  "e1-73": {
+    "N4": [
+      {
+        "text": "ResNeXt",
+        "graph": false,
+        "base": 0.852473,
+        "score": 0.666098
+      },
+      {
+        "text": "SENet",
+        "graph": false,
+        "base": 0.819366,
+        "score": 0.642237
+      },
+      {
+        "text": "ResNeSt",
+        "graph": false,
+        "base": 0.835724,
+        "score": 0.640761
+      },
+      {
+        "text": "SKNet",
+        "graph": false,
+        "base": 0.839268,
+        "score": 0.656163
+      },
+      {
+        "text": "DenseNet",
+        "graph": false,
+        "base": 0.8598,
+        "score": 0.8598
+      },
+      {
+        "text": "VGG",
+        "graph": false,
+        "base": 0.789738,
+        "score": 0.620555
+      }
+    ],
+    "A4": [
+      {
+        "text": "ResNeXt",
+        "graph": false,
+        "base": 0.852473,
+        "score": 0.666098
+      },
+      {
+        "text": "SENet",
+        "graph": false,
+        "base": 0.819366,
+        "score": 0.643553
+      },
+      {
+        "text": "ResNeSt",
+        "graph": false,
+        "base": 0.835724,
+        "score": 0.652746
+      },
+      {
+        "text": "MobileNet",
+        "graph": true,
+        "base": 0.881614,
+        "score": 0.881614
+      },
+      {
+        "text": "VGG",
+        "graph": true,
+        "base": 0.829738,
+        "score": 0.662259
+      },
+      {
+        "text": "VGG16",
+        "graph": true,
+        "base": 0.845679,
+        "score": 0.672121
+      },
+      {
+        "text": "SKNet",
+        "graph": false,
+        "base": 0.839268,
+        "score": 0.655177
+      },
+      {
+        "text": "DenseNet",
+        "graph": false,
+        "base": 0.8598,
+        "score": 0.672706
+      }
+    ]
+  },
+  "e1-79": {
+    "N4": [
+      {
+        "text": "ResNet",
+        "graph": false,
+        "base": 0.847315,
+        "score": 0.657176
+      },
+      {
+        "text": "EfficientNet",
+        "graph": false,
+        "base": 0.858632,
+        "score": 0.668799
+      },
+      {
+        "text": "VisionTransformer",
+        "graph": false,
+        "base": 0.849874,
+        "score": 0.666195
+      },
+      {
+        "text": "VGG",
+        "graph": false,
+        "base": 0.787626,
+        "score": 0.619522
+      },
+      {
+        "text": "Inception",
+        "graph": false,
+        "base": 0.78624,
+        "score": 0.614851
+      },
+      {
+        "text": "DenseNet",
+        "graph": false,
+        "base": 0.861039,
+        "score": 0.861039
+      },
+      {
+        "text": "SqueezeNet",
+        "graph": false,
+        "base": 0.860388,
+        "score": 0.670555
+      }
+    ],
+    "A4": [
+      {
+        "text": "ResNet",
+        "graph": true,
+        "base": 0.887315,
+        "score": 0.701826
+      },
+      {
+        "text": "EfficientNet",
+        "graph": true,
+        "base": 0.898632,
+        "score": 0.898632
+      },
+      {
+        "text": "VisionTransformer",
+        "graph": true,
+        "base": 0.889874,
+        "score": 0.706944
+      },
+      {
+        "text": "GoogLeNet",
+        "graph": true,
+        "base": 0.882447,
+        "score": 0.697425
+      },
+      {
+        "text": "VGG",
+        "graph": true,
+        "base": 0.827626,
+        "score": 0.657788
+      },
+      {
+        "text": "Inception",
+        "graph": true,
+        "base": 0.82624,
+        "score": 0.653264
+      },
+      {
+        "text": "DenseNet",
+        "graph": false,
+        "base": 0.861039,
+        "score": 0.671206
+      },
+      {
+        "text": "SqueezeNet",
+        "graph": false,
+        "base": 0.860388,
+        "score": 0.672607
+      }
+    ]
+  },
+  "e1-137": {
+    "N4": [
+      {
+        "text": "RoI Pool",
+        "graph": false,
+        "base": 0.844543,
+        "score": 0.656272
+      },
+      {
+        "text": "RPN",
+        "graph": false,
+        "base": 0.798689,
+        "score": 0.629888
+      },
+      {
+        "text": "RoI Crop",
+        "graph": false,
+        "base": 0.848841,
+        "score": 0.848841
+      },
+      {
+        "text": "Feature Map",
+        "graph": false,
+        "base": 0.840865,
+        "score": 0.65949
+      },
+      {
+        "text": "Anchor Box",
+        "graph": false,
+        "base": 0.822168,
+        "score": 0.642203
+      },
+      {
+        "text": "NMS",
+        "graph": false,
+        "base": 0.790729,
+        "score": 0.622198
+      },
+      {
+        "text": "Softmax",
+        "graph": false,
+        "base": 0.815659,
+        "score": 0.638506
+      },
+      {
+        "text": "Loss Function",
+        "graph": false,
+        "base": 0.814784,
+        "score": 0.637434
+      }
+    ],
+    "A4": [
+      {
+        "text": "RoI Pool",
+        "graph": false,
+        "base": 0.844543,
+        "score": 0.650451
+      },
+      {
+        "text": "RPN",
+        "graph": true,
+        "base": 0.838689,
+        "score": 0.669449
+      },
+      {
+        "text": "RoI Crop",
+        "graph": false,
+        "base": 0.848841,
+        "score": 0.660814
+      },
+      {
+        "text": "RoI Pooling",
+        "graph": true,
+        "base": 0.897054,
+        "score": 0.897054
+      },
+      {
+        "text": "Feature Map",
+        "graph": false,
+        "base": 0.840865,
+        "score": 0.661619
+      },
+      {
+        "text": "Anchor Box",
+        "graph": false,
+        "base": 0.822168,
+        "score": 0.643204
+      },
+      {
+        "text": "NMS",
+        "graph": false,
+        "base": 0.790729,
+        "score": 0.621041
+      },
+      {
+        "text": "Softmax",
+        "graph": false,
+        "base": 0.815659,
+        "score": 0.641821
+      },
+      {
+        "text": "Loss Function",
+        "graph": false,
+        "base": 0.814784,
+        "score": 0.637908
+      }
+    ]
+  },
+  "n3-20": {
+    "N4": [
+      {
+        "text": "GRU",
+        "graph": false,
+        "base": 0.791596,
+        "score": 0.619083
+      },
+      {
+        "text": "RNN",
+        "graph": false,
+        "base": 0.793585,
+        "score": 0.609771
+      },
+      {
+        "text": "Elman",
+        "graph": false,
+        "base": 0.768709,
+        "score": 0.605929
+      },
+      {
+        "text": "CNN",
+        "graph": false,
+        "base": 0.78172,
+        "score": 0.607298
+      },
+      {
+        "text": "BiRNN",
+        "graph": false,
+        "base": 0.798479,
+        "score": 0.616104
+      },
+      {
+        "text": "Stacked RNN",
+        "graph": false,
+        "base": 0.820177,
+        "score": 0.820177
+      }
+    ],
+    "A4": [
+      {
+        "text": "GRU",
+        "graph": true,
+        "base": 0.831596,
+        "score": 0.662257
+      },
+      {
+        "text": "RNN",
+        "graph": false,
+        "base": 0.793585,
+        "score": 0.623542
+      },
+      {
+        "text": "Elman",
+        "graph": false,
+        "base": 0.768709,
+        "score": 0.605929
+      },
+      {
+        "text": "ATTENTION",
+        "graph": true,
+        "base": 0.819035,
+        "score": 0.642914
+      },
+      {
+        "text": "Attentive Reader",
+        "graph": true,
+        "base": 0.833284,
+        "score": 0.833284
+      },
+      {
+        "text": "CNN",
+        "graph": false,
+        "base": 0.78172,
+        "score": 0.614634
+      },
+      {
+        "text": "BiRNN",
+        "graph": false,
+        "base": 0.798479,
+        "score": 0.627405
+      },
+      {
+        "text": "Stacked RNN",
+        "graph": false,
+        "base": 0.820177,
+        "score": 0.645041
+      }
+    ]
+  },
+  "n3-94": {
+    "N4": [
+      {
+        "text": "Cross-attention",
+        "graph": false,
+        "base": 0.867888,
+        "score": 0.867888
+      },
+      {
+        "text": "Multi-head attention",
+        "graph": false,
+        "base": 0.844019,
+        "score": 0.657462
+      },
+      {
+        "text": "Temporal attention",
+        "graph": false,
+        "base": 0.847237,
+        "score": 0.664355
+      },
+      {
+        "text": "Local attention",
+        "graph": false,
+        "base": 0.835204,
+        "score": 0.649665
+      },
+      {
+        "text": "Global attention",
+        "graph": false,
+        "base": 0.833417,
+        "score": 0.648972
+      },
+      {
+        "text": "Feed-forward attention",
+        "graph": false,
+        "base": 0.842196,
+        "score": 0.658124
+      }
+    ],
+    "A4": [
+      {
+        "text": "Cross-attention",
+        "graph": false,
+        "base": 0.867888,
+        "score": 0.867888
+      },
+      {
+        "text": "Multi-head attention",
+        "graph": false,
+        "base": 0.844019,
+        "score": 0.657462
+      },
+      {
+        "text": "Temporal attention",
+        "graph": false,
+        "base": 0.847237,
+        "score": 0.664355
+      },
+      {
+        "text": "ENCODER-DECODER",
+        "graph": true,
+        "base": 0.841583,
+        "score": 0.669445
+      },
+      {
+        "text": "feedforward layer",
+        "graph": true,
+        "base": 0.844988,
+        "score": 0.670155
+      },
+      {
+        "text": "Local attention",
+        "graph": false,
+        "base": 0.835204,
+        "score": 0.655861
+      },
+      {
+        "text": "Global attention",
+        "graph": false,
+        "base": 0.833417,
+        "score": 0.651416
+      },
+      {
+        "text": "Feed-forward attention",
+        "graph": false,
+        "base": 0.842196,
+        "score": 0.65644
+      }
+    ]
+  },
+  "n3-134": {
+    "N4": [
+      {
+        "text": "Grouped-Query Attention",
+        "graph": false,
+        "base": 0.822885,
+        "score": 0.638878
+      },
+      {
+        "text": "Weighted-KV-Cache",
+        "graph": false,
+        "base": 0.855345,
+        "score": 0.661741
+      },
+      {
+        "text": "Sequential-KV-Cache",
+        "graph": false,
+        "base": 0.857953,
+        "score": 0.670036
+      },
+      {
+        "text": "Self-Attention Cache",
+        "graph": false,
+        "base": 0.831663,
+        "score": 0.645819
+      },
+      {
+        "text": "Value-Key Buffer",
+        "graph": false,
+        "base": 0.857094,
+        "score": 0.667912
+      },
+      {
+        "text": "Token-Value Storage",
+        "graph": false,
+        "base": 0.853907,
+        "score": 0.666637
+      },
+      {
+        "text": "Attention Memory",
+        "graph": false,
+        "base": 0.81067,
+        "score": 0.632828
+      },
+      {
+        "text": "Query-Value Cache",
+        "graph": false,
+        "base": 0.858132,
+        "score": 0.858132
+      }
+    ],
+    "A4": [
+      {
+        "text": "Grouped-Query Attention",
+        "graph": true,
+        "base": 0.862885,
+        "score": 0.862885
+      },
+      {
+        "text": "Weighted-KV-Cache",
+        "graph": false,
+        "base": 0.855345,
+        "score": 0.661741
+      },
+      {
+        "text": "Sequential-KV-Cache",
+        "graph": false,
+        "base": 0.857953,
+        "score": 0.680293
+      },
+      {
+        "text": "FLASHATTENTION",
+        "graph": true,
+        "base": 0.838617,
+        "score": 0.666746
+      },
+      {
+        "text": "ROTARY POSITION EMBEDDINGS",
+        "graph": true,
+        "base": 0.85014,
+        "score": 0.674989
+      },
+      {
+        "text": "Self-Attention Cache",
+        "graph": false,
+        "base": 0.831663,
+        "score": 0.648366
+      },
+      {
+        "text": "Value-Key Buffer",
+        "graph": false,
+        "base": 0.857094,
+        "score": 0.672809
+      },
+      {
+        "text": "Token-Value Storage",
+        "graph": false,
+        "base": 0.853907,
+        "score": 0.672822
+      },
+      {
+        "text": "Attention Memory",
+        "graph": false,
+        "base": 0.81067,
+        "score": 0.624997
+      },
+      {
+        "text": "Query-Value Cache",
+        "graph": false,
+        "base": 0.858132,
+        "score": 0.670215
+      }
+    ]
+  },
+  "e2-13": {
+    "N4": [
+      {
+        "text": "DenseNet",
+        "graph": false,
+        "base": 0.848101,
+        "score": 0.664063
+      },
+      {
+        "text": "ResNet",
+        "graph": false,
+        "base": 0.84774,
+        "score": 0.657601
+      },
+      {
+        "text": "V-Net",
+        "graph": false,
+        "base": 0.854127,
+        "score": 0.854127
+      },
+      {
+        "text": "VGG",
+        "graph": false,
+        "base": 0.782085,
+        "score": 0.60824
+      },
+      {
+        "text": "Inception",
+        "graph": false,
+        "base": 0.785123,
+        "score": 0.613734
+      },
+      {
+        "text": "Swin Transformer",
+        "graph": false,
+        "base": 0.818432,
+        "score": 0.640539
+      },
+      {
+        "text": "EfficientNet",
+        "graph": false,
+        "base": 0.844228,
+        "score": 0.654395
+      }
+    ],
+    "A4": [
+      {
+        "text": "DenseNet",
+        "graph": false,
+        "base": 0.848101,
+        "score": 0.66255
+      },
+      {
+        "text": "ResNet",
+        "graph": false,
+        "base": 0.84774,
+        "score": 0.662369
+      },
+      {
+        "text": "V-Net",
+        "graph": false,
+        "base": 0.854127,
+        "score": 0.668646
+      },
+      {
+        "text": "3D U-Net",
+        "graph": true,
+        "base": 0.905749,
+        "score": 0.905749
+      },
+      {
+        "text": "backbone",
+        "graph": true,
+        "base": 0.831783,
+        "score": 0.661515
+      },
+      {
+        "text": "Conv",
+        "graph": true,
+        "base": 0.815508,
+        "score": 0.645362
+      },
+      {
+        "text": "VGG",
+        "graph": false,
+        "base": 0.782085,
+        "score": 0.60824
+      },
+      {
+        "text": "Inception",
+        "graph": false,
+        "base": 0.785123,
+        "score": 0.615756
+      },
+      {
+        "text": "Swin Transformer",
+        "graph": false,
+        "base": 0.818432,
+        "score": 0.641652
+      },
+      {
+        "text": "EfficientNet",
+        "graph": false,
+        "base": 0.844228,
+        "score": 0.660211
+      }
+    ]
+  },
+  "e2-24": {
+    "N4": [
+      {
+        "text": "PSPN",
+        "graph": false,
+        "base": 0.830287,
+        "score": 0.658897
+      },
+      {
+        "text": "DeepLabv3+",
+        "graph": false,
+        "base": 0.820789,
+        "score": 0.643363
+      },
+      {
+        "text": "FPN",
+        "graph": false,
+        "base": 0.798244,
+        "score": 0.628287
+      },
+      {
+        "text": "DeepLab",
+        "graph": false,
+        "base": 0.818804,
+        "score": 0.642091
+      },
+      {
+        "text": "SegNet",
+        "graph": false,
+        "base": 0.847789,
+        "score": 0.847789
+      },
+      {
+        "text": "U-Net",
+        "graph": false,
+        "base": 0.84515,
+        "score": 0.660713
+      },
+      {
+        "text": "HRNet",
+        "graph": false,
+        "base": 0.841596,
+        "score": 0.656247
+      },
+      {
+        "text": "Mask R-CNN",
+        "graph": false,
+        "base": 0.817434,
+        "score": 0.63727
+      }
+    ],
+    "A4": [
+      {
+        "text": "PSPN",
+        "graph": false,
+        "base": 0.830287,
+        "score": 0.658897
+      },
+      {
+        "text": "DeepLabv3+",
+        "graph": false,
+        "base": 0.820789,
+        "score": 0.635804
+      },
+      {
+        "text": "FPN",
+        "graph": false,
+        "base": 0.798244,
+        "score": 0.628287
+      },
+      {
+        "text": "DeepLab",
+        "graph": true,
+        "base": 0.858804,
+        "score": 0.683101
+      },
+      {
+        "text": "3D U-Net",
+        "graph": true,
+        "base": 0.876175,
+        "score": 0.684105
+      },
+      {
+        "text": "backbone",
+        "graph": true,
+        "base": 0.830732,
+        "score": 0.660464
+      },
+      {
+        "text": "SegNet",
+        "graph": false,
+        "base": 0.847789,
+        "score": 0.663352
+      },
+      {
+        "text": "U-Net",
+        "graph": true,
+        "base": 0.88515,
+        "score": 0.88515
+      },
+      {
+        "text": "HRNet",
+        "graph": false,
+        "base": 0.841596,
+        "score": 0.657159
+      },
+      {
+        "text": "Mask R-CNN",
+        "graph": false,
+        "base": 0.817434,
+        "score": 0.634279
+      }
+    ]
+  },
+  "e2-54": {
+    "N4": [
+      {
+        "text": "TrackSORT",
+        "graph": false,
+        "base": 0.875097,
+        "score": 0.684123
+      },
+      {
+        "text": "VisionSORT",
+        "graph": false,
+        "base": 0.88241,
+        "score": 0.692369
+      },
+      {
+        "text": "ClusterSORT",
+        "graph": false,
+        "base": 0.884084,
+        "score": 0.884084
+      },
+      {
+        "text": "SORT",
+        "graph": false,
+        "base": 0.876544,
+        "score": 0.690367
+      },
+      {
+        "text": "ByteTrack",
+        "graph": false,
+        "base": 0.829096,
+        "score": 0.648446
+      },
+      {
+        "text": "FairMOT",
+        "graph": false,
+        "base": 0.81401,
+        "score": 0.636089
+      },
+      {
+        "text": "SDP",
+        "graph": false,
+        "base": 0.78423,
+        "score": 0.617492
+      },
+      {
+        "text": "KCF",
+        "graph": false,
+        "base": 0.770032,
+        "score": 0.601307
+      },
+      {
+        "text": "MOT17",
+        "graph": false,
+        "base": 0.831452,
+        "score": 0.652077
+      }
+    ],
+    "A4": [
+      {
+        "text": "TrackSORT",
+        "graph": false,
+        "base": 0.875097,
+        "score": 0.687086
+      },
+      {
+        "text": "VisionSORT",
+        "graph": false,
+        "base": 0.88241,
+        "score": 0.695613
+      },
+      {
+        "text": "ClusterSORT",
+        "graph": false,
+        "base": 0.884084,
+        "score": 0.695724
+      },
+      {
+        "text": "SORT",
+        "graph": true,
+        "base": 0.916544,
+        "score": 0.916544
+      },
+      {
+        "text": "BoT-SORT",
+        "graph": true,
+        "base": 0.910373,
+        "score": 0.721334
+      },
+      {
+        "text": "ByteTrack",
+        "graph": false,
+        "base": 0.829096,
+        "score": 0.65135
+      },
+      {
+        "text": "FairMOT",
+        "graph": false,
+        "base": 0.81401,
+        "score": 0.634259
+      },
+      {
+        "text": "SDP",
+        "graph": false,
+        "base": 0.78423,
+        "score": 0.618506
+      },
+      {
+        "text": "KCF",
+        "graph": false,
+        "base": 0.770032,
+        "score": 0.603854
+      },
+      {
+        "text": "MOT17",
+        "graph": false,
+        "base": 0.831452,
+        "score": 0.649964
+      }
+    ]
+  },
+  "e2-58": {
+    "N4": [
+      {
+        "text": "MOTA",
+        "graph": false,
+        "base": 0.834538,
+        "score": 0.834538
+      },
+      {
+        "text": "mAP",
+        "graph": false,
+        "base": 0.773803,
+        "score": 0.598447
+      },
+      {
+        "text": "TPA",
+        "graph": false,
+        "base": 0.788119,
+        "score": 0.613019
+      },
+      {
+        "text": "MOTP",
+        "graph": false,
+        "base": 0.804638,
+        "score": 0.617396
+      },
+      {
+        "text": "IDF1",
+        "graph": false,
+        "base": 0.800382,
+        "score": 0.629904
+      },
+      {
+        "text": "DET",
+        "graph": false,
+        "base": 0.772415,
+        "score": 0.607961
+      },
+      {
+        "text": "ASS",
+        "graph": false,
+        "base": 0.782865,
+        "score": 0.612929
+      },
+      {
+        "text": "F1",
+        "graph": false,
+        "base": 0.782184,
+        "score": 0.611646
+      }
+    ],
+    "A4": [
+      {
+        "text": "MOTA",
+        "graph": true,
+        "base": 0.874538,
+        "score": 0.874538
+      },
+      {
+        "text": "mAP",
+        "graph": false,
+        "base": 0.773803,
+        "score": 0.598447
+      },
+      {
+        "text": "TPA",
+        "graph": false,
+        "base": 0.788119,
+        "score": 0.613019
+      },
+      {
+        "text": "IDF1",
+        "graph": true,
+        "base": 0.840382,
+        "score": 0.669904
+      },
+      {
+        "text": "MOTP",
+        "graph": false,
+        "base": 0.804638,
+        "score": 0.617396
+      },
+      {
+        "text": "DET",
+        "graph": false,
+        "base": 0.772415,
+        "score": 0.607961
+      },
+      {
+        "text": "ASS",
+        "graph": false,
+        "base": 0.782865,
+        "score": 0.612929
+      },
+      {
+        "text": "F1",
+        "graph": false,
+        "base": 0.782184,
+        "score": 0.611646
+      }
+    ]
+  },
+  "e6-22": {
+    "N4": [
+      {
+        "text": "SSIN",
+        "graph": false,
+        "base": 0.808446,
+        "score": 0.630237
+      },
+      {
+        "text": "SIIM",
+        "graph": false,
+        "base": 0.849777,
+        "score": 0.654929
+      },
+      {
+        "text": "SISIM",
+        "graph": false,
+        "base": 0.852337,
+        "score": 0.6633
+      },
+      {
+        "text": "MSIM",
+        "graph": false,
+        "base": 0.8445,
+        "score": 0.654555
+      },
+      {
+        "text": "SSIMD",
+        "graph": false,
+        "base": 0.853758,
+        "score": 0.853758
+      },
+      {
+        "text": "SSIMF",
+        "graph": false,
+        "base": 0.830278,
+        "score": 0.644406
+      }
+    ],
+    "A4": [
+      {
+        "text": "SSIN",
+        "graph": false,
+        "base": 0.808446,
+        "score": 0.632165
+      },
+      {
+        "text": "SIIM",
+        "graph": false,
+        "base": 0.849777,
+        "score": 0.660821
+      },
+      {
+        "text": "SISIM",
+        "graph": false,
+        "base": 0.852337,
+        "score": 0.6633
+      },
+      {
+        "text": "CLIPscore",
+        "graph": true,
+        "base": 0.86193,
+        "score": 0.86193
+      },
+      {
+        "text": "ERQA",
+        "graph": true,
+        "base": 0.825301,
+        "score": 0.652011
+      },
+      {
+        "text": "FID",
+        "graph": true,
+        "base": 0.834492,
+        "score": 0.65828
+      },
+      {
+        "text": "MSIM",
+        "graph": false,
+        "base": 0.8445,
+        "score": 0.658325
+      },
+      {
+        "text": "SSIMD",
+        "graph": false,
+        "base": 0.853758,
+        "score": 0.678669
+      },
+      {
+        "text": "SSIMF",
+        "graph": false,
+        "base": 0.830278,
+        "score": 0.646113
+      }
+    ]
+  },
+  "e6-28": {
+    "N4": [
+      {
+        "text": "FIDScore",
+        "graph": false,
+        "base": 0.853305,
+        "score": 0.665536
+      },
+      {
+        "text": "BLEU",
+        "graph": false,
+        "base": 0.798523,
+        "score": 0.624126
+      },
+      {
+        "text": "CIDEr",
+        "graph": false,
+        "base": 0.81707,
+        "score": 0.638409
+      },
+      {
+        "text": "IScore",
+        "graph": false,
+        "base": 0.85143,
+        "score": 0.663993
+      },
+      {
+        "text": "InceptionScore",
+        "graph": false,
+        "base": 0.855111,
+        "score": 0.855111
+      },
+      {
+        "text": "LSUM",
+        "graph": false,
+        "base": 0.804484,
+        "score": 0.63071
+      },
+      {
+        "text": "BIScore",
+        "graph": false,
+        "base": 0.832051,
+        "score": 0.647192
+      },
+      {
+        "text": "VQScore",
+        "graph": false,
+        "base": 0.838047,
+        "score": 0.653892
+      }
+    ],
+    "A4": [
+      {
+        "text": "FIDScore",
+        "graph": false,
+        "base": 0.853305,
+        "score": 0.665536
+      },
+      {
+        "text": "BLEU",
+        "graph": false,
+        "base": 0.798523,
+        "score": 0.624126
+      },
+      {
+        "text": "CIDEr",
+        "graph": false,
+        "base": 0.81707,
+        "score": 0.638409
+      },
+      {
+        "text": "ERQA",
+        "graph": true,
+        "base": 0.840348,
+        "score": 0.664034
+      },
+      {
+        "text": "FID",
+        "graph": true,
+        "base": 0.828595,
+        "score": 0.645855
+      },
+      {
+        "text": "IS",
+        "graph": true,
+        "base": 0.832596,
+        "score": 0.662166
+      },
+      {
+        "text": "IScore",
+        "graph": false,
+        "base": 0.85143,
+        "score": 0.663993
+      },
+      {
+        "text": "InceptionScore",
+        "graph": false,
+        "base": 0.855111,
+        "score": 0.855111
+      },
+      {
+        "text": "LSUM",
+        "graph": false,
+        "base": 0.804484,
+        "score": 0.63071
+      },
+      {
+        "text": "BIScore",
+        "graph": false,
+        "base": 0.832051,
+        "score": 0.647192
+      },
+      {
+        "text": "VQScore",
+        "graph": false,
+        "base": 0.838047,
+        "score": 0.653892
+      }
+    ]
+  },
+  "e6-33": {
+    "N4": [
+      {
+        "text": "CLIPScore",
+        "graph": false,
+        "base": 0.83363,
+        "score": 0.646456
+      },
+      {
+        "text": "BLIPScore",
+        "graph": false,
+        "base": 0.830677,
+        "score": 0.642843
+      },
+      {
+        "text": "Text2ImageScore",
+        "graph": false,
+        "base": 0.849239,
+        "score": 0.663129
+      },
+      {
+        "text": "DiffusionScore",
+        "graph": false,
+        "base": 0.853233,
+        "score": 0.853233
+      },
+      {
+        "text": "ViTScore",
+        "graph": false,
+        "base": 0.836081,
+        "score": 0.649839
+      },
+      {
+        "text": "PromptReward",
+        "graph": false,
+        "base": 0.839497,
+        "score": 0.662901
+      }
+    ],
+    "A4": [
+      {
+        "text": "StairReward",
+        "graph": true,
+        "base": 0.881626,
+        "score": 0.881626
+      },
+      {
+        "text": "CLIPscore",
+        "graph": true,
+        "base": 0.875555,
+        "score": 0.697693
+      },
+      {
+        "text": "PickScore",
+        "graph": true,
+        "base": 0.869627,
+        "score": 0.680999
+      },
+      {
+        "text": "BLIPScore",
+        "graph": false,
+        "base": 0.830677,
+        "score": 0.636728
+      },
+      {
+        "text": "Text2ImageScore",
+        "graph": false,
+        "base": 0.849239,
+        "score": 0.665084
+      },
+      {
+        "text": "DiffusionScore",
+        "graph": false,
+        "base": 0.853233,
+        "score": 0.666125
+      },
+      {
+        "text": "ViTScore",
+        "graph": false,
+        "base": 0.836081,
+        "score": 0.64789
+      },
+      {
+        "text": "PromptReward",
+        "graph": false,
+        "base": 0.839497,
+        "score": 0.652178
+      }
+    ]
+  },
+  "e6-69": {
+    "N4": [
+      {
+        "text": "DeepLab",
+        "graph": false,
+        "base": 0.827242,
+        "score": 0.649396
+      },
+      {
+        "text": "MattingNet",
+        "graph": false,
+        "base": 0.862007,
+        "score": 0.862007
+      },
+      {
+        "text": "TrimapNet",
+        "graph": false,
+        "base": 0.856316,
+        "score": 0.668608
+      },
+      {
+        "text": "DeepMat",
+        "graph": false,
+        "base": 0.844488,
+        "score": 0.657702
+      },
+      {
+        "text": "PortraMat",
+        "graph": false,
+        "base": 0.856129,
+        "score": 0.669323
+      },
+      {
+        "text": "FaceMat",
+        "graph": false,
+        "base": 0.836181,
+        "score": 0.6466
+      },
+      {
+        "text": "TrimatNet",
+        "graph": false,
+        "base": 0.859557,
+        "score": 0.668912
+      },
+      {
+        "text": "HumanMat",
+        "graph": false,
+        "base": 0.836852,
+        "score": 0.649595
+      }
+    ],
+    "A4": [
+      {
+        "text": "DeepLab",
+        "graph": false,
+        "base": 0.827242,
+        "score": 0.649396
+      },
+      {
+        "text": "MattingNet",
+        "graph": false,
+        "base": 0.862007,
+        "score": 0.674056
+      },
+      {
+        "text": "TrimapNet",
+        "graph": false,
+        "base": 0.856316,
+        "score": 0.668578
+      },
+      {
+        "text": "PlaneNet",
+        "graph": true,
+        "base": 0.880865,
+        "score": 0.880865
+      },
+      {
+        "text": "Absolute Relative Error",
+        "graph": true,
+        "base": 0.82071,
+        "score": 0.646078
+      },
+      {
+        "text": "DepthAnything",
+        "graph": true,
+        "base": 0.844373,
+        "score": 0.665594
+      },
+      {
+        "text": "DeepMat",
+        "graph": false,
+        "base": 0.844488,
+        "score": 0.65868
+      },
+      {
+        "text": "PortraMat",
+        "graph": false,
+        "base": 0.856129,
+        "score": 0.669323
+      },
+      {
+        "text": "FaceMat",
+        "graph": false,
+        "base": 0.836181,
+        "score": 0.650263
+      },
+      {
+        "text": "TrimatNet",
+        "graph": false,
+        "base": 0.859557,
+        "score": 0.668912
+      },
+      {
+        "text": "HumanMat",
+        "graph": false,
+        "base": 0.836852,
+        "score": 0.649982
+      }
+    ]
+  }
+}

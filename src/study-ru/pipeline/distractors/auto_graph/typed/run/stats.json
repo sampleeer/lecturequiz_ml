@@ -1,0 +1,21 @@
+{
+  "invalid": [
+    "e1-73/32/forward",
+    "e2-13/16/reverse"
+  ],
+  "edges": 295,
+  "connected": 171,
+  "ruled": 2,
+  "counts": {
+    "U": 190,
+    "X": 12,
+    "V": 36,
+    "S": 7,
+    "A": 4,
+    "G": 9,
+    "C": 26,
+    "H": 11
+  },
+  "valid": 287,
+  "agree": 106
+}
